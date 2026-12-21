@@ -28,7 +28,6 @@ boot().catch(() => root.render(<main>No se pudo abrir el progreso. Comprueba el 
 function App({ initial, persist }: { initial: Profile; persist: (s: Profile) => Promise<void> }) {
   const [profile, setProfile] = useState(initial)
   const [tools, setTools] = useState(false)
-  const [page,setPage]=useState(Math.floor((initial.lastStop??0)/5))
   const [folded, setFolded] = useState(false)
   const [intro, setIntro] = useState<number | null>(null)
   const stage = profile.active ?? 0
@@ -79,7 +78,6 @@ function App({ initial, persist }: { initial: Profile; persist: (s: Profile) => 
   const home = () => {
     setIntro(null)
     const n=profile.active ?? intro
-    if(n!==null && n<MIX) setPage(Math.floor(n/5))
     setTools(n!==null && n>=MIX)
     write({ ...profile, active: null, lastStop: n!==null && n<MIX ? n : profile.lastStop })
     advance()
@@ -114,12 +112,10 @@ function App({ initial, persist }: { initial: Profile; persist: (s: Profile) => 
       advance()
     }} restore={p=>{
       write(p)
-      setPage(Math.floor((p.lastStop??0)/5))
       setTools(false)
       advance()
     }}/></main>
-    const stops = stages.slice(page*5,page*5+5).map((_, idx) => {
-      const n=page*5+idx
+    const stops = stages.slice(0,MIX).map((_, n) => {
       const round = profile.rounds[n]
       const count = round?.results.length ?? 0
       const pending = count > 0 && (round.reveal || count < round.queue.length)
@@ -129,11 +125,12 @@ function App({ initial, persist }: { initial: Profile; persist: (s: Profile) => 
     const pending = stops.findIndex(s => s.pending)
     const next = stops.findIndex(s => !s.done)
     const fallback = pending >= 0 ? pending : next >= 0 ? next : stops.length - 1
-    const last = profile.lastStop !== undefined && Math.floor(profile.lastStop/5)===page ? profile.lastStop%5 : undefined
-    const target = last === undefined ? fallback : stops[last]?.done && !stops[last].pending && last < stops.length - 1 ? last + 1 : last
+    const last = profile.lastStop
+    const following = stops.findIndex((s,n)=>n >= (last ?? stops.length) && (!s.done || s.pending))
+    const target = following < 0 ? fallback : following
     return <main className="mapPage">{header}{alert}
-      <Ascent page={page} go={setPage} stops={stops} target={target} folded={folded} toggle={() => setFolded(!folded)}
-        open={n => { setIntro(page*5+n); advance() }} />
+      <Ascent stops={stops} target={target} folded={folded} toggle={() => setFolded(!folded)}
+        open={n => { setIntro(n); advance() }} />
     </main>
   }
   return <main>

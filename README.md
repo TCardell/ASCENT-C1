@@ -2,9 +2,9 @@
 
 Entrenamiento personal para Cambridge C1 Advanced desde un B2 alto. La ruta de montaña combina gramática, vocabulario y comprensión lectora en sesiones cortas para móvil. Proyecto independiente con ejercicios originales.
 
-## Estado · 0.0.4
+## Estado · 0.0.5
 
-Las flechas inferiores cambian de etapa. Bosque de niebla y El glaciar añaden 72 ejercicios, incluidos 15 de transformación con corrección por variantes previstas. El banco total contiene 101 ejercicios. Desde Práctica se pueden encadenar rondas de diez preguntas, repasar errores y abrir favoritos.
+Una única ruta conecta las 15 paradas desde el campamento hasta la cima. Bosque de niebla y El glaciar añaden 72 ejercicios, incluidos 15 de transformación con corrección por variantes previstas. El banco total contiene 101 ejercicios. Desde Práctica se pueden encadenar rondas de diez preguntas, repasar errores y abrir favoritos.
 
 El mapa comienza abajo en el campamento. Sube hacia la cima o pulsa Plegar para ver el índice compacto.
 

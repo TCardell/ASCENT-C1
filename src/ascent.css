@@ -8,7 +8,7 @@
 .summit p span { float:right }
 .expedition nav { overflow:auto; min-height:0; overscroll-behavior:contain; scrollbar-width:thin }
 .viewport { flex:1 }
-.viewport .trail { position:relative; height:clamp(900px,129dvh,1250px); min-height:100% }
+.viewport .trail { position:relative; height:clamp(2560px,368dvh,3560px); min-height:100% }
 .terrain { position:absolute; inset:0; height:100%; width:100%; pointer-events:none }
 .node { display:flex; align-items:center; gap:9px; font-weight:650; padding:0; margin:0; border:0; background:none }
 .viewport .node { position:absolute; width:100%; transform:translateY(-50%); padding-left:calc(31.11% - 31px); padding-right:8px }
@@ -22,12 +22,8 @@
 .compact .node { padding:6px 18px; border-bottom:1px solid #284956; border-radius:0 }
 .compact .node span { background:transparent }
 .compact .node i { width:40px;height:40px;font-size:15px }
-.locate { text-align:center; font-size:.86rem; padding:13px 0 calc(13px + env(safe-area-inset-bottom)); color:#a0e5d7; margin:0; border:0; border-radius:0 }
-.zone1 .terrain { filter:hue-rotate(-48deg) saturate(.88) }
-.zone2 .terrain { filter:hue-rotate(32deg) brightness(1.13) }
-.switcher { display:flex; margin-top:auto; padding-bottom:env(safe-area-inset-bottom) }
-.switcher button { background:transparent; color:var(--mint); border:none; margin:0; text-align:center; font-size:.9rem; padding:11px 0 }
-.switcher button:first-child,.switcher button:last-child {width:23%;background:#173844;font-size:1.2rem}
+.compact .trail { position:relative }
+.locate { flex:none; text-align:center; font-size:.86rem; padding:13px 0 calc(13px + env(safe-area-inset-bottom)); color:#a0e5d7; margin:0; border:0; border-radius:0 }
 .mapPage header { padding-block:5px }
 .tools { display:flex; justify-content:space-between; align-items:center; padding:8px 0; gap:8px }
 .tools button, .star { width:auto; padding:9px 12px; font-size:.9rem }
