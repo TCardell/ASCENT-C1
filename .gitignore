@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env*
+!.env.example
+*.log
+.DS_Store
+coverage/
+backups/
+ASCENT_C1_Profile*.json
