@@ -2,7 +2,9 @@
 
 Entrenamiento personal para Cambridge C1 Advanced desde un B2 alto. La ruta de montaña combina gramática, vocabulario y comprensión lectora en sesiones cortas para móvil. Proyecto independiente con ejercicios originales.
 
-## Estado · 0.0.1
+## Estado · 0.0.2
+
+**La primera cresta** incorpora tres minilecciones de cuatro ejercicios con teoría y un reto de seis preguntas extraídas de nueve, dos por tema. La ruta conserva la sesión de cada parada y el mejor resultado de cada ronda completa.
 
 **Base Camp** permite probar ocho ejercicios, recibir explicaciones en castellano y repetir los fallos. Guarda cada respuesta y el punto de reanudación en IndexedDB, en el navegador actual. La interfaz alpina es provisional. Esta práctica no estima el nivel del alumno.
 
@@ -32,4 +34,5 @@ El flujo de GitHub Actions comprueba los cambios de main y las solicitudes de in
 
 ## Datos personales
 
+ 
 La práctica funciona sin cuenta ni servidor de datos. Cada origen y navegador mantiene su propio historial. Borrar los datos del sitio elimina el progreso. La exportación e importación están pendientes. Mantén las copias fuera del repositorio público.

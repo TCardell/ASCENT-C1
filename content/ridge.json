@@ -1,0 +1,308 @@
+[
+  {
+    "id": "ridge-01",
+    "group": 1,
+    "concept": "inversion",
+    "type": "Choose the correct option",
+    "text": "Not until the final page ___ the narrator’s identity.",
+    "answers": [
+      "did we discover"
+    ],
+    "why": "Not until al principio exige inversión en la oración principal. Did lleva el pasado y discover queda en infinitivo.",
+    "challenge": false,
+    "options": [
+      "did we discover",
+      "we discovered",
+      "did we discovered",
+      "we did discover"
+    ]
+  },
+  {
+    "id": "ridge-02",
+    "group": 1,
+    "concept": "inversion",
+    "type": "Open cloze",
+    "text": "No sooner had the lights gone out ___ the audience started cheering.",
+    "answers": [
+      "than"
+    ],
+    "why": "No sooner se completa con than. Con hardly se suele usar when.",
+    "challenge": false
+  },
+  {
+    "id": "ridge-03",
+    "group": 1,
+    "concept": "inversion",
+    "type": "Choose the correct option",
+    "text": "Only when the ink dried ___ the difference in colour.",
+    "answers": [
+      "could we see"
+    ],
+    "why": "La inversión va en la oración principal, después de la subordinada completa.",
+    "challenge": false,
+    "options": [
+      "could we see",
+      "we could see",
+      "could see we",
+      "we saw"
+    ]
+  },
+  {
+    "id": "ridge-04",
+    "group": 1,
+    "concept": "inversion",
+    "type": "Open cloze",
+    "text": "Under ___ circumstances should the emergency exit be locked.",
+    "answers": [
+      "no"
+    ],
+    "why": "Under no circumstances equivale a en ningún caso. Al anteponerlo, should precede al sujeto.",
+    "challenge": false
+  },
+  {
+    "id": "ridge-05",
+    "group": 2,
+    "concept": "conditionals",
+    "type": "Open cloze",
+    "text": "___ I known the trail was closed, I would have taken the bus.",
+    "answers": [
+      "had"
+    ],
+    "why": "Had I known sustituye a If I had known. La condición se refiere a un pasado irreal.",
+    "challenge": false
+  },
+  {
+    "id": "ridge-06",
+    "group": 2,
+    "concept": "conditionals",
+    "type": "Choose the correct option",
+    "text": "If I had taken that job, I ___ in Edinburgh now.",
+    "answers": [
+      "would be living"
+    ],
+    "why": "La condición está en el pasado y now sitúa la consecuencia en el presente.",
+    "challenge": false,
+    "options": [
+      "would be living",
+      "would be live",
+      "will live",
+      "had lived"
+    ]
+  },
+  {
+    "id": "ridge-07",
+    "group": 2,
+    "concept": "conditionals",
+    "type": "Open cloze",
+    "text": "Were the museum ___ close, the town would lose its main attraction.",
+    "answers": [
+      "to"
+    ],
+    "why": "Were + sujeto + to + infinitivo plantea una hipótesis formal.",
+    "challenge": false
+  },
+  {
+    "id": "ridge-08",
+    "group": 2,
+    "concept": "conditionals",
+    "type": "Open cloze",
+    "text": "But ___ your timely warning, we would have missed the last train.",
+    "answers": [
+      "for"
+    ],
+    "why": "But for significa de no haber sido por. Introduce un sustantivo, aquí your timely warning.",
+    "challenge": false
+  },
+  {
+    "id": "ridge-09",
+    "group": 3,
+    "concept": "modal perfect",
+    "type": "Choose the correct option",
+    "text": "I bought a ticket, then found out admission was free. I ___.",
+    "answers": [
+      "needn’t have paid"
+    ],
+    "why": "Needn’t have paid confirma que pagaste y que el gasto era innecesario.",
+    "challenge": false,
+    "options": [
+      "needn’t have paid",
+      "couldn’t have paid",
+      "must have paid twice",
+      "was unable to pay"
+    ]
+  },
+  {
+    "id": "ridge-10",
+    "group": 3,
+    "concept": "modal perfect",
+    "type": "Open cloze",
+    "text": "The ground is soaked. It must ___ rained overnight.",
+    "answers": [
+      "have"
+    ],
+    "why": "Para deducir algo sobre el pasado, usa must have seguido del participio.",
+    "challenge": false
+  },
+  {
+    "id": "ridge-11",
+    "group": 3,
+    "concept": "modal perfect",
+    "type": "Choose the correct option",
+    "text": "The portrait dates from 1820. A painter born in 1840 ___ it.",
+    "answers": [
+      "can’t have painted"
+    ],
+    "why": "Las fechas descartan la posibilidad. Can’t have + participio expresa una deducción negativa.",
+    "challenge": false,
+    "options": [
+      "can’t have painted",
+      "should have painted",
+      "needn’t have painted",
+      "must have painted"
+    ]
+  },
+  {
+    "id": "ridge-12",
+    "group": 3,
+    "concept": "modal perfect",
+    "type": "Open cloze",
+    "text": "I regret ignoring her advice. I ___ have listened to her.",
+    "answers": [
+      "should"
+    ],
+    "why": "Should have + participio expresa aquí una acción aconsejable que no se realizó.",
+    "challenge": false
+  },
+  {
+    "id": "ridge-13",
+    "group": 1,
+    "concept": "inversion",
+    "type": "Choose the correct option",
+    "text": "Seldom ___ such a convincing argument in all my years as a judge.",
+    "answers": [
+      "have I heard"
+    ],
+    "why": "Seldom al inicio exige auxiliar antes del sujeto.",
+    "challenge": true,
+    "options": [
+      "have I heard",
+      "I have heard",
+      "I heard",
+      "have heard I"
+    ]
+  },
+  {
+    "id": "ridge-14",
+    "group": 1,
+    "concept": "inversion",
+    "type": "Open cloze",
+    "text": "Not ___ did she finish first, but she also broke the record.",
+    "answers": [
+      "only"
+    ],
+    "why": "Not only … but also une dos hechos. La inversión afecta al primero.",
+    "challenge": true
+  },
+  {
+    "id": "ridge-15",
+    "group": 1,
+    "concept": "inversion",
+    "type": "Open cloze",
+    "text": "___ no account should these files be shared outside the team.",
+    "answers": [
+      "on"
+    ],
+    "why": "On no account equivale a bajo ningún concepto.",
+    "challenge": true
+  },
+  {
+    "id": "ridge-16",
+    "group": 2,
+    "concept": "conditionals",
+    "type": "Open cloze",
+    "text": "___ it not been for the map, we would have got lost.",
+    "answers": [
+      "had"
+    ],
+    "why": "Had it not been for sustituye a If it had not been for.",
+    "challenge": true
+  },
+  {
+    "id": "ridge-17",
+    "group": 2,
+    "concept": "conditionals",
+    "type": "Choose the correct option",
+    "text": "Should you ___ any further assistance, please contact reception.",
+    "answers": [
+      "require"
+    ],
+    "why": "Tras should se usa el infinitivo sin to. La frase equivale a If you require…",
+    "challenge": true,
+    "options": [
+      "require",
+      "requiring",
+      "required",
+      "to require"
+    ]
+  },
+  {
+    "id": "ridge-18",
+    "group": 2,
+    "concept": "conditionals",
+    "type": "Choose the correct option",
+    "text": "If she weren’t afraid of heights, she ___ us on yesterday’s climb.",
+    "answers": [
+      "might have joined"
+    ],
+    "why": "Un rasgo presente explica una oportunidad pasada perdida.",
+    "challenge": true,
+    "options": [
+      "might have joined",
+      "might join",
+      "had joined",
+      "will join"
+    ]
+  },
+  {
+    "id": "ridge-19",
+    "group": 3,
+    "concept": "modal perfect",
+    "type": "Open cloze",
+    "text": "The door was still sealed. Nobody could ___ entered through it.",
+    "answers": [
+      "have"
+    ],
+    "why": "Could have + participio sitúa la posibilidad en el pasado. Nobody la niega.",
+    "challenge": true
+  },
+  {
+    "id": "ridge-20",
+    "group": 3,
+    "concept": "modal perfect",
+    "type": "Choose the correct option",
+    "text": "We printed fifty copies, but everyone brought their own. We ___ any.",
+    "answers": [
+      "needn’t have printed"
+    ],
+    "why": "La impresión sí tuvo lugar y resultó innecesaria.",
+    "challenge": true,
+    "options": [
+      "needn’t have printed",
+      "couldn’t have printed",
+      "were unable to print",
+      "must have forgotten to print"
+    ]
+  },
+  {
+    "id": "ridge-21",
+    "group": 3,
+    "concept": "modal perfect",
+    "type": "Open cloze",
+    "text": "You may ___ left your gloves in the car yesterday.",
+    "answers": [
+      "have"
+    ],
+    "why": "May have left expresa posibilidad en el pasado, sin afirmar certeza.",
+    "challenge": true
+  }
+]
