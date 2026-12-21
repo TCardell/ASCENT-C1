@@ -1,3 +1,4 @@
+import Ascent from './Ascent'
 import { useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { createStore, get, set } from 'idb-keyval'
@@ -7,7 +8,7 @@ import './style.css'
 type Attempt = { id: string; answer: string; ok: boolean; at: number }
 type Session = { reveal: boolean; queue: string[]; results: Attempt[]; history: Attempt[] }
 type Round = Session & { choices?: Record<string,string[]>; best?: number; review?: boolean }
-type Profile = { rounds: Record<number, Round>; active: number | null }
+type Profile = { rounds: Record<number, Round>; active: number | null; lastStop?: number }
 function fresh(stage: number, prev?: Round, ids?: string[]): Round {
   const queue = ids ?? select(stage)
   const choices = Object.fromEntries(queue.map(id => [id, shuffle(bank.find(q => q.id === id)?.options ?? [])]))
@@ -28,6 +29,7 @@ boot().catch(() => root.render(<main>No se pudo abrir el progreso. Comprueba el 
 
 function App({ initial, persist }: { initial: Profile; persist: (s: Profile) => Promise<void> }) {
   const [profile, setProfile] = useState(initial)
+  const [folded, setFolded] = useState(false)
   const [intro, setIntro] = useState<number | null>(null)
   const stage = profile.active ?? 0
   const session = profile.rounds[stage]
@@ -74,7 +76,7 @@ function App({ initial, persist }: { initial: Profile; persist: (s: Profile) => 
   const alert = warning && <p role="alert">No se han guardado los últimos cambios. Mantén la página abierta.</p>
   const home = () => {
     setIntro(null)
-    write({ ...profile, active: null })
+    write({ ...profile, active: null, lastStop: profile.active ?? intro ?? profile.lastStop })
     advance()
   }
   const header = <header><b>△ ASCENT C1</b>
@@ -102,20 +104,22 @@ function App({ initial, persist }: { initial: Profile; persist: (s: Profile) => 
       </article></main>
   }
   if (profile.active === null) {
-    const done = stages.filter((_, n) => status(n)).length
-    return <main>{header}{alert}<section><small>ETAPA 01 · GRAMÁTICA</small>
-      <h1>La primera cresta</h1>
-      <div className="track"><div style={{width: done * 20 + '%'}} /></div>
-      <p>{done} de 5 paradas completadas</p></section>
-      <nav aria-label="Ruta de aprendizaje">{stages.map(([title], n) => {
-        const round = profile.rounds[n]
-        const size = n === 0 ? 8 : n === 4 ? 6 : 4
-        const score = round?.best
-        return <button key={title} className={'node ' + (status(n) ? 'done' : '')} onClick={() => { setIntro(n); advance() }}>
-          <i>{status(n) || (n === 4 ? '⚑' : '0' + n)}</i>
-          <span>{title}<small>{score !== undefined ? 'Récord · ' + score + '/' + size : round?.results.length ? round.results.length + '/' + round.queue.length + ' respuestas' : size + ' ejercicios'}</small></span>
-        </button>
-      })}</nav><footer>Progreso guardado en este navegador</footer></main>
+    const stops = stages.map((_, n) => {
+      const round = profile.rounds[n]
+      const count = round?.results.length ?? 0
+      const pending = count > 0 && (round.reveal || count < round.queue.length)
+      return {done: !!status(n), best: round?.best, count, pending,
+        size: pending ? round.queue.length : n === 0 ? 8 : n === 4 ? 6 : 4}
+    })
+    const pending = stops.findIndex(s => s.pending)
+    const next = stops.findIndex(s => !s.done)
+    const fallback = pending >= 0 ? pending : next >= 0 ? next : stops.length - 1
+    const last = profile.lastStop
+    const target = last === undefined ? fallback : stops[last]?.done && !stops[last].pending && last < stops.length - 1 ? last + 1 : last
+    return <main className="mapPage">{header}{alert}
+      <Ascent stops={stops} target={target} folded={folded} toggle={() => setFolded(!folded)}
+        open={n => { setIntro(n); advance() }} />
+    </main>
   }
   return <main>
     {header}

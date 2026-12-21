@@ -1,0 +1,25 @@
+.mapPage { display:flex; flex-direction:column; height:100vh; height:100dvh; padding:0; max-width:540px }
+.mapPage header { padding:14px 18px }
+.expedition { min-height:0; flex:1; display:flex; flex-direction:column }
+.summit { position:relative; padding:12px 18px 9px; background:#153540; border-radius:20px 20px 0 0 }
+.summit h1 { font-size:clamp(1.1rem,5.6vw,1.42rem); margin:0 74px 8px 0 }
+.summit button { position:absolute; top:12px; right:14px; width:auto; padding:10px; font-size:.84rem; background:#214855; border-color:#42717e }
+.summit p { margin:6px 0 0; font-size:.79rem; color:#d5e8ea }
+.summit p span { float:right }
+.expedition nav { overflow:auto; min-height:0; overscroll-behavior:contain; scrollbar-width:thin }
+.viewport { flex:1 }
+.viewport .trail { position:relative; height:clamp(900px,129dvh,1250px); min-height:100% }
+.terrain { position:absolute; inset:0; height:100%; width:100%; pointer-events:none }
+.node { display:flex; align-items:center; gap:9px; font-weight:650; padding:0; margin:0; border:0; background:none }
+.viewport .node { position:absolute; width:100%; transform:translateY(-50%); padding-left:calc(31.11% - 31px); padding-right:8px }
+.viewport .node:nth-of-type(even) { flex-direction:row-reverse; padding-left:8px; padding-right:calc(32.78% - 31px) }
+.node i { flex:none; width:62px; height:62px; border-radius:50%; display:grid; place-items:center; background:#16455b; color:white; box-shadow:0 5px #0f3040, inset 0 0 0 3px #abd9df; font: bold 19px system-ui }
+.node.goal i { background:#ffc96c; color:#442900; font-size:26px; box-shadow:0 5px #a46b2d }
+.node.done i { background:#75eac0; color:#10332d; box-shadow:0 5px #308471 }
+.node[aria-current] i { outline:3px solid #fff4c8; outline-offset:5px; background:#ffe3a2; color:#153540; box-shadow:0 5px #c28942 }
+.node span { padding:9px 13px; font-size:.95rem; line-height:1.3; border-radius:13px; background:#08242ff2; color:white }
+.node small { display:block; font-size:.76rem; margin-top:4px; color:#a0e5d7; letter-spacing:.02em; font-weight:500 }
+.compact .node { padding:6px 18px; border-bottom:1px solid #284956; border-radius:0 }
+.compact .node span { background:transparent }
+.compact .node i { width:40px;height:40px;font-size:15px }
+.locate { text-align:center; font-size:.86rem; padding:13px 0 calc(13px + env(safe-area-inset-bottom)); color:#a0e5d7; margin:0; border:0; border-radius:0 }

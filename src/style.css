@@ -22,11 +22,3 @@ strong { color: var(--mint) }
 footer { text-align: center; color: #a4bbbf; padding-top: 16px; font-weight: 400 }
 .back { width: auto; margin: 0; padding: 8px 14px; color: var(--mint) }
 blockquote { border-left: 3px solid var(--mint); background: #163440; padding: 16px; margin: 22px 0 }
-nav { position: relative; margin: 10px 0 }
-nav::before { content: ''; position: absolute; top: 42px; bottom: 42px; left: 47px; width: 42px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='42' height='164'%3E%3Cpath d='M1 0 C1 42 41 40 41 82S1 122 1 164' stroke='%23548c96' stroke-width='4' stroke-dasharray='4 5' fill='none'/%3E%3C/svg%3E") }
-.node { display: flex; align-items: center; gap: 18px; position: relative; height: 82px; margin: 0; border: 0; padding: 0 0 0 20px; background: transparent; font-weight: 650 }
-.node:nth-child(even) { padding-left: 60px }
-.node i { width: 56px; height: 56px; flex-shrink: 0; border-radius: 50%; display: grid; place-items: center; background: #225068; box-shadow: 0 5px #142f40, inset 0 2px #427992; font-style: normal }
-.node:last-child i { background: #ffc96c; color: #362607; font-size: 24px; box-shadow: 0 5px #a46b2d }
-.node.done i { background: var(--mint); color: #10332d; box-shadow: 0 5px #308471 }
-.node small { display: block; color: #abc2c8; font-weight: 400; letter-spacing: .03em }

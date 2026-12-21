@@ -2,7 +2,9 @@
 
 Entrenamiento personal para Cambridge C1 Advanced desde un B2 alto. La ruta de montaña combina gramática, vocabulario y comprensión lectora en sesiones cortas para móvil. Proyecto independiente con ejercicios originales.
 
-## Estado · 0.0.2
+## Estado · 0.0.3
+
+El mapa comienza abajo en el campamento. Sube hacia la cima o pulsa Plegar para ver el índice compacto.
 
 **La primera cresta** incorpora tres minilecciones de cuatro ejercicios con teoría y un reto de seis preguntas extraídas de nueve, dos por tema. La ruta conserva la sesión de cada parada y el mejor resultado de cada ronda completa.
 
@@ -30,7 +32,7 @@ Abrir la ruta /ASCENT-C1/ del servidor de desarrollo. Para verificar la versión
 
 ## Despliegue
 
-El flujo de GitHub Actions comprueba los cambios de main y las solicitudes de integración. Para publicar la demo, elegir GitHub Actions en Settings → Pages y ejecutar manualmente el flujo de Pages desde main. La ruta prevista es https://tcardell.github.io/ASCENT-C1/.
+El flujo de GitHub Actions comprueba los cambios de main y las solicitudes de integración. Al integrar cambios en main se publica la compilación validada en https://tcardell.github.io/ASCENT-C1/.
 
 ## Datos personales
 

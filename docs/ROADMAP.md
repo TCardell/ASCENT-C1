@@ -4,6 +4,7 @@
 
 - [x] 0.0.1 · Base Camp. Ronda mixta de ocho preguntas con corrección, persistencia local y recuperación de errores.
 - [x] 0.0.2 · La primera cresta. Ruta piloto de cinco paradas con tres minilecciones y un reto estratificado. Adaptación de shuffle y selectTopic de la Ruta de Serigrafía.
+- [x] 0.0.3 · Mapa ascendente con paisaje alpino, posición automática y vista compacta.
 - [ ] 0.1 · Probar cinco lecciones de 20 ejercicios. Añadir ruta, teoría, reto aleatorio, favoritos, Mixed y Endless. Validar exportación e importación antes de acumular progreso real.
 - [ ] 0.2 · Añadir emparejamiento por toques, construcción de frases y transformaciones. Admitir respuestas alternativas revisadas y marcar preguntas dudosas.
 - [ ] 0.3 · Registrar primer intento, pistas y aciertos por suerte. Separar dominio del concepto y memoria de una pregunta. Probar variantes en días distintos.
