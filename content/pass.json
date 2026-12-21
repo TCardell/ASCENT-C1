@@ -1,0 +1,1086 @@
+[
+  {
+    "id": "pass-05-1",
+    "group": 5,
+    "concept": "Wish & regret",
+    "challenge": false,
+    "text": "I wish I ___ how to read a compass.",
+    "answers": [
+      "knew"
+    ],
+    "why": "El desconocimiento es actual. Knew marca distancia respecto a la realidad.",
+    "type": "Multiple choice",
+    "options": [
+      "knew",
+      "know",
+      "have known",
+      "would know"
+    ]
+  },
+  {
+    "id": "pass-05-2",
+    "group": 5,
+    "concept": "Wish & regret",
+    "challenge": false,
+    "text": "If ___ I had kept the receipt!",
+    "answers": [
+      "only"
+    ],
+    "why": "If only intensifica el arrepentimiento.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-05-3",
+    "group": 5,
+    "concept": "Wish & regret",
+    "challenge": false,
+    "text": "I wish you ___ tapping your pen during meetings.",
+    "answers": [
+      "would stop"
+    ],
+    "why": "Would stop pide que otra persona cambie su conducta.",
+    "type": "Multiple choice",
+    "options": [
+      "would stop",
+      "have stopped",
+      "will stop",
+      "stop"
+    ]
+  },
+  {
+    "id": "pass-05-4",
+    "group": 5,
+    "concept": "Wish & regret",
+    "challenge": false,
+    "text": "She regrets selling her flat. / She wishes she ___ her flat.",
+    "answers": [
+      "had not sold",
+      "hadn't sold",
+      "had never sold"
+    ],
+    "why": "El arrepentimiento mira a una venta ya realizada.",
+    "type": "Key word transformation",
+    "keyword": "SOLD"
+  },
+  {
+    "id": "pass-05-5",
+    "group": 5,
+    "concept": "Wish & regret",
+    "challenge": false,
+    "text": "I wish the library ___ open on Sundays.",
+    "answers": [
+      "were",
+      "was"
+    ],
+    "why": "Were es la forma hipotética formal. Was también se usa con sujeto singular.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-05-6",
+    "group": 5,
+    "concept": "Wish & regret",
+    "challenge": false,
+    "text": "We regret ___ you that your application was unsuccessful.",
+    "answers": [
+      "to inform"
+    ],
+    "why": "Regret to inform introduce una mala noticia. Regret doing mira hacia atrás.",
+    "type": "Multiple choice",
+    "options": [
+      "to inform",
+      "inform",
+      "having to informed",
+      "to informing"
+    ]
+  },
+  {
+    "id": "pass-05-7",
+    "group": 5,
+    "concept": "Wish & regret",
+    "challenge": true,
+    "text": "I regret not backing up the files. / I ___ up the files.",
+    "answers": [
+      "wish I had backed",
+      "wish I'd backed"
+    ],
+    "why": "Tras wish se usa past perfect para cambiar mentalmente una decisión pasada.",
+    "type": "Key word transformation",
+    "keyword": "WISH"
+  },
+  {
+    "id": "pass-05-8",
+    "group": 5,
+    "concept": "Wish & regret",
+    "challenge": true,
+    "text": "If only we ___ taken the earlier train yesterday!",
+    "answers": [
+      "had"
+    ],
+    "why": "El auxiliar had forma el pasado perfecto con taken.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-05-9",
+    "group": 5,
+    "concept": "Wish & regret",
+    "challenge": true,
+    "text": "He wishes he ___ so much work last week.",
+    "answers": [
+      "hadn’t taken on"
+    ],
+    "why": "Last week sitúa la carga de trabajo en un pasado cerrado.",
+    "type": "Multiple choice",
+    "options": [
+      "hadn’t taken on",
+      "doesn’t take on",
+      "wouldn’t take on",
+      "hasn’t taken on"
+    ]
+  },
+  {
+    "id": "pass-06-1",
+    "group": 6,
+    "concept": "Rather & time",
+    "challenge": false,
+    "text": "I’d rather ___ here until the rain stops.",
+    "answers": [
+      "stay"
+    ],
+    "why": "El sujeto de stay sigue siendo I.",
+    "type": "Multiple choice",
+    "options": [
+      "stay",
+      "to stay",
+      "staying",
+      "stayed"
+    ]
+  },
+  {
+    "id": "pass-06-2",
+    "group": 6,
+    "concept": "Rather & time",
+    "challenge": false,
+    "text": "It’s high ___ we updated the safety guidelines.",
+    "answers": [
+      "time"
+    ],
+    "why": "It’s high time indica que la acción ya debería haberse realizado.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-06-3",
+    "group": 6,
+    "concept": "Rather & time",
+    "challenge": false,
+    "text": "I’d rather you ___ my address online yesterday.",
+    "answers": [
+      "hadn’t posted"
+    ],
+    "why": "La acción pasada de otra persona requiere past perfect.",
+    "type": "Multiple choice",
+    "options": [
+      "hadn’t posted",
+      "haven’t posted",
+      "won’t post",
+      "don’t post"
+    ]
+  },
+  {
+    "id": "pass-06-4",
+    "group": 6,
+    "concept": "Rather & time",
+    "challenge": false,
+    "text": "I prefer walking to driving. / I would rather ___ drive.",
+    "answers": [
+      "walk than"
+    ],
+    "why": "Con would rather se usa walk than drive.",
+    "type": "Multiple choice",
+    "options": [
+      "walk than",
+      "walk to",
+      "walking than",
+      "to walk than"
+    ]
+  },
+  {
+    "id": "pass-06-5",
+    "group": 6,
+    "concept": "Rather & time",
+    "challenge": false,
+    "text": "She would prefer ___ the offer in writing.",
+    "answers": [
+      "to receive"
+    ],
+    "why": "Would prefer admite to + infinitivo.",
+    "type": "Multiple choice",
+    "options": [
+      "to receive",
+      "receive",
+      "receiving to",
+      "to receiving"
+    ]
+  },
+  {
+    "id": "pass-06-6",
+    "group": 6,
+    "concept": "Rather & time",
+    "challenge": false,
+    "text": "I would prefer you not to mention it. / I ___ mention it.",
+    "answers": [
+      "would rather you did not",
+      "would rather you didn't",
+      "'d rather you didn't"
+    ],
+    "why": "Preferencia sobre la conducta de otra persona. Usa pasado después de you.",
+    "type": "Key word transformation",
+    "keyword": "RATHER"
+  },
+  {
+    "id": "pass-06-7",
+    "group": 6,
+    "concept": "Rather & time",
+    "challenge": true,
+    "text": "It’s about time the council ___ responsibility.",
+    "answers": [
+      "took"
+    ],
+    "why": "Tras it’s about time usamos pasado aunque la acción siga pendiente.",
+    "type": "Multiple choice",
+    "options": [
+      "took",
+      "takes",
+      "will take",
+      "has taken"
+    ]
+  },
+  {
+    "id": "pass-06-8",
+    "group": 6,
+    "concept": "Rather & time",
+    "challenge": true,
+    "text": "I’d sooner take the stairs ___ wait for the lift.",
+    "answers": [
+      "than"
+    ],
+    "why": "Would sooner compara alternativas con than.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-06-9",
+    "group": 6,
+    "concept": "Rather & time",
+    "challenge": true,
+    "text": "I prefer cooking at home to eating out. / I ___ at home than eat out.",
+    "answers": [
+      "would rather cook",
+      "'d rather cook"
+    ],
+    "why": "Would rather se combina con cook sin to.",
+    "type": "Key word transformation",
+    "keyword": "RATHER"
+  },
+  {
+    "id": "pass-07-1",
+    "group": 7,
+    "concept": "Verb patterns",
+    "challenge": false,
+    "text": "I remember ___ this bridge as a child.",
+    "answers": [
+      "crossing"
+    ],
+    "why": "Es un recuerdo de una experiencia pasada.",
+    "type": "Multiple choice",
+    "options": [
+      "crossing",
+      "to cross",
+      "cross",
+      "to crossing"
+    ]
+  },
+  {
+    "id": "pass-07-2",
+    "group": 7,
+    "concept": "Verb patterns",
+    "challenge": false,
+    "text": "Remember ___ the key before you leave tomorrow.",
+    "answers": [
+      "to return"
+    ],
+    "why": "La tarea aún está pendiente.",
+    "type": "Multiple choice",
+    "options": [
+      "to return",
+      "return",
+      "to returning",
+      "returned"
+    ]
+  },
+  {
+    "id": "pass-07-3",
+    "group": 7,
+    "concept": "Verb patterns",
+    "challenge": false,
+    "text": "On our way home we stopped ___ some petrol, then drove on.",
+    "answers": [
+      "to buy"
+    ],
+    "why": "El infinitivo expresa la finalidad de la parada.",
+    "type": "Multiple choice",
+    "options": [
+      "to buy",
+      "buy",
+      "to buying",
+      "bought"
+    ]
+  },
+  {
+    "id": "pass-07-4",
+    "group": 7,
+    "concept": "Verb patterns",
+    "challenge": false,
+    "text": "Taking this job would mean ___ abroad.",
+    "answers": [
+      "moving"
+    ],
+    "why": "Mean doing expresa una consecuencia. Mean to do expresa intención.",
+    "type": "Multiple choice",
+    "options": [
+      "moving",
+      "move",
+      "to moving",
+      "moved"
+    ]
+  },
+  {
+    "id": "pass-07-5",
+    "group": 7,
+    "concept": "Verb patterns",
+    "challenge": false,
+    "text": "He had no intention of offending them. / He ___ them.",
+    "answers": [
+      "did not mean to offend",
+      "didn't mean to offend"
+    ],
+    "why": "Mean to do indica intención.",
+    "type": "Key word transformation",
+    "keyword": "MEAN"
+  },
+  {
+    "id": "pass-07-6",
+    "group": 7,
+    "concept": "Verb patterns",
+    "challenge": false,
+    "text": "I look forward ___ hearing from you.",
+    "answers": [
+      "to"
+    ],
+    "why": "Aquí to es preposición y rige gerundio.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-07-7",
+    "group": 7,
+    "concept": "Verb patterns",
+    "challenge": true,
+    "text": "The lock is stiff. Have you tried ___ a little oil on it?",
+    "answers": [
+      "putting"
+    ],
+    "why": "Try doing propone probar una solución.",
+    "type": "Multiple choice",
+    "options": [
+      "putting",
+      "put",
+      "to putting",
+      "placed"
+    ]
+  },
+  {
+    "id": "pass-07-8",
+    "group": 7,
+    "concept": "Verb patterns",
+    "challenge": true,
+    "text": "She finally succeeded ___ getting a refund.",
+    "answers": [
+      "in"
+    ],
+    "why": "Succeed in va seguido de sustantivo o gerundio.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-07-9",
+    "group": 7,
+    "concept": "Verb patterns",
+    "challenge": true,
+    "text": "They failed ___ him to stay.",
+    "answers": [
+      "to persuade"
+    ],
+    "why": "Fail to do significa no lograr hacer algo.",
+    "type": "Multiple choice",
+    "options": [
+      "to persuade",
+      "to persuading",
+      "persuade",
+      "persuaded"
+    ]
+  },
+  {
+    "id": "pass-08-1",
+    "group": 8,
+    "concept": "Unreal alternatives",
+    "challenge": false,
+    "text": "Were it not ___ the cost, I would enrol today.",
+    "answers": [
+      "for"
+    ],
+    "why": "Were it not for equivale a if it were not for.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-08-2",
+    "group": 8,
+    "concept": "Unreal alternatives",
+    "challenge": false,
+    "text": "We caught the ferry thanks to Leo. / We would have missed the ferry ___ Leo.",
+    "answers": [
+      "but for"
+    ],
+    "why": "But for introduce la ayuda imprescindible.",
+    "type": "Multiple choice",
+    "options": [
+      "but for",
+      "unless",
+      "provided",
+      "otherwise"
+    ]
+  },
+  {
+    "id": "pass-08-3",
+    "group": 8,
+    "concept": "Unreal alternatives",
+    "challenge": false,
+    "text": "We booked ahead. Otherwise, we ___ a table last night.",
+    "answers": [
+      "wouldn’t have got"
+    ],
+    "why": "La consecuencia hipotética pertenece al pasado.",
+    "type": "Multiple choice",
+    "options": [
+      "wouldn’t have got",
+      "won’t get",
+      "don’t get",
+      "haven’t got"
+    ]
+  },
+  {
+    "id": "pass-08-4",
+    "group": 8,
+    "concept": "Unreal alternatives",
+    "challenge": false,
+    "text": "You can borrow the car as ___ as you bring it back by six.",
+    "answers": [
+      "long"
+    ],
+    "why": "As long as establece una condición.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-08-5",
+    "group": 8,
+    "concept": "Unreal alternatives",
+    "challenge": false,
+    "text": "Without your help I would have failed. / If it ___ your help, I would have failed.",
+    "answers": [
+      "had not been for",
+      "hadn't been for"
+    ],
+    "why": "If it had not been for reconstruye la condición pasada.",
+    "type": "Key word transformation",
+    "keyword": "BEEN"
+  },
+  {
+    "id": "pass-08-6",
+    "group": 8,
+    "concept": "Unreal alternatives",
+    "challenge": false,
+    "text": "I’ll go hiking tomorrow ___ it rains heavily, in which case I’ll stay in.",
+    "answers": [
+      "unless"
+    ],
+    "why": "Unless marca la excepción que impediría la salida.",
+    "type": "Multiple choice",
+    "options": [
+      "unless",
+      "provided",
+      "as long as",
+      "in case"
+    ]
+  },
+  {
+    "id": "pass-08-7",
+    "group": 8,
+    "concept": "Unreal alternatives",
+    "challenge": true,
+    "text": "___ I to accept the offer, I would have to move.",
+    "answers": [
+      "were"
+    ],
+    "why": "Were + sujeto + to sustituye a if en un supuesto formal.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-08-8",
+    "group": 8,
+    "concept": "Unreal alternatives",
+    "challenge": true,
+    "text": "You may enter on ___ that you wear a helmet.",
+    "answers": [
+      "condition"
+    ],
+    "why": "On condition that introduce un requisito explícito.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-08-9",
+    "group": 8,
+    "concept": "Unreal alternatives",
+    "challenge": true,
+    "text": "The alarm saved us from being late. / We would have been late ___ the alarm.",
+    "answers": [
+      "had it not been for",
+      "if it had not been for",
+      "if it hadn't been for"
+    ],
+    "why": "Se expresa una condición pasada con inversión o con if.",
+    "type": "Key word transformation",
+    "keyword": "BEEN"
+  },
+  {
+    "id": "pass-10-1",
+    "group": 10,
+    "concept": "Reporting verbs",
+    "challenge": false,
+    "text": "The manuscript is thought ___ over a thousand years old.",
+    "answers": [
+      "to be"
+    ],
+    "why": "La edad es una característica actual y el verbo requiere to be.",
+    "type": "Multiple choice",
+    "options": [
+      "to be",
+      "being",
+      "be",
+      "to being"
+    ]
+  },
+  {
+    "id": "pass-10-2",
+    "group": 10,
+    "concept": "Reporting verbs",
+    "challenge": false,
+    "text": "People believe the ship sank in 1912. / The ship is believed ___ in 1912.",
+    "answers": [
+      "to have sunk"
+    ],
+    "why": "El naufragio es anterior a la creencia actual.",
+    "type": "Key word transformation",
+    "keyword": "SUNK"
+  },
+  {
+    "id": "pass-10-3",
+    "group": 10,
+    "concept": "Reporting verbs",
+    "challenge": false,
+    "text": "It ___ widely believed at present that the two events are linked.",
+    "answers": [
+      "is"
+    ],
+    "why": "La construcción impersonal emplea it + be + participio.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-10-4",
+    "group": 10,
+    "concept": "Reporting verbs",
+    "challenge": false,
+    "text": "The company is reported ___ talks at this very moment.",
+    "answers": [
+      "to be holding"
+    ],
+    "why": "To be holding señala una actividad en curso.",
+    "type": "Multiple choice",
+    "options": [
+      "to be holding",
+      "holding",
+      "hold",
+      "to holding"
+    ]
+  },
+  {
+    "id": "pass-10-5",
+    "group": 10,
+    "concept": "Reporting verbs",
+    "challenge": false,
+    "text": "People say the leak was repaired yesterday. / The leak is said ___ yesterday.",
+    "answers": [
+      "to have been repaired"
+    ],
+    "why": "Combina infinitivo perfecto y pasiva para una acción anterior recibida por el sujeto.",
+    "type": "Key word transformation",
+    "keyword": "REPAIRED"
+  },
+  {
+    "id": "pass-10-6",
+    "group": 10,
+    "concept": "Reporting verbs",
+    "challenge": false,
+    "text": "The missing climbers are expected ___ before dark.",
+    "answers": [
+      "to return"
+    ],
+    "why": "Be expected to introduce un acontecimiento previsto.",
+    "type": "Multiple choice",
+    "options": [
+      "to return",
+      "return",
+      "returning",
+      "to returning"
+    ]
+  },
+  {
+    "id": "pass-10-7",
+    "group": 10,
+    "concept": "Reporting verbs",
+    "challenge": true,
+    "text": "The suspect is alleged to ___ left the country last week.",
+    "answers": [
+      "have"
+    ],
+    "why": "To have left expresa anterioridad.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-10-8",
+    "group": 10,
+    "concept": "Reporting verbs",
+    "challenge": true,
+    "text": "They think the files were deleted. / The files are thought ___.",
+    "answers": [
+      "to have been deleted"
+    ],
+    "why": "Los archivos recibieron la acción y esta precede a la conclusión.",
+    "type": "Key word transformation",
+    "keyword": "DELETED"
+  },
+  {
+    "id": "pass-10-9",
+    "group": 10,
+    "concept": "Reporting verbs",
+    "challenge": true,
+    "text": "The negotiations are understood ___ still in progress.",
+    "answers": [
+      "to be"
+    ],
+    "why": "La negociación sigue en curso. El infinitivo simple acompaña a be in progress.",
+    "type": "Multiple choice",
+    "options": [
+      "to be",
+      "being",
+      "be",
+      "to being"
+    ]
+  },
+  {
+    "id": "pass-11-1",
+    "group": 11,
+    "concept": "Causatives",
+    "challenge": false,
+    "text": "We had a designer ___ the cover.",
+    "answers": [
+      "redesign"
+    ],
+    "why": "Tras have + persona se usa infinitivo sin to.",
+    "type": "Multiple choice",
+    "options": [
+      "redesign",
+      "to redesign",
+      "redesigned",
+      "to redesigning"
+    ]
+  },
+  {
+    "id": "pass-11-2",
+    "group": 11,
+    "concept": "Causatives",
+    "challenge": false,
+    "text": "I finally got the technician ___ replace the screen.",
+    "answers": [
+      "to"
+    ],
+    "why": "Get + persona requiere to antes del verbo.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-11-3",
+    "group": 11,
+    "concept": "Causatives",
+    "challenge": false,
+    "text": "My suit was too long, so I had it ___.",
+    "answers": [
+      "shortened"
+    ],
+    "why": "El traje recibe la modificación. Usa el participio.",
+    "type": "Multiple choice",
+    "options": [
+      "shortened",
+      "shorten",
+      "shortening",
+      "to shorten"
+    ]
+  },
+  {
+    "id": "pass-11-4",
+    "group": 11,
+    "concept": "Causatives",
+    "challenge": false,
+    "text": "A mechanic checked my brakes for me. / I ___ by a mechanic.",
+    "answers": [
+      "had my brakes checked"
+    ],
+    "why": "Have + objeto + participio permite describir un encargo.",
+    "type": "Key word transformation",
+    "keyword": "HAD"
+  },
+  {
+    "id": "pass-11-5",
+    "group": 11,
+    "concept": "Causatives",
+    "challenge": false,
+    "text": "The manager made us ___ the report.",
+    "answers": [
+      "rewrite"
+    ],
+    "why": "En activa, make + persona rige infinitivo sin to.",
+    "type": "Multiple choice",
+    "options": [
+      "rewrite",
+      "to rewrite",
+      "rewritten",
+      "to rewriting"
+    ]
+  },
+  {
+    "id": "pass-11-6",
+    "group": 11,
+    "concept": "Causatives",
+    "challenge": false,
+    "text": "We were made ___ wait outside for an hour.",
+    "answers": [
+      "to"
+    ],
+    "why": "La pasiva de make recupera la partícula to.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-11-7",
+    "group": 11,
+    "concept": "Causatives",
+    "challenge": true,
+    "text": "I persuaded Sam to proofread it. / I ___ it.",
+    "answers": [
+      "got Sam to proofread"
+    ],
+    "why": "Get someone to do expresa que se consiguió que alguien actuara.",
+    "type": "Key word transformation",
+    "keyword": "GOT"
+  },
+  {
+    "id": "pass-11-8",
+    "group": 11,
+    "concept": "Causatives",
+    "challenge": true,
+    "text": "She had all the locks ___ after the burglary.",
+    "answers": [
+      "changed"
+    ],
+    "why": "El objeto locks recibe la acción.",
+    "type": "Multiple choice",
+    "options": [
+      "changed",
+      "change",
+      "to change",
+      "changing them"
+    ]
+  },
+  {
+    "id": "pass-11-9",
+    "group": 11,
+    "concept": "Causatives",
+    "challenge": true,
+    "text": "They let us ___ the studio free of charge.",
+    "answers": [
+      "use"
+    ],
+    "why": "Let se construye con objeto e infinitivo sin to.",
+    "type": "Multiple choice",
+    "options": [
+      "use",
+      "to use",
+      "used",
+      "to using"
+    ]
+  },
+  {
+    "id": "pass-12-1",
+    "group": 12,
+    "concept": "Concession",
+    "challenge": false,
+    "text": "___ the heavy rain, the concert went ahead.",
+    "answers": [
+      "Despite"
+    ],
+    "why": "The heavy rain es un grupo nominal y encaja tras despite.",
+    "type": "Multiple choice",
+    "options": [
+      "Despite",
+      "Although",
+      "Even though",
+      "However"
+    ]
+  },
+  {
+    "id": "pass-12-2",
+    "group": 12,
+    "concept": "Concession",
+    "challenge": false,
+    "text": "In ___ of his lack of experience, he performed well.",
+    "answers": [
+      "spite"
+    ],
+    "why": "In spite of funciona como despite.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-12-3",
+    "group": 12,
+    "concept": "Concession",
+    "challenge": false,
+    "text": "Although she was injured, she won. / She won in ___ injured.",
+    "answers": [
+      "spite of being"
+    ],
+    "why": "In spite of admite gerundio.",
+    "type": "Key word transformation",
+    "keyword": "BEING"
+  },
+  {
+    "id": "pass-12-4",
+    "group": 12,
+    "concept": "Concession",
+    "challenge": false,
+    "text": "___ tired he was, he insisted on finishing.",
+    "answers": [
+      "However"
+    ],
+    "why": "However + adjetivo precede al sujeto en esta estructura concesiva.",
+    "type": "Multiple choice",
+    "options": [
+      "However",
+      "Despite",
+      "Whereas",
+      "Even if"
+    ]
+  },
+  {
+    "id": "pass-12-5",
+    "group": 12,
+    "concept": "Concession",
+    "challenge": false,
+    "text": "Despite the ___ that it was late, we kept working.",
+    "answers": [
+      "fact"
+    ],
+    "why": "The fact that permite introducir una oración completa después de despite.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-12-6",
+    "group": 12,
+    "concept": "Concession",
+    "challenge": false,
+    "text": "Try ___ I might, I couldn’t open the jar.",
+    "answers": [
+      "as",
+      "though"
+    ],
+    "why": "Try as I might es una fórmula concesiva equivalente a por más que lo intentara.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-12-7",
+    "group": 12,
+    "concept": "Concession",
+    "challenge": true,
+    "text": "Even ___ the seats were cheap, very few people came.",
+    "answers": [
+      "though"
+    ],
+    "why": "Even though introduce un hecho real en contraste con el resultado.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-12-8",
+    "group": 12,
+    "concept": "Concession",
+    "challenge": true,
+    "text": "Despite her objections, we proceeded. / We proceeded in ___ her objections.",
+    "answers": [
+      "spite of"
+    ],
+    "why": "La locución completa es in spite of.",
+    "type": "Multiple choice",
+    "options": [
+      "spite of",
+      "spite to",
+      "despite of",
+      "although"
+    ]
+  },
+  {
+    "id": "pass-12-9",
+    "group": 12,
+    "concept": "Concession",
+    "challenge": true,
+    "text": "No matter how hard he tried, he failed. / However ___, he failed.",
+    "answers": [
+      "hard he tried"
+    ],
+    "why": "However sustituye a no matter how y conserva el orden adjetivo o adverbio + sujeto + verbo.",
+    "type": "Key word transformation",
+    "keyword": "HARD"
+  },
+  {
+    "id": "pass-13-1",
+    "group": 13,
+    "concept": "Relative clauses",
+    "challenge": false,
+    "text": "The architect with ___ I worked has retired.",
+    "answers": [
+      "whom"
+    ],
+    "why": "La preposición with antepuesta requiere whom en registro formal.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-13-2",
+    "group": 13,
+    "concept": "Relative clauses",
+    "challenge": false,
+    "text": "The company ___ logo we designed has won an award.",
+    "answers": [
+      "whose"
+    ],
+    "why": "Whose relaciona la empresa con su logotipo.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-13-3",
+    "group": 13,
+    "concept": "Relative clauses",
+    "challenge": false,
+    "text": "She missed the last train, ___ meant walking home.",
+    "answers": [
+      "which"
+    ],
+    "why": "Which retoma toda la oración anterior después de la coma.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-13-4",
+    "group": 13,
+    "concept": "Relative clauses",
+    "challenge": false,
+    "text": "We interviewed ten people, none of ___ had industry experience.",
+    "answers": [
+      "whom"
+    ],
+    "why": "None of whom se refiere a personas.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-13-5",
+    "group": 13,
+    "concept": "Relative clauses",
+    "challenge": false,
+    "text": "The room where we met was tiny. / The room ___ was tiny.",
+    "answers": [
+      "in which we met",
+      "which we met in"
+    ],
+    "why": "Where puede reformularse mediante in which o dejando in al final.",
+    "type": "Key word transformation",
+    "keyword": "WHICH"
+  },
+  {
+    "id": "pass-13-6",
+    "group": 13,
+    "concept": "Relative clauses",
+    "challenge": false,
+    "text": "Anyone ___ to attend should register today.",
+    "answers": [
+      "wishing"
+    ],
+    "why": "Wishing to attend equivale a who wishes to attend.",
+    "type": "Multiple choice",
+    "options": [
+      "wishing",
+      "wishes",
+      "wished",
+      "who wishing"
+    ]
+  },
+  {
+    "id": "pass-13-7",
+    "group": 13,
+    "concept": "Relative clauses",
+    "challenge": true,
+    "text": "There were three proposals, two of ___ were rejected.",
+    "answers": [
+      "which"
+    ],
+    "why": "Después de of se usa which para cosas.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-13-8",
+    "group": 13,
+    "concept": "Relative clauses",
+    "challenge": true,
+    "text": "The scientist ___ research led to the discovery declined the prize.",
+    "answers": [
+      "whose"
+    ],
+    "why": "El trabajo de investigación pertenece a la científica.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "pass-13-9",
+    "group": 13,
+    "concept": "Relative clauses",
+    "challenge": true,
+    "text": "The documents ___ yesterday are already out of date.",
+    "answers": [
+      "published"
+    ],
+    "why": "Published equivale a which were published y modifica a documents.",
+    "type": "Multiple choice",
+    "options": [
+      "published",
+      "publishing",
+      "which published",
+      "were published"
+    ]
+  }
+]

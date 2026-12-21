@@ -2,7 +2,9 @@
 
 Entrenamiento personal para Cambridge C1 Advanced desde un B2 alto. La ruta de montaña combina gramática, vocabulario y comprensión lectora en sesiones cortas para móvil. Proyecto independiente con ejercicios originales.
 
-## Estado · 0.0.3
+## Estado · 0.0.4
+
+Las flechas inferiores cambian de etapa. Bosque de niebla y El glaciar añaden 72 ejercicios, incluidos 15 de transformación con corrección por variantes previstas. El banco total contiene 101 ejercicios. Desde Práctica se pueden encadenar rondas de diez preguntas, repasar errores y abrir favoritos.
 
 El mapa comienza abajo en el campamento. Sube hacia la cima o pulsa Plegar para ver el índice compacto.
 
@@ -37,4 +39,4 @@ El flujo de GitHub Actions comprueba los cambios de main y las solicitudes de in
 ## Datos personales
 
  
-La práctica funciona sin cuenta ni servidor de datos. Cada origen y navegador mantiene su propio historial. Borrar los datos del sitio elimina el progreso. La exportación e importación están pendientes. Mantén las copias fuera del repositorio público.
+La práctica funciona sin cuenta ni servidor de datos. Cada origen y navegador mantiene su propio historial. Borrar los datos del sitio elimina el progreso. En Práctica → Copias de seguridad puedes exportar e importar JSON. Importar sustituye los datos locales tras confirmación. Mantén las copias fuera del repositorio público.

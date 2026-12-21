@@ -2,7 +2,8 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import base from '../content/base-camp.json' with { type: 'json' }
 import ridge from '../content/ridge.json' with { type: 'json' }
-const bank = [...base, ...ridge]
+import pass from '../content/pass.json' with { type: 'json' }
+const bank = [...base, ...ridge,...pass]
 
 test('Identificadores y enunciados únicos', () => {
   assert.ok(bank.length > 0)
@@ -26,5 +27,22 @@ test('Cada tema tiene cuatro ejercicios y tres preguntas de reto independientes'
     const pool = ridge.filter(q => q.group === group)
     assert.equal(pool.filter(q => q.challenge).length, 3)
     assert.equal(pool.filter(q => !q.challenge).length, 4)
+  }
+})
+
+test('Las transformaciones conservan la palabra clave y el límite de palabras',()=>{
+  for (const q of pass.filter(q=>q.keyword)){
+    assert.equal(q.text.split(' / ').length,2)
+    for (const a of q.answers){
+      const tokens=a.toUpperCase().replace(/N'T/g,' NOT').replace(/I'D/g,'I HAD').split(' ')
+      assert.ok(tokens.includes(q.keyword) && tokens.length>=3 && tokens.length<=6,q.id)
+    }
+  }
+})
+test('El reto dispone de tres alternativas por cada lección nueva',()=>{
+  for(const n of [5,6,7,8,10,11,12,13]){
+    const rows=pass.filter(q=>q.group===n)
+    assert.equal(rows.filter(q=>q.challenge).length,3)
+    assert.equal(rows.filter(q=>!q.challenge).length,6)
   }
 })

@@ -23,3 +23,13 @@
 .compact .node span { background:transparent }
 .compact .node i { width:40px;height:40px;font-size:15px }
 .locate { text-align:center; font-size:.86rem; padding:13px 0 calc(13px + env(safe-area-inset-bottom)); color:#a0e5d7; margin:0; border:0; border-radius:0 }
+.zone1 .terrain { filter:hue-rotate(-48deg) saturate(.88) }
+.zone2 .terrain { filter:hue-rotate(32deg) brightness(1.13) }
+.switcher { display:flex; margin-top:auto; padding-bottom:env(safe-area-inset-bottom) }
+.switcher button { background:transparent; color:var(--mint); border:none; margin:0; text-align:center; font-size:.9rem; padding:11px 0 }
+.switcher button:first-child,.switcher button:last-child {width:23%;background:#173844;font-size:1.2rem}
+.mapPage header { padding-block:5px }
+.tools { display:flex; justify-content:space-between; align-items:center; padding:8px 0; gap:8px }
+.tools button, .star { width:auto; padding:9px 12px; font-size:.9rem }
+.tools small { letter-spacing:.03em }
+input[type=file] { font-size:.85rem }

@@ -1,11 +1,11 @@
 import {useLayoutEffect, useRef} from 'react'
-import {stages} from './route'
+import {stages,peaks} from './route'
 import './ascent.css'
 
 type Stop = {done:boolean; best?:number; count:number; size:number; pending:boolean}
-type Props = { stops:Stop[]; target:number; folded:boolean; toggle:()=>void; open:(n:number)=>void }
+type Props = { page:number; go:(n:number)=>void; stops:Stop[]; target:number; folded:boolean; toggle:()=>void; open:(n:number)=>void }
 
-function Landscape() {
+function Landscape({page}:{page:number}) {
   return <svg className="terrain" aria-hidden="true" viewBox="0 0 360 1080" preserveAspectRatio="none">
     <defs>
       <linearGradient id="sky" x2="0" y2="1">
@@ -52,40 +52,60 @@ function Landscape() {
     <path fill="#763f35" d="M232 1037 244 1007 258 1040Z"/>
     <path stroke="#fddca0" d="M205 1043 244 991 282 1049M288 997 328 1039" fill="none"/>
     <path fill="#ffcb78" d="m187 1038-6-10 5 2 1-13 8 13-2 8Z"/>
+    {page===1 && <g>
+      {[365,495,660,772,915].map((y,i)=><path key={y} transform={`translate(0 ${y})`}
+        d="M0 0 Q90 -40 180 0 T360 0 V52 Q270 30 180 48 T0 44Z" fill="#d3efe3" opacity={0.10+i*.023}/>)}
+      <path d="M360 380 Q340 390 315 435 L330 450 308 491 320 511 284 565 360 537Z" fill="#a3d8e6"/>
+      <path d="M360 380 L319 434 334 450 312 491 324 511 288 564" fill="none" stroke="#ebfcfa" strokeWidth="5"/>
+      <g transform="translate(22 706)">
+        <path d="M0 28H60V62H0Z" fill="#723e2a"/><path d="M-7 30 13 7H45L66 30Z" fill="#d89e61"/>
+        <path d="M9 39h12v13H9ZM38 39h12v13H38Z" fill="#ffe395"/>
+      </g>
+    </g>}
+    {page===2 && <g>
+      <path fill="#d0ecfa" opacity=".8" d="M0 942 60 890 109 902 190 868 294 879 360 859V929L222 955 147 939 45 975 0 967Z"/>
+      <path fill="#85baca" d="M0 942 60 890 98 898 58 904 52 928 41 914Z M360 860 314 904 292 910 256 932 296 896Z"/>
+      <path fill="#e1eff5" opacity=".7" d="M0 413 112 306 61 385 70 401 13 479 0 500ZM360 479 299 530 311 530 244 635 322 565 360 545Z"/>
+      {Array.from({length:100},(_,i)=><circle key={i} cx={(i*97)%360} cy={(i*139)%1050} r={1+i%3*.45} fill="white" opacity=".65"/>)}
+    </g>}
     <path d="M112 950C-5 843 333 855 242 750S16 665 112 550 337 457 242 350 31 246 112 150" fill="none" stroke="#173b46" strokeWidth="13" opacity=".45"/>
     <path d="M112 950C-5 843 333 855 242 750S16 665 112 550 337 457 242 350 31 246 112 150" fill="none" stroke="#fff1ca" strokeWidth="4" strokeDasharray="4 10" strokeLinecap="round"/>
   </svg>
 }
 
-export default function Ascent({stops,target,folded,toggle,open}:Props) {
+export default function Ascent({page,go,stops,target,folded,toggle,open}:Props) {
   const panel=useRef<HTMLElement>(null)
   const done=stops.filter(s=>s.done).length
   function locate() {
     const view=panel.current
     if(view) view.scrollTop=view.scrollHeight*(950-target*200)/1080-view.clientHeight*.69
   }
-  useLayoutEffect(()=>{ if(!folded) locate() },[target,folded])
-  return <div className="expedition">
+  useLayoutEffect(()=>{ if(!folded) locate() },[page,target,folded])
+  return <div className={"expedition zone"+page}>
     <div className="summit">
-      <small>ETAPA 01 · GRAMÁTICA</small>
-      <h1>La primera cresta</h1>
+      <small>ETAPA 0{page+1} · GRAMÁTICA</small>
+      <h1>{peaks[page]}</h1>
       <button onClick={toggle} aria-expanded={!folded} aria-controls="trail">{folded?'Ver mapa':'Plegar'}</button>
       <div className="track"><div style={{width: done*20+'%'}}/></div>
       <p>{done}/5 completadas <span>{folded?'Resumen de etapa':'↑ Sube hacia la cima'}</span></p>
     </div>
     <nav id="trail" ref={panel} aria-label="Ruta de aprendizaje" className={folded?'compact':'viewport'} key={String(folded)}>
       <div className="trail">
-        {!folded && <Landscape/>}
-        {stages.map(([title],n)=>{
+        {!folded && <Landscape page={page}/>}
+        {stages.slice(page*5,page*5+5).map(([title],n)=>{
           const s=stops[n]
           return <button key={title} className={'node '+(s.done?'done ':'')+(n===4?'goal':'')} aria-current={n===target?'step':undefined}
             style={{top:(950-200*n)/10.8+'%'}} onClick={()=>open(n)}>
-            <i>{s.done?'✓':n===4?'⚑':'0'+n}</i>
+            <i>{s.done?'✓':n===4?'⚑':String(page*5+n).padStart(2,'0')}</i>
             <span>{title}<small>{s.pending?'Reanudar · '+s.count+'/'+s.size:s.best!==undefined?'Récord · '+s.best+'/'+s.size:s.size+' ejercicios'}</small></span>
           </button>
         })}
       </div>
     </nav>
-    {!folded && <button className="locate" onClick={locate}>◎ Volver a mi parada</button>}
+    <div className="switcher">
+      <button disabled={!page} onClick={()=>go(page-1)} aria-label="Etapa anterior">←</button>
+      <button onClick={folded?toggle:locate}>{folded?'Abrir mapa':'◎ Mi parada'} · {page+1}/{peaks.length}</button>
+      <button disabled={page===peaks.length-1} onClick={()=>go(page+1)} aria-label="Etapa siguiente">→</button>
+    </div>
   </div>
 }
