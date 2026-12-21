@@ -1,0 +1,53 @@
+[
+  {
+    "id": "bc-01", "type": "Collocations", "concept": "cast doubt on",
+    "text": "The latest findings ___ doubt on the reliability of the original estimates.",
+    "options": ["throw away", "cast", "lay", "place"],
+    "answers": ["cast"],
+    "why": "Cast doubt on significa poner en duda. También se dice throw doubt on, pero throw away significa tirar o desechar."
+  },
+  {
+    "id": "bc-02", "type": "Open cloze", "concept": "no sooner … than",
+    "text": "No sooner had we reached the summit ___ the fog began to lift.",
+    "answers": ["than"],
+    "why": "No sooner se combina con than. Con hardly o scarcely usarías when. Al ir al principio se invierten had y el sujeto."
+  },
+  {
+    "id": "bc-03", "type": "Word formation", "concept": "lead → misleading",
+    "text": "The graph was technically accurate but deeply ___, as it excluded the busiest month.",
+    "root": "LEAD", "answers": ["misleading"],
+    "why": "Misleading describe algo que induce a error. Misled describe a quien ha recibido una impresión equivocada."
+  },
+  {
+    "id": "bc-04", "type": "Inversion", "concept": "only after",
+    "text": "Only after the proofs had been printed ___ the missing paragraph.",
+    "options": ["we noticed", "had we notice", "we did notice", "did we notice"],
+    "answers": ["did we notice"],
+    "why": "Con Only after al principio, la inversión se produce en la oración principal. En pasado simple usamos did + sujeto + infinitivo."
+  },
+  {
+    "id": "bc-05", "type": "Open cloze", "concept": "however + adjective",
+    "text": "___ convincing the argument may sound, it rests on a false assumption.",
+    "answers": ["however"],
+    "why": "However + adjetivo + sujeto + verbo expresa concesión. Equivale aquí a No matter how convincing, pero solo cabe una palabra."
+  },
+  {
+    "id": "bc-06", "type": "Word formation", "concept": "foresee → unforeseen",
+    "text": "The event was cancelled due to ___ circumstances that nobody had anticipated.",
+    "root": "FORESEE", "answers": ["unforeseen"],
+    "why": "Unforeseen circumstances son circunstancias imprevistas. Se añade un- al participio irregular foreseen."
+  },
+  {
+    "id": "bc-07", "type": "Phrasal verbs", "concept": "bear out",
+    "text": "The figures ___ the editor’s claim that print sales are recovering.",
+    "options": ["brush up on", "fall through", "bear out", "come down with"],
+    "answers": ["bear out"],
+    "why": "Bear out significa corroborar. The figures bear out the claim equivale a The figures support the claim."
+  },
+  {
+    "id": "bc-08", "type": "Open cloze", "concept": "hardly … when",
+    "text": "Hardly had the new timetable been announced ___ complaints began to pour in.",
+    "answers": ["when", "before"],
+    "why": "Hardly had … when expresa que apenas transcurrió tiempo. Before también es posible aquí. Recuerda el contraste con no sooner … than."
+  }
+]

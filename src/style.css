@@ -1,0 +1,22 @@
+:root { color-scheme: dark; font: 16px/1.5 system-ui,sans-serif; color: #f3fbfa; --mint: #75eac0 }
+* { box-sizing: border-box }
+main { max-width: 500px; margin: auto; padding: 0 18px 30px }
+header { display: flex; justify-content: space-between; align-items: center; padding: 20px 2px }
+small, header, footer { letter-spacing: .1em; font-weight: 700 }
+header span, small, footer { font-size: .73rem; color: var(--mint) }
+section { padding: 18px; border-radius: 20px; background: linear-gradient(90deg,#103944 5%,transparent),url('./ridge.svg') center/cover }
+section p { font-size: .85rem; margin: 6px 0 0 }
+.track { background: #092431aa; height: 6px; border-radius: 6px; overflow: hidden }
+.track div { height: 100%; background: var(--mint) }
+h1 { margin: 3px 0 18px; font-size: 1.65rem }
+article { padding: 24px 2px 6px; overflow-wrap: anywhere }
+h2 { font-size: 1.35rem; line-height: 1.45; margin: 9px 0 22px; font-weight: 550 }
+button, input { width: 100%; background: #163440; border: 1px solid #33515b; color: inherit; font: inherit; border-radius: 14px; padding: 14px; margin: 5px 0; text-align: left }
+button { cursor: pointer }
+button b { color: var(--mint); padding-right: 14px }
+.primary { background: var(--mint); color: #082630; font-weight: bold; text-align: center }
+button:disabled { opacity: .5 }
+button:active { transform: scale(.99) }
+strong { color: var(--mint) }
+.miss, [role=alert] { color: #ffb38b }
+footer { text-align: center; color: #a4bbbf; padding-top: 16px; font-weight: 400 }
