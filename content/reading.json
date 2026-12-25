@@ -1,0 +1,510 @@
+[
+  {
+    "title": "The missing contour",
+    "items": [
+      {
+        "text": "Our first clue came from a box of maps that had been gathering ___ in the town archives for decades.",
+        "answers": [
+          "dust"
+        ],
+        "why": "Gather dust describe algo que pasa mucho tiempo sin usarse. El archivo y decades apuntan al abandono.",
+        "options": [
+          "dust",
+          "dirt",
+          "sand",
+          "soil"
+        ]
+      },
+      {
+        "text": "A pencilled line on one of them caught my ___ as I was putting it away.",
+        "answers": [
+          "eye"
+        ],
+        "why": "Catch someone’s eye significa llamar su atención. Sight aparece en catch sight of cuando tú alcanzas a ver algo.",
+        "options": [
+          "eye",
+          "sight",
+          "view",
+          "look"
+        ]
+      },
+      {
+        "text": "The line bore a striking ___ to a footpath behind my grandfather’s house.",
+        "answers": [
+          "resemblance"
+        ],
+        "why": "Bear a striking resemblance to es la combinación habitual para indicar un gran parecido. Fíjate en el verbo bore.",
+        "options": [
+          "resemblance",
+          "reflection",
+          "impression",
+          "agreement"
+        ]
+      },
+      {
+        "text": "Only then ___ I realise that the map showed a route everyone believed to be lost.",
+        "answers": [
+          "did"
+        ],
+        "why": "Only then al principio provoca inversión. Realise está en forma base y el relato está en pasado simple.",
+        "options": [
+          "did",
+          "had",
+          "was",
+          "would"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "A warning in the margin",
+    "items": [
+      {
+        "text": "I wish I ___ paid closer attention to a note in the margin before we set off.",
+        "answers": [
+          "had"
+        ],
+        "why": "El narrador se arrepiente de algo anterior a la salida. Wish más pasado perfecto expresa ese arrepentimiento."
+      },
+      {
+        "text": "It warned walkers not to cross the stream ___ the water was below a red mark on the bank.",
+        "answers": [
+          "unless"
+        ],
+        "why": "La marca señala la excepción a la prohibición. Unless equivale aquí a except if."
+      },
+      {
+        "text": "By the time we reached the crossing, the mark had ___ completely submerged.",
+        "answers": [
+          "been"
+        ],
+        "why": "La señal recibe la acción y had sitúa la inundación antes de la llegada. Se necesita el participio de be."
+      },
+      {
+        "text": "Had it not been ___ a shepherd who knew a way round, we would have had to turn back.",
+        "answers": [
+          "for"
+        ],
+        "why": "Had it not been for introduce el factor que evitó la vuelta. La inversión permite omitir if."
+      }
+    ]
+  },
+  {
+    "title": "A door in the hillside",
+    "items": [
+      {
+        "text": "Beyond the stream stood a hut whose original purpose remained a matter of ___ even among local historians.",
+        "answers": [
+          "speculation"
+        ],
+        "why": "A matter of speculation implica que se barajan hipótesis. Even among local historians subraya la incertidumbre.",
+        "options": [
+          "speculation",
+          "objection",
+          "consideration",
+          "conclusion"
+        ]
+      },
+      {
+        "text": "The shepherd, to ___ we owed our safe crossing, knew the family who owned it.",
+        "answers": [
+          "whom"
+        ],
+        "why": "To está delante del relativo y el antecedente es una persona. En esta construcción formal corresponde whom.",
+        "options": [
+          "whom",
+          "who",
+          "which",
+          "whose"
+        ]
+      },
+      {
+        "text": "He arranged for us to have the rusty lock ___ with the owners’ permission.",
+        "answers": [
+          "replaced"
+        ],
+        "why": "Los excursionistas encargan el trabajo. Have más objeto y participio presenta el servicio recibido.",
+        "options": [
+          "replaced",
+          "replacing",
+          "replace",
+          "to replace"
+        ]
+      },
+      {
+        "text": "Inside, we found what appeared to ___ the remains of a small printing press.",
+        "answers": [
+          "be"
+        ],
+        "why": "Appear va seguido de infinitivo. The remains identifica lo que parecía ser el objeto y exige be.",
+        "options": [
+          "be",
+          "have",
+          "being",
+          "been"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "The last print run",
+    "items": [
+      {
+        "text": "The press had clearly been out of use ___ several decades, yet a sheet of paper was still caught in the rollers.",
+        "answers": [
+          "for"
+        ],
+        "why": "Several decades mide una duración. Since necesitaría un punto de partida."
+      },
+      {
+        "text": "It was the first time any of us ___ seen a weather chart printed entirely by hand.",
+        "answers": [
+          "had"
+        ],
+        "why": "Con it was the first time miramos hacia atrás desde un momento pasado. De ahí had seen."
+      },
+      {
+        "text": "Someone had been keeping records right up ___ the day the hut closed.",
+        "answers": [
+          "to",
+          "until"
+        ],
+        "why": "Right up to y right up until indican que los registros siguieron hasta ese mismo día."
+      },
+      {
+        "text": "The charts were to ___ been sent to the coast the following morning, but the road collapsed that night.",
+        "answers": [
+          "have"
+        ],
+        "why": "El plan previsto nunca llegó a cumplirse. Was o were to have más participio expresa el plan frustrado y been sent conserva la pasiva."
+      }
+    ]
+  },
+  {
+    "title": "An interview at the harbour",
+    "items": [
+      {
+        "text": "A retired printer asked us ___ or not we had found a brass key in the hut.",
+        "answers": [
+          "whether"
+        ],
+        "why": "Cuando or not sigue inmediatamente al nexo de una pregunta indirecta, usa whether."
+      },
+      {
+        "text": "She admitted ___ having hidden one beneath the press on her last day at work.",
+        "answers": [
+          "to"
+        ],
+        "why": "Admit to admite un gerundio. Aunque admit having también es posible, el hueco pide una palabra."
+      },
+      {
+        "text": "She warned us ___ forcing open the drawer it belonged to, as the wood was fragile.",
+        "answers": [
+          "against"
+        ],
+        "why": "Warn someone against doing something expresa una advertencia. La forma forcing descarta not to."
+      },
+      {
+        "text": "Instead, she insisted ___ coming back with us to open it herself.",
+        "answers": [
+          "on",
+          "upon"
+        ],
+        "why": "Insist on o upon más gerundio indica que la propia impresora se empeñó en acompañarnos."
+      }
+    ]
+  },
+  {
+    "title": "The drawer",
+    "items": [
+      {
+        "text": "To our ___, the drawer contained hundreds of letters from fishing crews.",
+        "answers": [
+          "astonishment"
+        ],
+        "why": "Tras el posesivo our necesitas el nombre de la emoción. To our astonishment presenta el hallazgo inesperado.",
+        "root": "ASTONISH"
+      },
+      {
+        "text": "Several praised the ___ of the forecasts during a particularly stormy winter.",
+        "answers": [
+          "accuracy"
+        ],
+        "why": "The y of rodean un sustantivo. Accurate pierde la terminación -ate al formar accuracy.",
+        "root": "ACCURATE"
+      },
+      {
+        "text": "One captain described how a ___ report from another station had sent him in the wrong direction.",
+        "answers": [
+          "misleading"
+        ],
+        "why": "El informe provocó el error. Mis- aporta la idea de guiar mal y -ing describe la causa.",
+        "root": "LEAD"
+      },
+      {
+        "text": "For crews without radios, the charts were so useful that captains described them as absolutely ___, beyond any price.",
+        "answers": [
+          "invaluable"
+        ],
+        "why": "Beyond any price significa que su valor es incalculable. Invaluable tiene ese sentido positivo, aunque empiece por in-.",
+        "root": "VALUE"
+      }
+    ]
+  },
+  {
+    "title": "The cost of a forecast",
+    "items": [
+      {
+        "text": "The letters prompted us to look ___ how the station had paid for its supplies.",
+        "answers": [
+          "into"
+        ],
+        "why": "Look into equivale a investigar. La pregunta indirecta indica qué querían averiguar."
+      },
+      {
+        "text": "It turned out that the printers had relied almost entirely ___ donations from the fishing community.",
+        "answers": [
+          "on",
+          "upon"
+        ],
+        "why": "Rely on o upon introduce aquello de lo que se depende."
+      },
+      {
+        "text": "Even the paper had been supplied free ___ charge by a mill downstream.",
+        "answers": [
+          "of"
+        ],
+        "why": "Free of charge significa gratis. La fábrica donaba el papel."
+      },
+      {
+        "text": "In return, the station had provided the mill ___ daily estimates of river levels.",
+        "answers": [
+          "with"
+        ],
+        "why": "En provide someone with something, with presenta lo que recibe la fábrica."
+      }
+    ]
+  },
+  {
+    "title": "The campaign",
+    "items": [
+      {
+        "text": "We decided to draw public ___ to the abandoned station by holding an exhibition.",
+        "answers": [
+          "attention"
+        ],
+        "why": "Draw attention to dirige las miradas hacia algo. Para interest sería habitual arouse interest in.",
+        "options": [
+          "attention",
+          "interest",
+          "notice",
+          "regard"
+        ]
+      },
+      {
+        "text": "The local paper agreed to ___ a feature on the printers who had worked there.",
+        "answers": [
+          "run"
+        ],
+        "why": "Un periódico puede run a feature, publicar un reportaje. El sujeto descarta las acepciones teatrales.",
+        "options": [
+          "run",
+          "perform",
+          "play",
+          "enter"
+        ]
+      },
+      {
+        "text": "The response was so ___ that we had to book a larger hall.",
+        "answers": [
+          "overwhelming"
+        ],
+        "why": "El cambio de sala apunta a una respuesta masiva. Overwhelming describe el efecto de esa respuesta.",
+        "options": [
+          "overwhelming",
+          "overcome",
+          "overdue",
+          "overlooked"
+        ]
+      },
+      {
+        "text": "All proceeds would go towards ___ the cost of restoring the press.",
+        "answers": [
+          "covering"
+        ],
+        "why": "Cover the cost significa sufragar el coste. Towards es preposición y rige la forma en -ing.",
+        "options": [
+          "covering",
+          "wrapping",
+          "resolving",
+          "balancing"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Opening night",
+    "items": [
+      {
+        "text": "Two hours before the exhibition was due to open, the power supply ___ without warning.",
+        "answers": [
+          "failed"
+        ],
+        "why": "A power supply fails cuando deja de funcionar. El fallo explica la búsqueda de un generador.",
+        "options": [
+          "failed",
+          "fell",
+          "dropped",
+          "missed"
+        ]
+      },
+      {
+        "text": "A neighbour offered to lend us a generator, but that arrangement fell ___ when his van broke down.",
+        "answers": [
+          "through"
+        ],
+        "why": "Fall through se usa cuando un plan no llega a realizarse. Fall short indica que algo resulta insuficiente.",
+        "options": [
+          "through",
+          "apart",
+          "short",
+          "behind"
+        ]
+      },
+      {
+        "text": "Just as we were about to call the whole thing ___, the lights came back on.",
+        "answers": [
+          "off"
+        ],
+        "why": "Call something off equivale a cancelar un acto previsto. La partícula aparece después del objeto.",
+        "options": [
+          "off",
+          "away",
+          "out",
+          "down"
+        ]
+      },
+      {
+        "text": "We ended ___ turning people away because the hall was full.",
+        "answers": [
+          "up"
+        ],
+        "why": "End up más gerundio expresa un desenlace imprevisto. Habían estado a punto de cancelar y acabaron llenando la sala.",
+        "options": [
+          "up",
+          "in",
+          "on",
+          "over"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "What to preserve",
+    "items": [
+      {
+        "text": "The exhibition raised enough money to repair the press, but there was little ___ about what to do next.",
+        "answers": [
+          "agreement"
+        ],
+        "why": "Little cuantifica un nombre incontable. La oposición que sigue muestra que faltaba consenso.",
+        "root": "AGREE"
+      },
+      {
+        "text": "Some residents wanted an exact ___ of the original workshop, down to the last detail.",
+        "answers": [
+          "reconstruction"
+        ],
+        "why": "Se trata de reproducir un espacio anterior. El prefijo re- expresa esa repetición y -ion forma el nombre.",
+        "root": "CONSTRUCT"
+      },
+      {
+        "text": "Others argued that a working studio would be more ___ to local schools than a museum.",
+        "answers": [
+          "beneficial"
+        ],
+        "why": "Después de more y antes de to local schools necesitas un adjetivo que indique utilidad. Se escribe beneficial.",
+        "root": "BENEFIT"
+      },
+      {
+        "text": "A compromise was ___ reached after three months of public meetings.",
+        "answers": [
+          "eventually"
+        ],
+        "why": "El adverbio modifica was reached. Eventually indica el resultado final tras meses de debate.",
+        "root": "EVENTUAL"
+      }
+    ]
+  },
+  {
+    "title": "The apprenticeship",
+    "items": [
+      {
+        "text": "What surprised us ___ of all was the number of teenagers who volunteered to learn the trade.",
+        "answers": [
+          "most"
+        ],
+        "why": "Of all exige aquí el superlativo. La oración introducida por what funciona como sujeto de was."
+      },
+      {
+        "text": "So keen ___ the volunteers that several arrived an hour before the first session.",
+        "answers": [
+          "were"
+        ],
+        "why": "So keen al principio provoca inversión. El sujeto plural y el pasado de arrived piden were."
+      },
+      {
+        "text": "Having ___ shown how to set the type, they printed their names on scraps of paper.",
+        "answers": [
+          "been"
+        ],
+        "why": "Los aprendices recibieron la demostración antes de imprimir. Having been shown combina anterioridad y pasiva."
+      },
+      {
+        "text": "It was only when we saw the first proofs ___ we realised the letters had been set in the wrong order.",
+        "answers": [
+          "that"
+        ],
+        "why": "It was only when introduce el momento destacado. That enlaza ese foco con la oración principal."
+      }
+    ]
+  },
+  {
+    "title": "A new edition",
+    "items": [
+      {
+        "text": "A year later, our first ___ was ready to leave the workshop.",
+        "answers": [
+          "publication"
+        ],
+        "why": "First determina un nombre singular. Publication designa aquí la obra impresa.",
+        "root": "PUBLISH"
+      },
+      {
+        "text": "It was a map of the rediscovered path, with detailed notes on its ___ for walkers with limited mobility.",
+        "answers": [
+          "accessibility"
+        ],
+        "why": "Its exige un sustantivo. El contexto pregunta en qué medida se puede recorrer el camino. Accessible pasa a accessibility.",
+        "root": "ACCESS"
+      },
+      {
+        "text": "Where the route crossed the stream, a warning was printed in ___ red letters.",
+        "answers": [
+          "unmistakable",
+          "unmistakeable"
+        ],
+        "why": "El aviso debía distinguirse con claridad. Unmistakable indica que no se puede confundir y también se documenta la grafía con e.",
+        "root": "MISTAKE"
+      },
+      {
+        "text": "The retired printer had the ___ of handing the first copy to the shepherd who had helped us across.",
+        "answers": [
+          "satisfaction"
+        ],
+        "why": "Have the satisfaction of más gerundio expresa el placer de realizar una acción. El nombre cambia la terminación de satisfy.",
+        "root": "SATISFY"
+      }
+    ]
+  }
+]

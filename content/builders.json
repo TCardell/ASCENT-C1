@@ -1,0 +1,848 @@
+[
+  {
+    "id": "build-01",
+    "group": 1,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "Only then did we realise the scale of the problem."
+    ],
+    "why": "Tras Only then necesitas did porque el verbo principal está en pasado simple. Did ya expresa el pasado, por eso aparece realise.",
+    "type": "Sentence builder",
+    "parts": [
+      "Only then",
+      "did",
+      "we",
+      "realise",
+      "the scale of the problem."
+    ]
+  },
+  {
+    "id": "build-02",
+    "group": 2,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "If I had listened, I would not be in trouble now."
+    ],
+    "why": "La condición pertenece al pasado, pero now sitúa la consecuencia en el presente. Elige would be en vez de would have been.",
+    "type": "Sentence builder",
+    "parts": [
+      "If I had listened,",
+      "I",
+      "would not",
+      "be",
+      "in trouble now."
+    ]
+  },
+  {
+    "id": "build-03",
+    "group": 3,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "They must have forgotten the appointment."
+    ],
+    "why": "Después del modal usa have, incluso con he o she. El participio forgotten lleva la deducción al pasado.",
+    "type": "Sentence builder",
+    "parts": [
+      "They",
+      "must",
+      "have",
+      "forgotten",
+      "the appointment."
+    ]
+  },
+  {
+    "id": "build-05",
+    "group": 5,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "I wish my neighbours would turn down the music."
+    ],
+    "why": "Una conducta que te molesta y que quieres que cambie suele expresarse con wish + sujeto + would.",
+    "type": "Sentence builder",
+    "parts": [
+      "I wish",
+      "my neighbours",
+      "would",
+      "turn down",
+      "the music."
+    ]
+  },
+  {
+    "id": "build-06",
+    "group": 6,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "It’s high time we took this warning seriously."
+    ],
+    "why": "Aunque urge actuar ahora, high time pide un pasado. Take something seriously mantiene el objeto entre verbo y adverbio.",
+    "type": "Sentence builder",
+    "parts": [
+      "It’s high time",
+      "we",
+      "took",
+      "this warning",
+      "seriously."
+    ]
+  },
+  {
+    "id": "build-07",
+    "group": 7,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "I’ll never forget seeing the sea for the first time."
+    ],
+    "why": "Forget seeing se refiere a un recuerdo. Forget to do significa que dejaste una tarea pendiente.",
+    "type": "Sentence builder",
+    "parts": [
+      "I’ll never",
+      "forget",
+      "seeing",
+      "the sea",
+      "for the first time."
+    ]
+  },
+  {
+    "id": "build-08",
+    "group": 8,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "Had it not been for the delay, we would have arrived on time."
+    ],
+    "why": "En una condición negativa invertida, not se coloca después del sujeto. No contraigas had con not delante de it.",
+    "type": "Sentence builder",
+    "parts": [
+      "Had it",
+      "not",
+      "been",
+      "for the delay,",
+      "we would have arrived on time."
+    ]
+  },
+  {
+    "id": "build-10",
+    "group": 10,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The missing documents are thought to have been destroyed."
+    ],
+    "why": "Se cree ahora que alguien los destruyó antes. To have indica anterioridad y been destroyed mantiene la pasiva.",
+    "type": "Sentence builder",
+    "parts": [
+      "The missing documents",
+      "are thought",
+      "to have",
+      "been",
+      "destroyed."
+    ]
+  },
+  {
+    "id": "build-11",
+    "group": 11,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "We had the windows replaced by a local firm."
+    ],
+    "why": "El objeto entre had y replaced indica que recibiste el servicio. We had replaced the windows significaría que lo hiciste tú.",
+    "type": "Sentence builder",
+    "parts": [
+      "We",
+      "had",
+      "the windows",
+      "replaced",
+      "by a local firm."
+    ]
+  },
+  {
+    "id": "build-12",
+    "group": 12,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "Despite having very little time, we finished the job."
+    ],
+    "why": "Despite admite having. Si quieres usar we had, cambia a although o incluye the fact that.",
+    "type": "Sentence builder",
+    "parts": [
+      "Despite",
+      "having",
+      "very little time,",
+      "we",
+      "finished the job."
+    ]
+  },
+  {
+    "id": "build-13",
+    "group": 13,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The woman to whom I spoke was the curator."
+    ],
+    "why": "Con una preposición delante del relativo se usa whom para personas. En lenguaje informal puedes dejar to al final.",
+    "type": "Sentence builder",
+    "parts": [
+      "The woman",
+      "to whom",
+      "I",
+      "spoke",
+      "was the curator."
+    ]
+  },
+  {
+    "id": "build-15",
+    "group": 15,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "By the time I arrived, the guests had already gone home."
+    ],
+    "why": "Compara I arrived, el punto de referencia, con had gone, la acción anterior. Already suele ir entre auxiliar y participio.",
+    "type": "Sentence builder",
+    "parts": [
+      "By the time I arrived,",
+      "the guests",
+      "had",
+      "already",
+      "gone home."
+    ]
+  },
+  {
+    "id": "build-16",
+    "group": 16,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "This is the best meal I have ever had."
+    ],
+    "why": "Con un superlativo que evalúa la experiencia hasta hoy, el presente perfecto conecta el pasado con el presente.",
+    "type": "Sentence builder",
+    "parts": [
+      "This is",
+      "the best meal",
+      "I",
+      "have",
+      "ever had."
+    ]
+  },
+  {
+    "id": "build-17",
+    "group": 17,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "By next June, she will have finished her degree."
+    ],
+    "why": "El auxiliar will se une a have y al participio para presentar un resultado ya alcanzado en una fecha futura.",
+    "type": "Sentence builder",
+    "parts": [
+      "By next June,",
+      "she",
+      "will have",
+      "finished",
+      "her degree."
+    ]
+  },
+  {
+    "id": "build-18",
+    "group": 18,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "I was on the point of leaving."
+    ],
+    "why": "Of exige un gerundio. Otra estructura posible es I was about to leave, con infinitivo.",
+    "type": "Sentence builder",
+    "parts": [
+      "I",
+      "was",
+      "on the point",
+      "of",
+      "leaving."
+    ]
+  },
+  {
+    "id": "build-20",
+    "group": 20,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "Can you tell me how long the journey usually takes?"
+    ],
+    "why": "Después de la introducción interrogativa usa el orden de una afirmación. No añadas does al verbo subordinado.",
+    "type": "Sentence builder",
+    "parts": [
+      "Can you tell me",
+      "how long",
+      "the journey",
+      "usually",
+      "takes?"
+    ]
+  },
+  {
+    "id": "build-21",
+    "group": 21,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "She denied having taken the money."
+    ],
+    "why": "El gerundio perfecto enfatiza que la acción negada sería anterior a la declaración.",
+    "type": "Sentence builder",
+    "parts": [
+      "She",
+      "denied",
+      "having",
+      "taken",
+      "the money."
+    ]
+  },
+  {
+    "id": "build-22",
+    "group": 22,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The doctor advised me not to lift heavy objects."
+    ],
+    "why": "El objeto señala quién recibe el consejo. Para negarlo coloca not delante de to.",
+    "type": "Sentence builder",
+    "parts": [
+      "The doctor",
+      "advised",
+      "me",
+      "not to",
+      "lift heavy objects."
+    ]
+  },
+  {
+    "id": "build-23",
+    "group": 23,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The committee requested that the chair be replaced."
+    ],
+    "why": "En el subjuntivo formal, be no cambia con el sujeto. Replaced señala que el presidente recibe la acción.",
+    "type": "Sentence builder",
+    "parts": [
+      "The committee",
+      "requested",
+      "that",
+      "the chair",
+      "be replaced."
+    ]
+  },
+  {
+    "id": "build-25",
+    "group": 25,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The two accounts appear to be mutually incompatible."
+    ],
+    "why": "Incompatible admite with si se explicita el segundo elemento. Mutual indica reciprocidad, mientras que el prefijo in- invierte el significado de compatible.",
+    "type": "Sentence builder",
+    "parts": [
+      "The two accounts",
+      "appear",
+      "to be",
+      "mutually",
+      "incompatible."
+    ]
+  },
+  {
+    "id": "build-26",
+    "group": 26,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "Their refusal to cooperate came as a surprise."
+    ],
+    "why": "Refusal conserva el complemento con to de refuse. Come as a surprise significa resultar inesperado.",
+    "type": "Sentence builder",
+    "parts": [
+      "Their refusal",
+      "to cooperate",
+      "came",
+      "as",
+      "a surprise."
+    ]
+  },
+  {
+    "id": "build-27",
+    "group": 27,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The revised plan is considerably more practical."
+    ],
+    "why": "Para intensificar un comparativo emplea considerably, much o far. Very more no funciona.",
+    "type": "Sentence builder",
+    "parts": [
+      "The revised plan",
+      "is",
+      "considerably",
+      "more",
+      "practical."
+    ]
+  },
+  {
+    "id": "build-28",
+    "group": 28,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The damage was almost entirely avoidable."
+    ],
+    "why": "Almost limita a entirely. El sufijo -able transforma avoid en un adjetivo que indica posibilidad.",
+    "type": "Sentence builder",
+    "parts": [
+      "The damage",
+      "was",
+      "almost",
+      "entirely",
+      "avoidable."
+    ]
+  },
+  {
+    "id": "build-30",
+    "group": 30,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The residents objected to being filmed without permission."
+    ],
+    "why": "Being filmed coloca en pasiva el gerundio exigido por to. Los vecinos son quienes aparecen en la grabación.",
+    "type": "Sentence builder",
+    "parts": [
+      "The residents",
+      "objected",
+      "to",
+      "being filmed",
+      "without permission."
+    ]
+  },
+  {
+    "id": "build-31",
+    "group": 31,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The number of visitors is consistent with our forecast."
+    ],
+    "why": "The number es singular, aunque visitors sea plural. Consistent with indica que dos datos encajan.",
+    "type": "Sentence builder",
+    "parts": [
+      "The number",
+      "of visitors",
+      "is",
+      "consistent with",
+      "our forecast."
+    ]
+  },
+  {
+    "id": "build-32",
+    "group": 32,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The award was presented to the youngest finalist."
+    ],
+    "why": "Al poner el premio como sujeto de la pasiva, to introduce a la persona que lo recibe.",
+    "type": "Sentence builder",
+    "parts": [
+      "The award",
+      "was",
+      "presented",
+      "to",
+      "the youngest finalist."
+    ]
+  },
+  {
+    "id": "build-33",
+    "group": 33,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "She is not used to being criticised."
+    ],
+    "why": "Being criticised es el gerundio pasivo después de be used to. Used to be criticised aludiría a un hábito pasado.",
+    "type": "Sentence builder",
+    "parts": [
+      "She",
+      "is not",
+      "used to",
+      "being",
+      "criticised."
+    ]
+  },
+  {
+    "id": "build-35",
+    "group": 35,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "We have yet to reach a final decision."
+    ],
+    "why": "Have yet to expresa que algo sigue pendiente. Reach a decision describe el resultado de deliberar.",
+    "type": "Sentence builder",
+    "parts": [
+      "We",
+      "have yet",
+      "to reach",
+      "a final",
+      "decision."
+    ]
+  },
+  {
+    "id": "build-36",
+    "group": 36,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The committee is fully aware of the risks."
+    ],
+    "why": "Fully modifica aware y of introduce aquello que se conoce. Aprende ambas combinaciones juntas.",
+    "type": "Sentence builder",
+    "parts": [
+      "The committee",
+      "is",
+      "fully",
+      "aware of",
+      "the risks."
+    ]
+  },
+  {
+    "id": "build-37",
+    "group": 37,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The new evidence casts doubt on his account."
+    ],
+    "why": "Account aquí es una versión de los hechos. Cast doubt on pone en entredicho su fiabilidad.",
+    "type": "Sentence builder",
+    "parts": [
+      "The new evidence",
+      "casts",
+      "doubt",
+      "on",
+      "his account."
+    ]
+  },
+  {
+    "id": "build-38",
+    "group": 38,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "We took their concerns into account."
+    ],
+    "why": "El objeto puede situarse entre take y into. Con un objeto largo también es habitual take into account + objeto.",
+    "type": "Sentence builder",
+    "parts": [
+      "We",
+      "took",
+      "their concerns",
+      "into",
+      "account."
+    ]
+  },
+  {
+    "id": "build-40",
+    "group": 40,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "They called it off at the last minute."
+    ],
+    "why": "Con un pronombre personal como it, el orden es called it off. Con un nombre, la partícula admite más movilidad.",
+    "type": "Sentence builder",
+    "parts": [
+      "They",
+      "called",
+      "it",
+      "off",
+      "at the last minute."
+    ]
+  },
+  {
+    "id": "build-41",
+    "group": 41,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "It took me hours to figure it out."
+    ],
+    "why": "Take + persona + duración va seguido de infinitivo. En figure it out, el pronombre queda entre el verbo y la partícula.",
+    "type": "Sentence builder",
+    "parts": [
+      "It",
+      "took",
+      "me",
+      "hours",
+      "to figure it out."
+    ]
+  },
+  {
+    "id": "build-42",
+    "group": 42,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "She refused to put up with the constant noise."
+    ],
+    "why": "En put up with el objeto va al final. No se puede separar el bloque colocando the noise después de put.",
+    "type": "Sentence builder",
+    "parts": [
+      "She",
+      "refused",
+      "to put up",
+      "with",
+      "the constant noise."
+    ]
+  },
+  {
+    "id": "build-43",
+    "group": 43,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The old system is being phased out."
+    ],
+    "why": "Is being describe un proceso en curso y phased out indica retirada progresiva en voz pasiva.",
+    "type": "Sentence builder",
+    "parts": [
+      "The old system",
+      "is",
+      "being",
+      "phased",
+      "out."
+    ]
+  },
+  {
+    "id": "build-45",
+    "group": 45,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "Even though the odds were against us, we won."
+    ],
+    "why": "Even though introduce una oración con sujeto y verbo. Con despite se usaría un grupo nominal como despite the odds.",
+    "type": "Sentence builder",
+    "parts": [
+      "Even though",
+      "the odds",
+      "were",
+      "against us,",
+      "we won."
+    ]
+  },
+  {
+    "id": "build-46",
+    "group": 46,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The result was largely due to chance."
+    ],
+    "why": "Largely limita el alcance de la causa. Due to necesita después un nombre, en este caso chance.",
+    "type": "Sentence builder",
+    "parts": [
+      "The result",
+      "was",
+      "largely",
+      "due to",
+      "chance."
+    ]
+  },
+  {
+    "id": "build-47",
+    "group": 47,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "We took a torch in case it got dark."
+    ],
+    "why": "Tomar la linterna es una precaución previa. Con if, la acción dependería de que se cumpliera la condición.",
+    "type": "Sentence builder",
+    "parts": [
+      "We",
+      "took",
+      "a torch",
+      "in case",
+      "it got dark."
+    ]
+  },
+  {
+    "id": "build-48",
+    "group": 48,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "I have never been there, and neither has he."
+    ],
+    "why": "Ni el segundo sujeto ni su auxiliar se copian literalmente. El auxiliar cambia a has para concordar con he.",
+    "type": "Sentence builder",
+    "parts": [
+      "I",
+      "have never",
+      "been there,",
+      "and neither",
+      "has he."
+    ]
+  },
+  {
+    "id": "build-50",
+    "group": 50,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "It was the delay that annoyed me most."
+    ],
+    "why": "El foco se coloca entre It was y that. Dentro de la segunda parte desaparece el sujeto original the delay.",
+    "type": "Sentence builder",
+    "parts": [
+      "It was",
+      "the delay",
+      "that",
+      "annoyed",
+      "me most."
+    ]
+  },
+  {
+    "id": "build-51",
+    "group": 51,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "What we need most is a clear answer."
+    ],
+    "why": "La subordinada inicial sirve de sujeto singular. El verbo principal is conecta ese sujeto con la respuesta.",
+    "type": "Sentence builder",
+    "parts": [
+      "What",
+      "we need",
+      "most",
+      "is",
+      "a clear answer."
+    ]
+  },
+  {
+    "id": "build-52",
+    "group": 52,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "Having been given the wrong address, we got lost."
+    ],
+    "why": "Having been given combina anterioridad y voz pasiva. Quienes reciben la dirección son los mismos que se pierden.",
+    "type": "Sentence builder",
+    "parts": [
+      "Having",
+      "been",
+      "given",
+      "the wrong address,",
+      "we got lost."
+    ]
+  },
+  {
+    "id": "build-53",
+    "group": 53,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "Only after the meeting did she reveal the truth."
+    ],
+    "why": "La expresión restrictiva completa precede a la inversión. Did lleva el pasado y reveal conserva la forma base.",
+    "type": "Sentence builder",
+    "parts": [
+      "Only after",
+      "the meeting",
+      "did she",
+      "reveal",
+      "the truth."
+    ]
+  },
+  {
+    "id": "build-55",
+    "group": 55,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "It has been three years since we last spoke."
+    ],
+    "why": "Since introduce el hecho puntual con pasado simple. El periodo se cuenta desde entonces hasta ahora.",
+    "type": "Sentence builder",
+    "parts": [
+      "It has",
+      "been",
+      "three years",
+      "since",
+      "we last spoke."
+    ]
+  },
+  {
+    "id": "build-56",
+    "group": 56,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "Had I known you were coming, I would have baked a cake."
+    ],
+    "why": "Al eliminar if, had pasa delante de I. La consecuencia irreal necesita would have + participio.",
+    "type": "Sentence builder",
+    "parts": [
+      "Had I",
+      "known",
+      "you were coming,",
+      "I would have",
+      "baked a cake."
+    ]
+  },
+  {
+    "id": "build-57",
+    "group": 57,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "The work should have been completed by now."
+    ],
+    "why": "Should have been completed combina expectativa incumplida y voz pasiva. El trabajo no realiza la acción.",
+    "type": "Sentence builder",
+    "parts": [
+      "The work",
+      "should",
+      "have been",
+      "completed",
+      "by now."
+    ]
+  },
+  {
+    "id": "build-58",
+    "group": 58,
+    "concept": "Sentence order",
+    "text": "___",
+    "answers": [
+      "Under no circumstances should you give up on your goal."
+    ],
+    "why": "Se invierte el auxiliar al inicio negativo y se mantiene on después de give up cuando se habla de abandonar una meta.",
+    "type": "Sentence builder",
+    "parts": [
+      "Under no",
+      "circumstances",
+      "should you",
+      "give up",
+      "on your goal."
+    ]
+  }
+]

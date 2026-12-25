@@ -1,186 +1,543 @@
-import Ascent from './Ascent'
+import Exam from './Exam'
+import { blank } from './assessment'
 import { useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { createStore, get, set } from 'idb-keyval'
+import { createStore, get, set, setMany } from 'idb-keyval'
+import Ascent from './Ascent'
 import Practice from './Practice'
-import type { Profile, Session, Round } from './profile'
-import { MIX, mixedRound, isGoal, threshold, normalize, bank, select, shuffle, stages } from './route'
+import { Exercise, Contrast } from './Exercise'
+import { decode, snapshot, type Profile, type Round, type Session } from './profile'
+import {
+  MIX,
+  READ,
+  chapters,
+  ENDLESS,
+  mixedRound,
+  isGoal,
+  threshold,
+  correct,
+  byId,
+  select,
+  shuffle,
+  stages,
+  peaks,
+  topics,
+  sizeOf,
+  completed,
+} from './route'
+import { nextEndless, analyse } from './memory'
 import './style.css'
 
-function fresh(stage: number, prev?: Round, ids?: string[]): Round {
-  const queue = ids ?? select(stage)
-  const choices = Object.fromEntries(queue.map(id => [id, shuffle(bank.find(q => q.id === id)?.options ?? [])]))
-  return { reveal: false, queue, choices, history: prev?.history ?? [], results: [], best: prev?.best, review: !!ids && stage < MIX }
+function choices(id: string) {
+  const q = byId.get(id)!
+  const pieces = shuffle(q.options ?? q.parts ?? [])
+  if (q.parts && pieces.join(' ') === q.answers[0]) pieces.reverse()
+  return pieces
 }
-const key = 'journey-v1'
+function fresh(n: number, prev?: Round, ids?: string[], review = false): Round {
+  const queue = ids ?? select(n, prev?.history)
+  return {
+    queue,
+    results: [],
+    reveal: false,
+    history: prev?.history ?? [],
+    best: prev?.best,
+    bestSize: prev?.bestSize,
+    choices: Object.fromEntries(queue.map((id) => [id, choices(id)])),
+    review,
+  }
+}
+const key = 'journey-v2'
 const root = createRoot(document.getElementById('root')!)
-
 async function boot() {
   const store = createStore('ascent-c1', 'sessions')
-  const legacy = await get<Session>('base-camp-v1', store)
-  const saved = await get<Profile>(key, store) ?? {
-    rounds: { 0: legacy ?? fresh(0) }, active: null
-  }
-  root.render(<App initial={saved} persist={s => set(key, s, store)} />)
+  const saved = await get(key, store)
+  const previous = saved ? null : await get<Profile>('journey-v1', store)
+  const legacy = saved || previous ? null : await get<Session>('base-camp-v1', store)
+  const initial = saved
+    ? decode(saved)
+    : previous
+      ? decode({ app: 'ASCENT-C1', version: 1, profile: previous })
+      : { rounds: { 0: legacy ?? fresh(0) }, active: null }
+  const prior = await get('before-import', store)
+  root.render(
+    <App
+      initial={initial}
+      previous={prior ? decode(prior) : undefined}
+      persist={(p, old) =>
+        old
+          ? setMany(
+              [
+                ['before-import', snapshot(old)],
+                [key, snapshot(p)],
+              ],
+              store,
+            )
+          : set(key, snapshot(p), store)
+      }
+    />,
+  )
 }
-boot().catch(() => root.render(<main>No se pudo abrir el progreso. Comprueba el almacenamiento del navegador y vuelve a cargar.</main>))
+boot().catch(() =>
+  root.render(
+    <main>
+      No se pudo abrir la sesión. Los datos se han conservado. Comprueba el almacenamiento del navegador y
+      vuelve a cargar.
+    </main>,
+  ),
+)
 
-function App({ initial, persist }: { initial: Profile; persist: (s: Profile) => Promise<void> }) {
+type Props = { initial: Profile; previous?: Profile; persist: (p: Profile, old?: Profile) => Promise<void> }
+function App({ initial, previous, persist }: Props) {
   const [profile, setProfile] = useState(initial)
+  const [backup, setBackup] = useState(previous)
+  const [testing, setTesting] = useState(false)
   const [tools, setTools] = useState(false)
   const [folded, setFolded] = useState(false)
   const [intro, setIntro] = useState<number | null>(null)
+  const [warning, setWarning] = useState(false)
   const stage = profile.active ?? 0
   const session = profile.rounds[stage]
-  const [input, setInput] = useState('')
-  const [warning, setWarning] = useState(false)
   const { queue, results, history } = session
   const i = results.length
-  const q = bank.find(item => item.id === queue[i])
-  const latest = results.at(-1)
-  const wrong = results.filter(r => !r.ok).map(r => r.id)
-  const feedback = session.reveal && latest
-  const current = feedback ? bank.find(item => item.id === feedback.id) : q
+  const q = byId.get(queue[i])
+  const feedback = session.reveal ? results.at(-1) : undefined
+  const current = feedback ? byId.get(feedback.id) : q
+  const wrong = results.filter((a) => !a.ok || a.help).map((a) => a.id)
+  const endless = stage === ENDLESS
+  const goal = isGoal(stage)
+  const earned = i - wrong.length
 
-  function write(next: Profile) {
+  function write(next: Profile, old?: Profile) {
     setProfile(next)
-    persist(next).then(() => setWarning(false), () => setWarning(true))
+    persist(next, old).then(
+      () => setWarning(false),
+      () => setWarning(true),
+    )
   }
-
   function save(next: Round, index = stage) {
-    if (!next.review && next.results.length === next.queue.length) {
-      next.best = Math.max(next.best ?? 0, next.results.filter(r => r.ok).length)
+    if (index < MIX && !next.review && next.results.length === next.queue.length) {
+      const score = next.results.filter((a) => a.ok && !a.help).length
+      if (
+        next.best === undefined ||
+        score / next.queue.length >= next.best / (next.bestSize ?? sizeOf(index))
+      ) {
+        next.best = score
+        next.bestSize = next.queue.length
+      }
     }
     write({ ...profile, active: index, rounds: { ...profile.rounds, [index]: next } })
   }
-
   function answer(value: string) {
     if (!q || feedback || !value.trim()) return
-    const ok = q.answers.some(a => normalize(a) === normalize(value))
-    const attempt = { id: q.id, answer: value.trim(), ok, at: Date.now() }
-    save({ ...session, reveal: true, queue, results: [...results, attempt], history: [...history, attempt] })
-    advance()
+    const a = {
+      id: q.id,
+      answer: value.trim(),
+      ok: correct(q, value),
+      help: !!session.hint,
+      at: Date.now(),
+    }
+    save({ ...session, reveal: true, hint: false, results: [...results, a], history: [...history, a] })
+    top()
   }
-
-  function advance() {
-    setInput('')
+  function toggleGuess() {
+    if (!feedback) return
+    const updated = { ...feedback, guess: !feedback.guess }
+    save({
+      ...session,
+      results: [...results.slice(0, -1), updated],
+      history: history.map((a, j) =>
+        j === history.length - 1 && a.id === updated.id && a.at === updated.at ? updated : a,
+      ),
+    })
+  }
+  function top() {
     window.scrollTo(0, 0)
   }
-
-  function restart(ids?: string[]) {
-    const round=fresh(stage, session, ids)
-    round.review=!!ids
+  function next() {
+    const round = { ...session, reveal: false }
+    if (endless && !q) {
+      const id = nextEndless(profile, queue)
+      round.queue = [...queue, id]
+      round.choices = { ...round.choices, [id]: choices(id) }
+    }
     save(round)
-    advance()
+    top()
   }
-
-  const alert = warning && <p role="alert">No se han guardado los últimos cambios. Mantén la página abierta.</p>
-  const home = () => {
+  function home() {
+    const n = profile.active ?? intro
     setIntro(null)
-    const n=profile.active ?? intro
-    setTools(n!==null && n>=MIX)
-    write({ ...profile, active: null, lastStop: n!==null && n<MIX ? n : profile.lastStop })
-    advance()
+    setTools(n !== null && n >= MIX)
+    write({ ...profile, active: null, lastStop: n !== null && n < MIX ? n : profile.lastStop })
+    top()
   }
-  const header = <header><b>△ ASCENT C1</b>
-    {profile.active !== null || intro !== null || tools ? <button className="back" onClick={home}>{stage>=MIX?'← Práctica':'← Ruta'}</button> : <button className="back" onClick={()=>setTools(true)}>Práctica</button>}
-  </header>
-  function status(index: number) {
-    const round = profile.rounds[index]
-    if (!round) return ''
-    if (round.best !== undefined && (!isGoal(index) || round.best >= threshold(index))) return '✓'
-    if (round.history.length && index === 0 && round.history.length >= 8 && new Set(round.history.map(a => a.id)).size === 8) return '✓'
-    return ''
+  function openIntro(n: number) {
+    setTools(false)
+    setIntro(n)
+    top()
   }
+  function passed(n: number) {
+    const r = profile.rounds[n]
+    return r?.best !== undefined && r.best >= threshold(n, r.bestSize ?? sizeOf(n))
+  }
+  function toggle(field: 'stars' | 'flags', id: string) {
+    const values = profile[field] ?? []
+    write({ ...profile, [field]: values.includes(id) ? values.filter((v) => v !== id) : [...values, id] })
+  }
+  function read(phase: number) {
+    const n = READ + phase
+    const r = profile.rounds[n]
+    setIntro(null)
+    save(
+      r && (r.reveal || r.results.length < r.queue.length)
+        ? { ...r }
+        : fresh(
+            n,
+            r,
+            chapters[phase].items.map((q) => q.id),
+          ),
+      n,
+    )
+    top()
+  }
+  const header = (
+    <>
+      <header>
+        <b>△ ASCENT C1</b>
+        {profile.active !== null || intro !== null || tools ? (
+          <button className="back" onClick={home}>
+            {stage >= MIX ? '← Práctica' : '← Ruta'}
+          </button>
+        ) : (
+          <button className="back" onClick={() => setTools(true)}>
+            Práctica
+          </button>
+        )}
+      </header>
+      {warning && <p role="alert">No se han guardado los cambios. Exporta una copia antes de cerrar.</p>}
+    </>
+  )
   if (intro !== null) {
     const round = profile.rounds[intro]
     const resume = round && (round.reveal || round.results.length < round.queue.length)
     const [title, label, tip, example] = stages[intro]
-    return <main>{header}{alert}<section><small>{label}</small><h1>{title}</h1></section>
-      <article><p>{tip}</p>{example && <blockquote lang="en">{example}</blockquote>}
-        <button className="primary" onClick={() => {
-          save(resume ? {...round} : fresh(intro, round), intro)
-          setIntro(null)
-          advance()
-        }}>{resume && round.results.length ? 'Reanudar' : 'Empezar'} →</button>
-        {round && !resume && <button onClick={() => { save({...round}, intro); setIntro(null) }}>Ver última ronda</button>}
-      </article></main>
+    const phase = Math.floor(intro / 5)
+    const total = resume ? round.queue.length : sizeOf(intro)
+    return (
+      <main>
+        {header}
+        <section>
+          <small>
+            FASE {phase + 1} · {peaks[phase]}
+          </small>
+          <h1>{title}</h1>
+          <p>
+            {total} ejercicios ·{' '}
+            {resume && round.review
+              ? 'Repaso de fallos'
+              : threshold(intro, total) + ' aciertos sin pista para superar'}
+          </p>
+        </section>
+        <article>
+          <small>{label}</small>
+          <p>{tip}</p>
+          {example && <blockquote lang="en">{example}</blockquote>}
+          <Contrast n={intro} />
+          <button
+            className="primary"
+            onClick={() => {
+              save(resume ? { ...round } : fresh(intro, round), intro)
+              setIntro(null)
+              top()
+            }}
+          >
+            {resume && round.results.length ? 'Reanudar' : 'Empezar'} →
+          </button>
+          {isGoal(intro) && (
+            <button onClick={() => read(phase)}>Lectura opcional · {chapters[phase].title}</button>
+          )}
+          {round && !resume && (
+            <button
+              onClick={() => {
+                save({ ...round }, intro)
+                setIntro(null)
+                top()
+              }}
+            >
+              Ver última ronda
+            </button>
+          )}
+        </article>
+      </main>
+    )
   }
   if (profile.active === null) {
-    if(tools) return <main>{header}{alert}<Practice profile={profile} start={(n,ids)=>{
-      save(ids ? fresh(n,profile.rounds[n],ids) : {...profile.rounds[n]}, n)
-      advance()
-    }} restore={p=>{
-      write(p)
-      setTools(false)
-      advance()
-    }}/></main>
-    const stops = stages.slice(0,MIX).map((_, n) => {
-      const round = profile.rounds[n]
-      const count = round?.results.length ?? 0
-      const pending = count > 0 && (round.reveal || count < round.queue.length)
-      return {done: !!status(n), best: round?.best, count, pending,
-        size: pending ? round.queue.length : n === 0 ? 8 : n === 4 ? 6 : n<5 ? 4 : isGoal(n) ? 8 : 6}
+    if (testing && profile.exam)
+      return (
+        <main>
+          <header>
+            <b>△ ASCENT C1</b>
+            <button
+              className="back"
+              onClick={() => {
+                setTesting(false)
+                top()
+              }}
+            >
+              ← Práctica
+            </button>
+          </header>
+          {warning && <p role="alert">No se han guardado los cambios.</p>}
+          <Exam draft={profile.exam} save={(exam) => write({ ...profile, exam })} />
+        </main>
+      )
+    if (tools)
+      return (
+        <main>
+          {header}
+          <Practice
+            test={() => {
+              if (!profile.exam) write({ ...profile, exam: blank() })
+              setTesting(true)
+              top()
+            }}
+            profile={profile}
+            previous={backup}
+            study={openIntro}
+            start={(n, ids) => {
+              save(ids ? fresh(n, profile.rounds[n], ids) : { ...profile.rounds[n] }, n)
+              top()
+            }}
+            restore={(p) => {
+              setBackup(profile)
+              write(p, profile)
+              setTools(false)
+              top()
+            }}
+          />
+        </main>
+      )
+    const stops = stages.slice(0, MIX).map((_, n) => {
+      const r = profile.rounds[n],
+        count = r?.results.length ?? 0
+      const pending = count > 0 && (r.reveal || count < r.queue.length)
+      return {
+        done: passed(n),
+        best: r?.best,
+        count,
+        pending,
+        size: pending ? r.queue.length : (r?.bestSize ?? sizeOf(n)),
+      }
     })
-    const pending = stops.findIndex(s => s.pending)
-    const next = stops.findIndex(s => !s.done)
-    const fallback = pending >= 0 ? pending : next >= 0 ? next : stops.length - 1
-    const last = profile.lastStop
-    const following = stops.findIndex((s,n)=>n >= (last ?? stops.length) && (!s.done || s.pending))
-    const target = following < 0 ? fallback : following
-    return <main className="mapPage">{header}{alert}
-      <Ascent stops={stops} target={target} folded={folded} toggle={() => setFolded(!folded)}
-        open={n => { setIntro(n); advance() }} />
-    </main>
+    const last = profile.lastStop ?? 0
+    const following = stops.findIndex((s, n) => n >= last && (!s.done || s.pending))
+    const target = following >= 0 ? following : stops.findIndex((s) => !s.done || s.pending)
+    return (
+      <main className="mapPage">
+        {header}
+        <Ascent
+          stops={stops}
+          target={target < 0 ? MIX - 1 : target}
+          folded={folded}
+          toggle={() => setFolded(!folded)}
+          open={openIntro}
+        />
+      </main>
+    )
   }
-  return <main>
-    {header}
-    <section>
-      <small>{session.review ? 'REPASO' : stages[stage][1]}</small>
-      <h1>{stages[stage][0]}</h1>
-      <div className="track"><div style={{width: 100 * i / queue.length + '%'}} /></div>
-      <p>{i} de {queue.length} respuestas</p>
-    </section>
-    {warning && <p role="alert">No se ha podido guardar. Si cierras la página perderás los últimos cambios.</p>}
-    {current ? <article>
-      <div className="tools"><small lang="en">{current.type}</small>
-        <button aria-label="Favorito" aria-pressed={!!profile.stars?.includes(current.id)} onClick={()=>{
-          const stars=profile.stars??[]
-          write({...profile,stars:stars.includes(current.id)?stars.filter(id=>id!==current.id):[...stars,current.id]})
-        }}>{profile.stars?.includes(current.id)?'★':'☆'}</button>
-      </div>
-      {current.keyword && <><p lang="en">{current.text.split(' / ')[0]}</p><strong>{current.keyword}</strong></>}
-      <h2 lang="en">{current.text.split(' / ').at(-1)}</h2>
-      {feedback ? <div aria-live="polite">
-        <strong className={feedback.ok ? '' : 'miss'}>{feedback.ok ? 'Correcto' : 'Para repasar'}</strong>
-        <p>Tu respuesta · {feedback.answer}</p>
-        {!feedback.ok && <p>Solución · {current.answers.join(' / ')}</p>}
-        <p>{current.why}</p>
-        <button className="primary" onClick={() => { save({ ...session, reveal: false }); advance() }}>{q ? 'Continuar' : 'Ver resultados'} →</button>
-      </div> : current.options ? (session.choices?.[current.id] ?? current.options).map((option, n) =>
-        <button key={option} lang="en" onClick={() => answer(option)}>
-          <b>{'ABCD'[n]}</b> {option}
-        </button>) : <form onSubmit={e => { e.preventDefault(); answer(input) }}>
-        <label>{current.keyword ? 'Completa con 3–6 palabras, incluida '+current.keyword : current.root ? 'Transforma la palabra ' + current.root : 'Escribe una palabra'}
-          <input lang="en" autoComplete="off" autoCapitalize="none" spellCheck={false}
-            value={input} onChange={e => setInput(e.target.value)} />
-        </label>
-        <button className="primary" disabled={!input.trim()}>Comprobar</button>
-      </form>}
-    </article> : <article>
-      <small>FIN DE LA RONDA</small>
-      <h2>{i - wrong.length} de {i} aciertos</h2>
-      {isGoal(stage) && !session.review && <p>{i - wrong.length >= threshold(stage) ? '¡Paso superado!' : 'Necesitas '+threshold(stage)+' aciertos en la misma ronda.'}</p>}
-            {stage<MIX-1 && !session.review && status(stage) && <button className="primary" onClick={()=>{
-        write({...profile,active:null,lastStop:stage})
-        setIntro(stage+1)
-        advance()
-      }}>Siguiente · {stages[stage+1][0]}</button>}
-      {stage===MIX && <button className="primary" onClick={()=>{save(fresh(MIX,session,mixedRound(history)));advance()}}>Otra ronda · 10 ejercicios</button>}
-      <button onClick={home}>{stage>=MIX?'Volver a práctica':'Volver a la ruta'}</button>
-      {wrong.length > 0 && <button className="primary" onClick={() => restart(wrong)}>Repasar fallos ({wrong.length})</button>}
-      {stage<MIX && <button onClick={() => restart()}>Repetir la práctica completa</button>}
-    </article>}
-    <footer>Historial local · {history.length} {history.length===1?'respuesta':'respuestas'}</footer>
-  </main>
+  const phase = Math.floor(stage / 5)
+  const passedNow = stage < MIX && !session.review && earned >= threshold(stage, queue.length)
+  const concept = current?.group ?? 0
+  const theory = concept < MIX && !isGoal(concept) ? stages[concept] : null
+  const flagged = current && profile.flags?.includes(current.id)
+  const finish = () => {
+    save({ ...session, reveal: false, queue: queue.slice(0, i) })
+    top()
+  }
+  return (
+    <main>
+      {header}
+      <section className="quiz">
+        <small>
+          {session.review
+            ? 'REPASO'
+            : stage < MIX
+              ? 'FASE ' + (phase + 1) + ' · ' + peaks[phase]
+              : stages[stage][1]}
+        </small>
+        <h1>{stages[stage][0]}</h1>
+        {!endless && (
+          <div className="track">
+            <div style={{ width: (100 * i) / queue.length + '%' }} />
+          </div>
+        )}
+        <p>
+          {endless ? i + ' respuestas' : i + ' de ' + queue.length + ' respuestas'} · {earned} sin ayuda
+        </p>
+      </section>
+      {current ? (
+        <article key={current.id + '-' + (feedback ? i - 1 : i)}>
+          <div className="tools">
+            <small lang="en">{current.type}</small>
+            <button
+              aria-label="Favorito"
+              aria-pressed={!!profile.stars?.includes(current.id)}
+              onClick={() => toggle('stars', current.id)}
+            >
+              {profile.stars?.includes(current.id) ? '★' : '☆'}
+            </button>
+          </div>
+          {session.hint && !feedback && theory && <aside>{theory[2]}</aside>}
+          <Exercise
+            question={current}
+            options={session.choices?.[current.id]}
+            feedback={feedback}
+            answer={answer}
+            next={next}
+            last={!q && !endless}
+          />
+          {feedback?.ok && !feedback.help && (
+            <>
+              <button aria-pressed={!!feedback.guess} className="guess" onClick={toggleGuess}>
+                {feedback.guess ? '✓ Al repaso · Deshacer' : 'He acertado de casualidad'}
+              </button>
+              {feedback.guess && (
+                <p className="muted">
+                  Conservas el punto. Volverás a verla en el repaso y quedará fuera de los aciertos seguros.
+                </p>
+              )}
+            </>
+          )}
+          {feedback ? (
+            <button className="subtle" onClick={() => toggle('flags', current.id)}>
+              {flagged ? '✓ Marcada como dudosa' : 'Marcar pregunta dudosa'}
+            </button>
+          ) : (
+            <div className="tools">
+              {!goal &&
+                current.chapter === undefined &&
+                !current.challenge &&
+                concept > 0 &&
+                theory &&
+                !session.hint && <button onClick={() => save({ ...session, hint: true })}>Pista</button>}
+              <button onClick={() => answer('No lo sé')}>No lo sé</button>
+            </div>
+          )}
+          {endless && i > 0 && <button onClick={finish}>Terminar sesión</button>}
+        </article>
+      ) : (
+        <article>
+          <small>{passedNow ? (goal ? 'RETO SUPERADO' : 'LECCIÓN SUPERADA') : 'FIN DE LA RONDA'}</small>
+          <h2>
+            {earned} de {i} aciertos sin ayuda
+          </h2>
+          {results.some((a) => a.guess) && (
+            <p>Al repaso por azar · {results.filter((a) => a.guess).length}</p>
+          )}
+          {stage < MIX && !session.review && !passedNow && (
+            <p>
+              Objetivo de la ronda · {threshold(stage, i)} aciertos. Puedes repasar o continuar y volver
+              después.
+            </p>
+          )}
+          {goal && passedNow && stage < MIX - 1 && (
+            <div className="milestone">
+              <small>SIGUIENTE FASE · {phase + 2}</small>
+              <h2>{peaks[phase + 1]}</h2>
+              {topics[phase + 1]}
+            </div>
+          )}
+          {stage === MIX - 1 && passedNow && (
+            <p>
+              Has llegado a la cima. Llevas {stages.slice(0, MIX).filter((_, n) => passed(n)).length} de{' '}
+              {MIX} paradas superadas.
+            </p>
+          )}
+          {stage < MIX - 1 && !session.review && (
+            <button
+              className={passedNow ? 'primary' : ''}
+              onClick={() => {
+                write({ ...profile, active: null, lastStop: stage })
+                openIntro(stage + 1)
+              }}
+            >
+              Siguiente · {stages[stage + 1][0]}
+            </button>
+          )}
+          {goal && !session.review && (
+            <button onClick={() => read(phase)}>Lectura de fase · {chapters[phase].title}</button>
+          )}
+          {stage >= READ && stage < READ + chapters.length - 1 && (
+            <button className="primary" onClick={() => read(stage - READ + 1)}>
+              Leer el siguiente capítulo →
+            </button>
+          )}
+          {stage === MIX && (
+            <button
+              className="primary"
+              onClick={() => {
+                save(fresh(MIX, session, mixedRound(analyse(profile).history)))
+                top()
+              }}
+            >
+              Otra ronda · 10 ejercicios
+            </button>
+          )}
+          {wrong.length > 0 && !endless && (
+            <button
+              className={passedNow ? '' : 'primary'}
+              onClick={() => {
+                save(fresh(stage, session, [...new Set(wrong)], true))
+                top()
+              }}
+            >
+              Repasar fallos y ayudas ({wrong.length})
+            </button>
+          )}
+          {stage >= READ && (
+            <button
+              onClick={() => {
+                save(
+                  fresh(
+                    stage,
+                    session,
+                    chapters[stage - READ].items.map((q) => q.id),
+                  ),
+                )
+                top()
+              }}
+            >
+              Repetir lectura
+            </button>
+          )}
+          {stage < MIX && (
+            <button
+              onClick={() => {
+                save(fresh(stage, session))
+                top()
+              }}
+            >
+              Repetir la práctica completa
+            </button>
+          )}
+          <button onClick={home}>{stage >= MIX ? 'Volver a práctica' : 'Volver a la ruta'}</button>
+          <details>
+            <summary>Revisar las respuestas</summary>
+            {results.map((a, n) => {
+              const item = byId.get(a.id)!
+              return (
+                <div key={n} className="recap">
+                  <b>
+                    {a.ok ? (a.guess ? 'Al azar' : a.help ? 'Con pista' : '✓') : '×'} · {a.answer}
+                  </b>
+                  <p lang="en">{completed(item, a.ok ? a.answer : item.answers[0])}</p>
+                  {item.why}
+                </div>
+              )
+            })}
+          </details>
+        </article>
+      )}
+    </main>
+  )
 }

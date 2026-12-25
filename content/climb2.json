@@ -1,0 +1,1206 @@
+[
+  {
+    "id": "peak-30-1",
+    "group": 30,
+    "concept": "Dependent prepositions",
+    "challenge": false,
+    "text": "Several tenants objected ___ being charged for repairs.",
+    "answers": [
+      "to"
+    ],
+    "why": "To es una preposición en object to. Por eso sigue being.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-30-2",
+    "group": 30,
+    "concept": "Dependent prepositions",
+    "challenge": false,
+    "text": "What does the fee consist ___?",
+    "answers": [
+      "of"
+    ],
+    "why": "Consist of enumera los componentes de un conjunto.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-30-3",
+    "group": 30,
+    "concept": "Dependent prepositions",
+    "challenge": false,
+    "text": "The firm prides itself ___ its customer service.",
+    "answers": [
+      "on",
+      "upon"
+    ],
+    "why": "Pride oneself on significa sentirse orgulloso de algo. Upon es más formal.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-30-4",
+    "group": 30,
+    "concept": "Dependent prepositions",
+    "challenge": false,
+    "text": "Please refrain ___ taking photographs during the rehearsal.",
+    "answers": [
+      "from"
+    ],
+    "why": "Refrain from doing something pide que se evite una conducta.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-30-5",
+    "group": 30,
+    "concept": "Dependent prepositions",
+    "challenge": true,
+    "text": "The committee eventually consented ___ releasing the figures.",
+    "answers": [
+      "to"
+    ],
+    "why": "Consent to + sustantivo o gerundio significa dar permiso.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-30-6",
+    "group": 30,
+    "concept": "Dependent prepositions",
+    "challenge": true,
+    "text": "The success of the scheme hinges ___ public support.",
+    "answers": [
+      "on",
+      "upon"
+    ],
+    "why": "Hinge on indica que algo depende de un factor decisivo.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-30-7",
+    "group": 30,
+    "concept": "Dependent prepositions",
+    "challenge": true,
+    "text": "I’m counting ___ you to keep this confidential.",
+    "answers": [
+      "on",
+      "upon"
+    ],
+    "why": "Count on someone equivale a confiar en esa persona.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-31-1",
+    "group": 31,
+    "concept": "Adjective patterns",
+    "challenge": false,
+    "text": "The new rules are applicable ___ all members, including volunteers.",
+    "answers": [
+      "to"
+    ],
+    "why": "Applicable to delimita a quién se aplica una norma.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-31-2",
+    "group": 31,
+    "concept": "Adjective patterns",
+    "challenge": false,
+    "text": "Her findings are consistent ___ our earlier observations.",
+    "answers": [
+      "with"
+    ],
+    "why": "Consistent with equivale a compatible con la evidencia.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-31-3",
+    "group": 31,
+    "concept": "Adjective patterns",
+    "challenge": false,
+    "text": "Children are particularly susceptible ___ this infection.",
+    "answers": [
+      "to"
+    ],
+    "why": "Susceptible to describe vulnerabilidad ante una influencia.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-31-4",
+    "group": 31,
+    "concept": "Adjective patterns",
+    "challenge": false,
+    "text": "The account is devoid ___ any personal detail.",
+    "answers": [
+      "of"
+    ],
+    "why": "Devoid ya expresa ausencia total. Of introduce lo que falta. Una alternativa con la misma idea sería lacking any personal detail, sin preposición.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-31-5",
+    "group": 31,
+    "concept": "Adjective patterns",
+    "challenge": true,
+    "text": "The report is highly critical ___ the proposed reforms.",
+    "answers": [
+      "of"
+    ],
+    "why": "Critical of indica desaprobación. Critical to significaría esencial para.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-31-6",
+    "group": 31,
+    "concept": "Adjective patterns",
+    "challenge": true,
+    "text": "The damage was attributable ___ poor maintenance.",
+    "answers": [
+      "to"
+    ],
+    "why": "Attributable to identifica la causa que explica el resultado.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-31-7",
+    "group": 31,
+    "concept": "Adjective patterns",
+    "challenge": true,
+    "text": "The outcome is independent ___ the order in which the options appear.",
+    "answers": [
+      "of",
+      "from"
+    ],
+    "why": "Independent of indica que un factor no condiciona al otro.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-32-1",
+    "group": 32,
+    "concept": "Verb complements",
+    "challenge": false,
+    "text": "The grant enabled us ___ hire an assistant.",
+    "answers": [
+      "to"
+    ],
+    "why": "Enable + persona + to + verbo indica que algo facilita una acción.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-32-2",
+    "group": 32,
+    "concept": "Verb complements",
+    "challenge": false,
+    "text": "They deprived the village ___ its only bus service.",
+    "answers": [
+      "of"
+    ],
+    "why": "Deprive someone of something significa privar de un recurso.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-32-3",
+    "group": 32,
+    "concept": "Verb complements",
+    "challenge": false,
+    "text": "The lawyer assured us ___ the contract was valid.",
+    "answers": [
+      "that"
+    ],
+    "why": "Tras assure + persona, that introduce una oración completa.",
+    "type": "Multiple choice",
+    "options": [
+      "that",
+      "for",
+      "to",
+      "about"
+    ]
+  },
+  {
+    "id": "peak-32-4",
+    "group": 32,
+    "concept": "Verb complements",
+    "challenge": false,
+    "text": "The judge sentenced him ___ three years in prison.",
+    "answers": [
+      "to"
+    ],
+    "why": "Sentence someone to + pena expresa una condena.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-32-5",
+    "group": 32,
+    "concept": "Verb complements",
+    "challenge": true,
+    "text": "The new policy provides students ___ free access to journals.",
+    "answers": [
+      "with"
+    ],
+    "why": "Provide someone with something presenta primero al beneficiario.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-32-6",
+    "group": 32,
+    "concept": "Verb complements",
+    "challenge": true,
+    "text": "The surgeon refused to operate ___ the patient without consent.",
+    "answers": [
+      "on",
+      "upon"
+    ],
+    "why": "Operate on se utiliza para intervenir quirúrgicamente a una persona.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-32-7",
+    "group": 32,
+    "concept": "Verb complements",
+    "challenge": true,
+    "text": "Her parents congratulated her ___ winning the scholarship.",
+    "answers": [
+      "on",
+      "upon"
+    ],
+    "why": "Congratulate someone on doing something señala el motivo de la felicitación.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-33-1",
+    "group": 33,
+    "concept": "Prepositional to",
+    "challenge": false,
+    "text": "I’m still getting used to ___ on the left.",
+    "answers": [
+      "driving"
+    ],
+    "why": "Get used to describe el proceso de acostumbrarse.",
+    "type": "Multiple choice",
+    "options": [
+      "driving",
+      "drive",
+      "have driven",
+      "drove"
+    ]
+  },
+  {
+    "id": "peak-33-2",
+    "group": 33,
+    "concept": "Prepositional to",
+    "challenge": false,
+    "text": "We used ___ live above a bakery when I was a child.",
+    "answers": [
+      "to"
+    ],
+    "why": "Used to + infinitivo narra una situación pasada que ha cambiado.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-33-3",
+    "group": 33,
+    "concept": "Prepositional to",
+    "challenge": false,
+    "text": "She is committed to ___ waste by half.",
+    "answers": [
+      "reducing"
+    ],
+    "why": "En committed to, to es preposición. Puedes comprobarlo sustituyendo reducing waste por un nombre, como reform. Por eso el verbo termina en -ing.",
+    "type": "Multiple choice",
+    "options": [
+      "reducing",
+      "reduce",
+      "reduced",
+      "have reduced"
+    ]
+  },
+  {
+    "id": "peak-33-4",
+    "group": 33,
+    "concept": "Prepositional to",
+    "challenge": false,
+    "text": "The company eventually resorted ___ cutting salaries.",
+    "answers": [
+      "to"
+    ],
+    "why": "Resort to introduce un último recurso, a menudo poco deseable.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-33-5",
+    "group": 33,
+    "concept": "Prepositional to",
+    "challenge": true,
+    "text": "His carelessness contributed to ___ matters worse.",
+    "answers": [
+      "making"
+    ],
+    "why": "En contribute to, to es preposición. Si le sigue una acción, el verbo termina en -ing.",
+    "type": "Multiple choice",
+    "options": [
+      "making",
+      "make",
+      "made",
+      "have made"
+    ]
+  },
+  {
+    "id": "peak-33-6",
+    "group": 33,
+    "concept": "Prepositional to",
+    "challenge": true,
+    "text": "The key ___ improving access lies in better transport.",
+    "answers": [
+      "to"
+    ],
+    "why": "En the key to, la preposición enlaza la solución con el objetivo.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-33-7",
+    "group": 33,
+    "concept": "Prepositional to",
+    "challenge": true,
+    "text": "They are opposed to ___ the local library.",
+    "answers": [
+      "closing"
+    ],
+    "why": "Opposed to funciona con sustantivo o gerundio.",
+    "type": "Multiple choice",
+    "options": [
+      "closing",
+      "close",
+      "to close",
+      "have closed"
+    ]
+  },
+  {
+    "id": "peak-35-1",
+    "group": 35,
+    "concept": "Verb collocations",
+    "challenge": false,
+    "text": "The jury took two days to ___ a verdict.",
+    "answers": [
+      "reach"
+    ],
+    "why": "Reach a verdict va sin preposición. Arrive exigiría at.",
+    "type": "Multiple choice",
+    "options": [
+      "reach",
+      "meet",
+      "arrive",
+      "achieve"
+    ]
+  },
+  {
+    "id": "peak-35-2",
+    "group": 35,
+    "concept": "Verb collocations",
+    "challenge": false,
+    "text": "The board must ___ immediate action to protect jobs.",
+    "answers": [
+      "take"
+    ],
+    "why": "Take action es intervenir ante un problema. Take measures sigue el mismo patrón.",
+    "type": "Multiple choice",
+    "options": [
+      "take",
+      "do",
+      "put",
+      "get"
+    ]
+  },
+  {
+    "id": "peak-35-3",
+    "group": 35,
+    "concept": "Verb collocations",
+    "challenge": false,
+    "text": "What conclusions can we ___ from these figures?",
+    "answers": [
+      "draw"
+    ],
+    "why": "Draw a conclusion es inferir algo a partir de datos.",
+    "type": "Multiple choice",
+    "options": [
+      "draw",
+      "pull",
+      "earn",
+      "win"
+    ]
+  },
+  {
+    "id": "peak-35-4",
+    "group": 35,
+    "concept": "Verb collocations",
+    "challenge": false,
+    "text": "The agency has ___ an investigation into the incident.",
+    "answers": [
+      "launched"
+    ],
+    "why": "Launch an investigation marca el inicio de una investigación.",
+    "type": "Multiple choice",
+    "options": [
+      "launched",
+      "lifted",
+      "raised",
+      "ridden"
+    ]
+  },
+  {
+    "id": "peak-35-5",
+    "group": 35,
+    "concept": "Verb collocations",
+    "challenge": true,
+    "text": "We had to ___ a tight deadline.",
+    "answers": [
+      "meet"
+    ],
+    "why": "Meet a deadline significa entregar a tiempo. Miss a deadline expresa lo contrario.",
+    "type": "Multiple choice",
+    "options": [
+      "meet",
+      "keep up",
+      "obey",
+      "reach out"
+    ]
+  },
+  {
+    "id": "peak-35-6",
+    "group": 35,
+    "concept": "Verb collocations",
+    "challenge": true,
+    "text": "The charity hopes to ___ awareness of food waste.",
+    "answers": [
+      "raise"
+    ],
+    "why": "Raise lleva objeto directo. Rise indica que algo sube por sí solo.",
+    "type": "Multiple choice",
+    "options": [
+      "raise",
+      "rise",
+      "grow",
+      "arise"
+    ]
+  },
+  {
+    "id": "peak-35-7",
+    "group": 35,
+    "concept": "Verb collocations",
+    "challenge": true,
+    "text": "We cannot ___ out the possibility of further delays.",
+    "answers": [
+      "rule"
+    ],
+    "why": "Rule out a possibility significa descartarla. Con cannot, la posibilidad sigue abierta. Cut out indicaría eliminar o recortar algo.",
+    "type": "Multiple choice",
+    "options": [
+      "rule",
+      "draw",
+      "block",
+      "cut"
+    ]
+  },
+  {
+    "id": "peak-36-1",
+    "group": 36,
+    "concept": "Adverb collocations",
+    "challenge": false,
+    "text": "The twins look ___ similar.",
+    "answers": [
+      "strikingly"
+    ],
+    "why": "Strikingly similar resalta un parecido que llama la atención.",
+    "type": "Multiple choice",
+    "options": [
+      "strikingly",
+      "strictly",
+      "heavily",
+      "bitterly"
+    ]
+  },
+  {
+    "id": "peak-36-2",
+    "group": 36,
+    "concept": "Adverb collocations",
+    "challenge": false,
+    "text": "These documents are ___ confidential.",
+    "answers": [
+      "strictly"
+    ],
+    "why": "Strictly confidential es una etiqueta habitual para información reservada.",
+    "type": "Multiple choice",
+    "options": [
+      "strictly",
+      "bitterly",
+      "heavily",
+      "dearly"
+    ]
+  },
+  {
+    "id": "peak-36-3",
+    "group": 36,
+    "concept": "Adverb collocations",
+    "challenge": false,
+    "text": "The village relies ___ on seasonal tourism.",
+    "answers": [
+      "heavily"
+    ],
+    "why": "Rely heavily on indica un alto grado de dependencia.",
+    "type": "Multiple choice",
+    "options": [
+      "heavily",
+      "deeply",
+      "bitterly",
+      "sharply"
+    ]
+  },
+  {
+    "id": "peak-36-4",
+    "group": 36,
+    "concept": "Adverb collocations",
+    "challenge": false,
+    "text": "The treatment is ___ available in rural clinics.",
+    "answers": [
+      "widely"
+    ],
+    "why": "Widely available se refiere a una amplia distribución.",
+    "type": "Multiple choice",
+    "options": [
+      "widely",
+      "sharply",
+      "dearly",
+      "strongly"
+    ]
+  },
+  {
+    "id": "peak-36-5",
+    "group": 36,
+    "concept": "Adverb collocations",
+    "challenge": true,
+    "text": "Prices rose ___ in the final quarter.",
+    "answers": [
+      "sharply"
+    ],
+    "why": "Sharply describe un cambio brusco en una cifra. También sirve para una caída, como en prices fell sharply. No presupone la dirección del cambio.",
+    "type": "Multiple choice",
+    "options": [
+      "sharply",
+      "heavily",
+      "dearly",
+      "bitterly"
+    ]
+  },
+  {
+    "id": "peak-36-6",
+    "group": 36,
+    "concept": "Adverb collocations",
+    "challenge": true,
+    "text": "The town was ___ affected by flooding.",
+    "answers": [
+      "badly"
+    ],
+    "why": "Badly affected comunica la gravedad del impacto.",
+    "type": "Multiple choice",
+    "options": [
+      "badly",
+      "dearly",
+      "bitterly",
+      "strictly"
+    ]
+  },
+  {
+    "id": "peak-36-7",
+    "group": 36,
+    "concept": "Adverb collocations",
+    "challenge": true,
+    "text": "Their accounts of the incident differ ___.",
+    "answers": [
+      "sharply"
+    ],
+    "why": "Differ sharply subraya una discrepancia fuerte.",
+    "type": "Multiple choice",
+    "options": [
+      "sharply",
+      "heavily",
+      "strictly",
+      "dearly"
+    ]
+  },
+  {
+    "id": "peak-37-1",
+    "group": 37,
+    "concept": "Near synonyms",
+    "challenge": false,
+    "text": "The central bank published its forecast for ___ growth.",
+    "answers": [
+      "economic"
+    ],
+    "why": "Economic growth es el crecimiento de la economía.",
+    "type": "Multiple choice",
+    "options": [
+      "economic",
+      "economical",
+      "economising",
+      "economy"
+    ]
+  },
+  {
+    "id": "peak-37-2",
+    "group": 37,
+    "concept": "Near synonyms",
+    "challenge": false,
+    "text": "This small engine is remarkably ___ to run.",
+    "answers": [
+      "economical"
+    ],
+    "why": "Economical to run indica un coste de uso bajo.",
+    "type": "Multiple choice",
+    "options": [
+      "economical",
+      "economic",
+      "economist",
+      "economy"
+    ]
+  },
+  {
+    "id": "peak-37-3",
+    "group": 37,
+    "concept": "Near synonyms",
+    "challenge": false,
+    "text": "We need ___ information before deciding.",
+    "answers": [
+      "further"
+    ],
+    "why": "Further information significa información adicional.",
+    "type": "Multiple choice",
+    "options": [
+      "further",
+      "furthest",
+      "farthest",
+      "furthermost"
+    ]
+  },
+  {
+    "id": "peak-37-4",
+    "group": 37,
+    "concept": "Near synonyms",
+    "challenge": false,
+    "text": "Her explanation was perfectly ___ and matched the evidence.",
+    "answers": [
+      "credible"
+    ],
+    "why": "Credible significa creíble. Credulous describe a quien cree con demasiada facilidad.",
+    "type": "Multiple choice",
+    "options": [
+      "credible",
+      "credulous",
+      "creditable",
+      "credited"
+    ]
+  },
+  {
+    "id": "peak-37-5",
+    "group": 37,
+    "concept": "Near synonyms",
+    "challenge": true,
+    "text": "The two teams held meetings in their ___ offices, each at its own headquarters.",
+    "answers": [
+      "respective"
+    ],
+    "why": "Respective distribuye un elemento a cada grupo. Respectful significa respetuoso.",
+    "type": "Multiple choice",
+    "options": [
+      "respective",
+      "respectful",
+      "respectable",
+      "respected"
+    ]
+  },
+  {
+    "id": "peak-37-6",
+    "group": 37,
+    "concept": "Near synonyms",
+    "challenge": true,
+    "text": "The final witness gave a detailed ___ of what had happened.",
+    "answers": [
+      "account"
+    ],
+    "why": "An account of an event es un relato de los hechos.",
+    "type": "Multiple choice",
+    "options": [
+      "account",
+      "count",
+      "receipt",
+      "bill"
+    ]
+  },
+  {
+    "id": "peak-37-7",
+    "group": 37,
+    "concept": "Near synonyms",
+    "challenge": true,
+    "text": "The new law will ___ thousands of tenants by increasing their rent.",
+    "answers": [
+      "affect"
+    ],
+    "why": "Affect significa repercutir en alguien. Effect como verbo significa provocar un resultado.",
+    "type": "Multiple choice",
+    "options": [
+      "affect",
+      "effect",
+      "affection",
+      "effective"
+    ]
+  },
+  {
+    "id": "peak-38-1",
+    "group": 38,
+    "concept": "Fixed expressions",
+    "challenge": false,
+    "text": "The talks took place behind closed ___.",
+    "answers": [
+      "doors"
+    ],
+    "why": "Behind closed doors significa en privado, sin acceso del público.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-38-2",
+    "group": 38,
+    "concept": "Fixed expressions",
+    "challenge": false,
+    "text": "The concert was cancelled at short ___.",
+    "answers": [
+      "notice"
+    ],
+    "why": "At short notice destaca el escaso margen de aviso.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-38-3",
+    "group": 38,
+    "concept": "Fixed expressions",
+    "challenge": false,
+    "text": "The two proposals have very little in ___.",
+    "answers": [
+      "common"
+    ],
+    "why": "Have something in common expresa coincidencias.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-38-4",
+    "group": 38,
+    "concept": "Fixed expressions",
+    "challenge": false,
+    "text": "We must take the weather into ___ before setting off.",
+    "answers": [
+      "account",
+      "consideration"
+    ],
+    "why": "Take into account y take into consideration significan tener en cuenta.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-38-5",
+    "group": 38,
+    "concept": "Fixed expressions",
+    "challenge": true,
+    "text": "To the best of my ___, nobody raised the issue.",
+    "answers": [
+      "knowledge",
+      "recollection",
+      "memory"
+    ],
+    "why": "La expresión limita la afirmación a lo que sabes o recuerdas.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-38-6",
+    "group": 38,
+    "concept": "Fixed expressions",
+    "challenge": true,
+    "text": "It goes without ___ that every entry must be original.",
+    "answers": [
+      "saying"
+    ],
+    "why": "It goes without saying presenta algo como evidente.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-38-7",
+    "group": 38,
+    "concept": "Fixed expressions",
+    "challenge": true,
+    "text": "We lost sight ___ the boat as the mist thickened.",
+    "answers": [
+      "of"
+    ],
+    "why": "Lose sight of indica que ya no se distingue algo.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-40-1",
+    "group": 40,
+    "concept": "Plans and interruptions",
+    "challenge": false,
+    "text": "The match was cancelled. / They ___.",
+    "answers": [
+      "called off the match",
+      "called the match off"
+    ],
+    "why": "Call off acepta el objeto antes o después de off.",
+    "type": "Key word transformation",
+    "keyword": "CALLED"
+  },
+  {
+    "id": "peak-40-2",
+    "group": 40,
+    "concept": "Plans and interruptions",
+    "challenge": false,
+    "text": "The talks broke ___ when neither side would compromise.",
+    "answers": [
+      "down"
+    ],
+    "why": "Talks break down cuando una negociación fracasa.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-40-3",
+    "group": 40,
+    "concept": "Plans and interruptions",
+    "challenge": false,
+    "text": "We moved the deadline from Friday to Wednesday of the same week. / We ___ by two days.",
+    "answers": [
+      "brought the deadline forward"
+    ],
+    "why": "El miércoles llega antes que el viernes de esa misma semana. Bring forward adelanta una fecha. Put back la retrasaría. Conserva el pasado con brought.",
+    "type": "Key word transformation",
+    "keyword": "FORWARD"
+  },
+  {
+    "id": "peak-40-4",
+    "group": 40,
+    "concept": "Plans and interruptions",
+    "challenge": false,
+    "text": "We’ve postponed it twice already. Let’s not ___ again.",
+    "answers": [
+      "put it off"
+    ],
+    "why": "Con it como objeto, la partícula off debe ir al final.",
+    "type": "Multiple choice",
+    "options": [
+      "put it off",
+      "put off it",
+      "put it out",
+      "put it through"
+    ]
+  },
+  {
+    "id": "peak-40-5",
+    "group": 40,
+    "concept": "Plans and interruptions",
+    "challenge": true,
+    "text": "The deal fell ___ at the last minute, so nothing was signed.",
+    "answers": [
+      "through"
+    ],
+    "why": "Fall through describe un acuerdo previsto que no se materializa.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-40-6",
+    "group": 40,
+    "concept": "Plans and interruptions",
+    "challenge": true,
+    "text": "Our appointment was postponed until June. / Our appointment ___ until June.",
+    "answers": [
+      "was put off",
+      "was put back"
+    ],
+    "why": "Put off y put back pueden expresar un aplazamiento.",
+    "type": "Key word transformation",
+    "keyword": "PUT"
+  },
+  {
+    "id": "peak-40-7",
+    "group": 40,
+    "concept": "Plans and interruptions",
+    "challenge": true,
+    "text": "The launch was delayed because a technical problem cropped ___.",
+    "answers": [
+      "up"
+    ],
+    "why": "Crop up indica que algo surge inesperadamente.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-41-1",
+    "group": 41,
+    "concept": "Finding out",
+    "challenge": false,
+    "text": "The board promised to look ___ the allegations thoroughly.",
+    "answers": [
+      "into"
+    ],
+    "why": "La promesa es investigar las acusaciones. Look into admite un objeto después de la partícula. Look for significaría buscar algo que aún no se ha localizado.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-41-2",
+    "group": 41,
+    "concept": "Finding out",
+    "challenge": false,
+    "text": "I found these letters by chance. / I ___ by chance.",
+    "answers": [
+      "came across these letters"
+    ],
+    "why": "La pista by chance indica que el hallazgo fue casual. Come across expresa ese descubrimiento y pasa a came across en la narración.",
+    "type": "Key word transformation",
+    "keyword": "ACROSS"
+  },
+  {
+    "id": "peak-41-3",
+    "group": 41,
+    "concept": "Finding out",
+    "challenge": false,
+    "text": "I can’t ___ the tiny print, even with my glasses.",
+    "answers": [
+      "make out"
+    ],
+    "why": "Make out significa distinguir algo difícil de ver u oír.",
+    "type": "Multiple choice",
+    "options": [
+      "make out",
+      "turn up",
+      "take over",
+      "break down"
+    ]
+  },
+  {
+    "id": "peak-41-4",
+    "group": 41,
+    "concept": "Finding out",
+    "challenge": false,
+    "text": "It turned ___ that both estimates were wrong.",
+    "answers": [
+      "out"
+    ],
+    "why": "It turns out that introduce algo que se descubre después.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-41-5",
+    "group": 41,
+    "concept": "Finding out",
+    "challenge": true,
+    "text": "Have you managed to ___ why the machine stops?",
+    "answers": [
+      "work out"
+    ],
+    "why": "Work out implica averiguar la causa mediante razonamiento.",
+    "type": "Multiple choice",
+    "options": [
+      "work out",
+      "fall out",
+      "put up",
+      "turn down"
+    ]
+  },
+  {
+    "id": "peak-41-6",
+    "group": 41,
+    "concept": "Finding out",
+    "challenge": true,
+    "text": "The survey brought several problems to ___.",
+    "answers": [
+      "light"
+    ],
+    "why": "Bring to light saca a la luz información desconocida.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-41-7",
+    "group": 41,
+    "concept": "Finding out",
+    "challenge": true,
+    "text": "The researchers set ___ to establish whether the effect was real.",
+    "answers": [
+      "out",
+      "off"
+    ],
+    "why": "Set out to do something marca el objetivo al empezar.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-42-1",
+    "group": 42,
+    "concept": "Managing conflict",
+    "challenge": false,
+    "text": "I refuse to tolerate this noise. / I refuse to ___ this noise.",
+    "answers": [
+      "put up with"
+    ],
+    "why": "El objeto sigue a la unidad completa put up with.",
+    "type": "Key word transformation",
+    "keyword": "PUT"
+  },
+  {
+    "id": "peak-42-2",
+    "group": 42,
+    "concept": "Managing conflict",
+    "challenge": false,
+    "text": "After hours of negotiation, management finally gave ___ to our demands.",
+    "answers": [
+      "in"
+    ],
+    "why": "Give in to significa ceder ante una exigencia o una presión. La preposición to ya está escrita. Give up tendría el sentido de abandonar algo.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-42-3",
+    "group": 42,
+    "concept": "Managing conflict",
+    "challenge": false,
+    "text": "The siblings fell ___ over money and stopped speaking.",
+    "answers": [
+      "out"
+    ],
+    "why": "Fall out with someone over something indica una pelea.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-42-4",
+    "group": 42,
+    "concept": "Managing conflict",
+    "challenge": false,
+    "text": "We must face up ___ the consequences of our decision.",
+    "answers": [
+      "to"
+    ],
+    "why": "Face up to significa aceptar y afrontar una realidad difícil. Con face solo podrías decir face the consequences, pero al incluir up necesitas también to.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-42-5",
+    "group": 42,
+    "concept": "Managing conflict",
+    "challenge": true,
+    "text": "She refused to back ___ despite intense pressure to withdraw her claim.",
+    "answers": [
+      "down",
+      "off"
+    ],
+    "why": "Back down es abandonar una postura ante oposición.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-42-6",
+    "group": 42,
+    "concept": "Managing conflict",
+    "challenge": true,
+    "text": "He always defends his colleagues. / He always ___ his colleagues.",
+    "answers": [
+      "stands up for"
+    ],
+    "why": "Stand up for defiende a alguien. Stand up to se enfrenta a alguien.",
+    "type": "Key word transformation",
+    "keyword": "STANDS"
+  },
+  {
+    "id": "peak-42-7",
+    "group": 42,
+    "concept": "Managing conflict",
+    "challenge": true,
+    "text": "The two sides eventually made ___ after years of arguing.",
+    "answers": [
+      "up"
+    ],
+    "why": "Make up sin objeto en este contexto significa reconciliarse.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-43-1",
+    "group": 43,
+    "concept": "Resources and responsibility",
+    "challenge": false,
+    "text": "We’ve run ___ of ink. Can you order more?",
+    "answers": [
+      "out"
+    ],
+    "why": "La petición de un nuevo pedido confirma que se agotó la tinta. Si el sujeto fuera ink, diríamos The ink has run out. Aquí of introduce el material.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-43-2",
+    "group": 43,
+    "concept": "Resources and responsibility",
+    "challenge": false,
+    "text": "The laboratory conducted three tests. / The laboratory ___.",
+    "answers": [
+      "carried out three tests",
+      "carried three tests out"
+    ],
+    "why": "Carry out suele combinarse con test, survey y experiment.",
+    "type": "Key word transformation",
+    "keyword": "CARRIED"
+  },
+  {
+    "id": "peak-43-3",
+    "group": 43,
+    "concept": "Resources and responsibility",
+    "challenge": false,
+    "text": "The company will phase ___ diesel vans gradually until none remain.",
+    "answers": [
+      "out"
+    ],
+    "why": "Gradually indica que el cambio será por etapas y until none remain fija la desaparición final. Phase out retira algo y phase in lo introduce.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-43-4",
+    "group": 43,
+    "concept": "Resources and responsibility",
+    "challenge": false,
+    "text": "I can’t take ___ any more responsibilities this month.",
+    "answers": [
+      "on"
+    ],
+    "why": "Take on acepta tareas, obligaciones o personal.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-43-5",
+    "group": 43,
+    "concept": "Resources and responsibility",
+    "challenge": true,
+    "text": "The firm was acquired by a rival. / The firm ___ by a rival.",
+    "answers": [
+      "was taken over"
+    ],
+    "why": "Take over en pasiva expresa un cambio de control.",
+    "type": "Key word transformation",
+    "keyword": "TAKEN"
+  },
+  {
+    "id": "peak-43-6",
+    "group": 43,
+    "concept": "Resources and responsibility",
+    "challenge": true,
+    "text": "We need to cut back ___ unnecessary travel.",
+    "answers": [
+      "on"
+    ],
+    "why": "Cut back on reduce el consumo o la frecuencia de algo.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-43-7",
+    "group": 43,
+    "concept": "Resources and responsibility",
+    "challenge": true,
+    "text": "The factory is struggling to keep ___ with demand.",
+    "answers": [
+      "up"
+    ],
+    "why": "Keep up with indica mantener el ritmo necesario.",
+    "type": "Open cloze"
+  }
+]

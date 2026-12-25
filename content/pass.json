@@ -80,7 +80,7 @@
     "group": 5,
     "concept": "Wish & regret",
     "challenge": false,
-    "text": "We regret ___ you that your application was unsuccessful.",
+    "text": "We regret ___ you that your application has been unsuccessful. This is our first notification.",
     "answers": [
       "to inform"
     ],
@@ -89,7 +89,7 @@
     "options": [
       "to inform",
       "inform",
-      "having to informed",
+      "to be informed",
       "to informing"
     ]
   },
@@ -194,7 +194,7 @@
     "answers": [
       "walk than"
     ],
-    "why": "Con would rather se usa walk than drive.",
+    "why": "Compara prefer walking to driving con would rather walk than drive. Tras would rather usa la forma base en ambas alternativas.",
     "type": "Multiple choice",
     "options": [
       "walk than",
@@ -230,9 +230,10 @@
     "answers": [
       "would rather you did not",
       "would rather you didn't",
-      "'d rather you didn't"
+      "'d rather you didn't",
+      "'d rather you did not"
     ],
-    "why": "Preferencia sobre la conducta de otra persona. Usa pasado después de you.",
+    "why": "Cuando cambia el sujeto, would rather + sujeto + pasado expresa una preferencia actual. Did not se refiere a lo que preferirías que no se dijera ahora.",
     "type": "Key word transformation",
     "keyword": "RATHER"
   },

@@ -1,0 +1,267 @@
+{
+  "phases": [
+    {
+      "name": "Puente de madera",
+      "topic": "Tiempo y aspecto",
+      "goal": "Cruce del río"
+    },
+    {
+      "name": "Valle del eco",
+      "topic": "Discurso indirecto",
+      "goal": "La torre de señales"
+    },
+    {
+      "name": "Ladera de ámbar",
+      "topic": "Formación de palabras",
+      "goal": "El refugio"
+    },
+    {
+      "name": "Garganta del viento",
+      "topic": "Verbos y preposiciones",
+      "goal": "La pasarela"
+    },
+    {
+      "name": "Praderas altas",
+      "topic": "Precisión léxica",
+      "goal": "El mirador"
+    },
+    {
+      "name": "Mar de nubes",
+      "topic": "Phrasal verbs",
+      "goal": "El umbral"
+    },
+    {
+      "name": "Arista de piedra",
+      "topic": "Cohesión y precisión",
+      "goal": "El espolón"
+    },
+    {
+      "name": "El glaciar",
+      "topic": "Sintaxis avanzada",
+      "goal": "La grieta azul"
+    },
+    {
+      "name": "Cumbre dorada",
+      "topic": "Transformaciones C1",
+      "goal": "La gran cima"
+    }
+  ],
+  "lessons": [
+    [
+      "Mirar atrás",
+      "Past perfect",
+      "Fija un punto en el pasado. Para mirar más atrás usa had + participio. Si importa la duración, añade been + gerundio.",
+      "When I rang, she had already left."
+    ],
+    [
+      "Hasta ahora",
+      "Present perfect",
+      "Since marca el inicio y for la duración. El presente perfecto conecta una situación anterior con el presente.",
+      "I’ve lived here since the mill closed."
+    ],
+    [
+      "El futuro visto desde hoy",
+      "Future forms",
+      "By sitúa un límite. Will have + participio presenta el resultado, y will be + gerundio una actividad en curso.",
+      "By Friday we’ll have moved out."
+    ],
+    [
+      "Planes que cambiaron",
+      "Future in the past",
+      "Was going to expresa planes anteriores. Was to have + participio permite hablar de un plan que no llegó a cumplirse.",
+      "We were to have met at noon, but the road closed."
+    ],
+    [
+      "Preguntas indirectas",
+      "Embedded questions",
+      "Después de la palabra interrogativa usa el orden de una afirmación. En preguntas cerradas, usa if o whether.",
+      "Do you know where the key is?"
+    ],
+    [
+      "Admitir y negar",
+      "Reporting verbs",
+      "Deny y admit admiten gerundio. Accuse lleva of y blame lleva for cuando se señala a una persona.",
+      "They accused him of leaking the report."
+    ],
+    [
+      "Consejos y advertencias",
+      "Advice and warnings",
+      "Advise y warn pueden llevar objeto e infinitivo. Para impedir o disuadir, usa prevent o discourage + objeto + from.",
+      "They warned us not to swim here."
+    ],
+    [
+      "Exigencias formales",
+      "Mandative subjunctive",
+      "Tras una exigencia formal con that se admite la forma base incluso en tercera persona. En inglés británico también aparece should + infinitivo.",
+      "They requested that he be present."
+    ],
+    [
+      "Prefijos negativos",
+      "Negative prefixes",
+      "Fíjate en el sentido de la oración antes de elegir el prefijo. In- cambia a im-, il- o ir- según la palabra.",
+      "His account was inconsistent with the evidence."
+    ],
+    [
+      "Del verbo al nombre",
+      "Abstract nouns",
+      "Tras un posesivo, un artículo o una preposición suele hacer falta un nombre. Comprueba también si debe ir en plural.",
+      "Their refusal came as a surprise."
+    ],
+    [
+      "Adjetivos con matices",
+      "Adjective endings",
+      "Comprueba qué sustantivo se describe. Una persona sensible y una decisión sensata requieren adjetivos distintos aunque compartan raíz.",
+      "A sensible precaution protected sensitive data."
+    ],
+    [
+      "Dos cambios de forma",
+      "Multiple affixes",
+      "Algunas respuestas necesitan dos operaciones. Decide la categoría, añade el sentido negativo si corresponde y revisa la ortografía.",
+      "The delay was entirely unavoidable."
+    ],
+    [
+      "Preposiciones del verbo",
+      "Dependent prepositions",
+      "Aprende el verbo junto con su preposición. Si le sigue otra acción, exprésala en gerundio. Compara object to paying con refuse to pay.",
+      "They objected to paying twice."
+    ],
+    [
+      "Adjetivos y complementos",
+      "Adjective patterns",
+      "La preposición puede cambiar el significado. Responsible for introduce una obligación. Responsible to indica ante quién respondes.",
+      "The treasurer is responsible to the board for all payments."
+    ],
+    [
+      "Dos objetos y una causa",
+      "Verb complements",
+      "Distingue quién recibe la acción y qué se transfiere. Supply someone with something y supply something to someone organizan esos elementos en orden inverso.",
+      "The charity supplied families with blankets."
+    ],
+    [
+      "El to que engaña",
+      "Prepositional to",
+      "En be used to, contribute to y be committed to, to funciona como preposición. En used to + infinitivo introduce un hábito pasado.",
+      "I used to work nights. Now I’m used to working days."
+    ],
+    [
+      "Decidir y actuar",
+      "Verb collocations",
+      "Una colocación combina palabras que suelen aparecer juntas. Aprende el bloque completo y úsalo en otro contexto antes de traducirlo.",
+      "Take action, reach a verdict, draw a conclusion."
+    ],
+    [
+      "Énfasis natural",
+      "Adverb collocations",
+      "Combina intensidad y significado. Bitterly suele acompañar decepciones, mientras que utterly intensifica cualidades extremas.",
+      "We were bitterly disappointed but fully aware of the risks."
+    ],
+    [
+      "Nombres y matices",
+      "Near synonyms",
+      "Busca la pista semántica. Economic se refiere a la economía y economical al uso eficiente de recursos. Historic destaca trascendencia y historical relación con el pasado.",
+      "An economical car can help during an economic crisis."
+    ],
+    [
+      "Expresiones fijas",
+      "Fixed expressions",
+      "Identifica el núcleo de la expresión y sus dos extremos. Aprende at the expense of como una unidad completa.",
+      "The expansion came at the expense of quality."
+    ],
+    [
+      "Cambios de planes",
+      "Plans and interruptions",
+      "Put off aplaza. Call off cancela. Bring forward adelanta. Con un pronombre, coloca el objeto entre el verbo y la partícula.",
+      "We put it off until May, then called it off altogether."
+    ],
+    [
+      "Investigar y entender",
+      "Finding out",
+      "Look into investiga, come across encuentra por casualidad y work out resuelve mediante razonamiento.",
+      "I came across a note and worked out who wrote it."
+    ],
+    [
+      "Presión y conflictos",
+      "Managing conflict",
+      "Put up with acepta algo molesto. Stand up to implica enfrentarse. Give in significa ceder ante la presión.",
+      "She stood up to the board and refused to give in."
+    ],
+    [
+      "Trabajo y recursos",
+      "Resources and responsibility",
+      "Take on añade responsabilidad. Take over transfiere el control. Carry out se centra en ejecutar una tarea.",
+      "She took over the lab and carried out a review."
+    ],
+    [
+      "Contrastar argumentos",
+      "Contrast in context",
+      "Whereas enlaza dos oraciones que se contraponen. Nevertheless conecta una idea con otra anterior que hacía esperar un desenlace distinto.",
+      "Sales fell. Nevertheless, profits rose."
+    ],
+    [
+      "Causa y consecuencia",
+      "Cause and effect",
+      "Because introduce una oración. Owing to y on account of introducen un nombre. Distingue la causa del efecto antes de elegir result in o result from.",
+      "Poor planning resulted in delays. The delays resulted from poor planning."
+    ],
+    [
+      "Finalidad y prevención",
+      "Purpose and precaution",
+      "In case expresa precaución ante una posibilidad. So that introduce el resultado deseado. With a view to exige un nombre o gerundio.",
+      "Take a map in case your phone dies."
+    ],
+    [
+      "Evitar repeticiones",
+      "Ellipsis and substitution",
+      "En respuestas afirmativas usa so + auxiliar + sujeto. En negativas, neither o nor. El auxiliar mantiene el tiempo y la persona de la nueva oración.",
+      "She rarely travels, and neither do I."
+    ],
+    [
+      "Foco con it",
+      "Cleft sentences",
+      "Para destacar un elemento, colócalo entre It was y that. La información que queda detrás de that mantiene el orden afirmativo.",
+      "It was the timing that bothered me."
+    ],
+    [
+      "Foco con what",
+      "Pseudo-clefts",
+      "What introduce una oración que funciona como un grupo nominal. Coloca después de be la información que quieres destacar.",
+      "What surprised us was the price."
+    ],
+    [
+      "Participios y tiempo",
+      "Participle clauses",
+      "Having + participio sitúa una acción antes de otra. El sujeto implícito debe coincidir con el de la oración principal. Usa el participio pasado si recibe la acción.",
+      "Having checked the locks, Jo left. Asked about the delay, she apologised."
+    ],
+    [
+      "Inversión con énfasis",
+      "Advanced inversion",
+      "So + adjetivo y such + be pueden encabezar una oración enfática. Con only when o not until, invierte la principal y deja intacta la subordinada.",
+      "So intense was the heat that the rails buckled."
+    ],
+    [
+      "Transformar el tiempo",
+      "Time transformations",
+      "Conserva el punto de referencia. Last suele reformularse con since y presente perfecto. Asegúrate de que la nueva oración expresa exactamente el mismo intervalo.",
+      "I last went in May. I haven’t been since May."
+    ],
+    [
+      "Transformar la condición",
+      "Condition and regret",
+      "Reconstruye primero qué ocurrió. Para un resultado pasado irreal usa would have + participio. Si la consecuencia es actual, cambia solo la principal.",
+      "Without your advice, I would have failed."
+    ],
+    [
+      "Cambiar el agente",
+      "Passive transformations",
+      "Identifica quién recibe la acción. En la pasiva de información, marca la anterioridad con have + participio y conserva la voz del segundo verbo.",
+      "They say he escaped. He is said to have escaped."
+    ],
+    [
+      "Síntesis final",
+      "Lexical transformations",
+      "Lee primero las dos frases completas. Mantén la palabra clave sin modificar, la polaridad y el tiempo verbal. Comprueba después las preposiciones que quedan fuera del hueco.",
+      "She managed to escape. She succeeded in escaping."
+    ]
+  ]
+}

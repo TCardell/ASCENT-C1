@@ -1,0 +1,317 @@
+[
+  {
+    "title": "The city after dark",
+    "items": [
+      {
+        "why": "Be met with describe la reacción que provoca una iniciativa. Con dealt with se hablaría de cómo se gestionó un asunto. Aquí interesa la acogida de la propuesta.",
+        "options": [
+          "met",
+          "held",
+          "found",
+          "dealt"
+        ],
+        "answers": [
+          "met"
+        ],
+        "text": "When the council first invited residents to help map the night sky, the proposal was ___ with considerable scepticism."
+      },
+      {
+        "why": "El narrador expresa dudas sobre la probabilidad de éxito. It seemed unlikely that introduce esa valoración.",
+        "options": [
+          "unlikely",
+          "unwilling",
+          "doubtfully",
+          "unable"
+        ],
+        "answers": [
+          "unlikely"
+        ],
+        "text": "It seemed ___ that volunteers with no specialist training would be able to produce reliable data."
+      },
+      {
+        "why": "Take great care to do something expresa que se actuó con especial cuidado. Made exigiría otra construcción, como made sure.",
+        "options": [
+          "taken",
+          "made",
+          "done",
+          "put"
+        ],
+        "answers": [
+          "taken"
+        ],
+        "text": "Yet the organisers had ___ great care to design a procedure that anyone could follow."
+      },
+      {
+        "why": "Adjust to describe la adaptación de la vista. Alter suele modificar algo y fit se refiere a encajar.",
+        "options": [
+          "adjust",
+          "alter",
+          "fit",
+          "settle"
+        ],
+        "answers": [
+          "adjust"
+        ],
+        "text": "On a clear night, participants were asked to wait outdoors for twenty minutes to allow their eyes to ___ to the darkness."
+      },
+      {
+        "why": "Make out significa distinguir con dificultad. La escasa visibilidad explica la espera para adaptar la vista.",
+        "options": [
+          "make",
+          "get",
+          "turn",
+          "bring"
+        ],
+        "answers": [
+          "make"
+        ],
+        "text": "They then had to ___ out as many stars as possible within a small area marked on a chart."
+      },
+      {
+        "why": "A pattern emerged expresa que apareció una regularidad al reunir los datos. Raise necesitaría un objeto.",
+        "options": [
+          "emerged",
+          "raised",
+          "stood",
+          "occurred"
+        ],
+        "answers": [
+          "emerged"
+        ],
+        "text": "Once the observations had been plotted, a surprising pattern ___ across several neighbourhoods."
+      },
+      {
+        "why": "Within easy reach of expresa cercanía. Con distance sería habitual within walking distance of.",
+        "options": [
+          "reach",
+          "access",
+          "length",
+          "arrival"
+        ],
+        "answers": [
+          "reach"
+        ],
+        "text": "Some of the darkest streets were within easy ___ of the brightly lit commercial district."
+      },
+      {
+        "why": "Los resultados cuestionan una política uniforme. Reconsider equivale a volver a evaluar una decisión.",
+        "options": [
+          "reconsider",
+          "restore",
+          "recover",
+          "repeat"
+        ],
+        "answers": [
+          "reconsider"
+        ],
+        "text": "The findings prompted the council to ___ its policy of installing identical lamps throughout the city."
+      }
+    ]
+  },
+  {
+    "title": "The library of things",
+    "items": [
+      {
+        "why": "Rather than contrapone los dos objetos de lends. El segundo elemento es books.",
+        "answers": [
+          "than"
+        ],
+        "text": "In a former garage on the outskirts of town, a small library lends objects rather ___ books."
+      },
+      {
+        "why": "Make little use of significa utilizar muy poco. Use es aquí un nombre incontable y el argumento explica el despilfarro.",
+        "answers": [
+          "little"
+        ],
+        "text": "Its founders were struck by how ___ use most households made of expensive tools once a particular job was finished."
+      },
+      {
+        "why": "For instance introduce un ejemplo del escaso uso que acaba de mencionarse.",
+        "answers": [
+          "for"
+        ],
+        "text": "A drill, ___ instance, might spend years in a cupboard between one repair and the next."
+      },
+      {
+        "why": "Set up significa fundar o poner en marcha. Was indica que se trata de la pasiva de ese verbo compuesto.",
+        "answers": [
+          "up"
+        ],
+        "text": "The library was set ___ to give people access to equipment they could not justify buying for themselves."
+      },
+      {
+        "why": "Regardless of introduce un dato que no altera la obligación. Después viene una interrogativa indirecta con how much.",
+        "answers": [
+          "of"
+        ],
+        "text": "Anyone wishing to borrow a tool has to attend a short demonstration, regardless ___ how much experience they already have."
+      },
+      {
+        "why": "After admite una lectura temporal. By más gerundio indica el medio para conseguir el código. Only by al principio explica la inversión can members.",
+        "answers": [
+          "by",
+          "after"
+        ],
+        "text": "Only ___ doing so can members obtain the code that unlocks the storage cabinet."
+      },
+      {
+        "why": "The reason why da paso al motivo de la afiliación. En este contexto también cabe la conjunción that.",
+        "answers": [
+          "why",
+          "that"
+        ],
+        "text": "The founders had expected cost to be the main reason ___ people joined, but a recent survey suggested otherwise."
+      },
+      {
+        "why": "Otherwise recupera la condición implícita de que sin la biblioteca no se habrían conocido.",
+        "answers": [
+          "otherwise"
+        ],
+        "text": "What many members valued most was the opportunity to meet neighbours they would ___ never have spoken to."
+      }
+    ]
+  },
+  {
+    "title": "A quieter crossing",
+    "items": [
+      {
+        "why": "Considerable modifica un nombre. Opposition expresa el rechazo colectivo a los planes y se construye con from para indicar quién se opone.",
+        "root": "OPPOSE",
+        "answers": [
+          "opposition"
+        ],
+        "text": "When plans for a new footbridge were announced, there was considerable ___ from residents on both sides of the river."
+      },
+      {
+        "why": "The y of rodean al sustantivo appearance, que aquí se refiere al aspecto visual de la ribera.",
+        "root": "APPEAR",
+        "answers": [
+          "appearance"
+        ],
+        "text": "Their main concern was that the structure would spoil the ___ of the historic waterfront."
+      },
+      {
+        "why": "El hueco modifica el adjetivo modest. El adverbio remarkably destaca lo inesperado de la escala reducida.",
+        "root": "REMARK",
+        "answers": [
+          "remarkably"
+        ],
+        "text": "The winning design was, however, ___ modest in scale, occupying far less space than the drawings had suggested."
+      },
+      {
+        "why": "The y of exigen un nombre. Safety indica protección frente al riesgo de accidentes.",
+        "root": "SAFE",
+        "answers": [
+          "safety"
+        ],
+        "text": "Its designers also paid close attention to the ___ of pedestrians who would be sharing the bridge with cyclists."
+      },
+      {
+        "why": "Make más objeto y adjetivo describe el resultado. La diferencia de color permite distinguir los carriles, por eso se añade -able.",
+        "root": "DISTINGUISH",
+        "answers": [
+          "distinguishable"
+        ],
+        "text": "A slight difference in the colour of the paving makes the two lanes clearly ___ from one another."
+      },
+      {
+        "why": "Risk of admite el nombre disturbance. La luz tenue busca evitar molestias a la fauna.",
+        "root": "DISTURB",
+        "answers": [
+          "disturbance"
+        ],
+        "text": "At night, low-level lighting reduces the risk of ___ to wildlife along the riverbank."
+      },
+      {
+        "why": "Nobody had predicted descarta expected. Añade el prefijo negativo al participio para obtener el adjetivo.",
+        "root": "EXPECT",
+        "answers": [
+          "unexpected"
+        ],
+        "text": "The most ___ outcome, though, was a sharp fall in the number of short car journeys, a change nobody had predicted."
+      },
+      {
+        "why": "Assess the feasibility of doing something significa estudiar si es viable. Cambia -ble por -bility.",
+        "root": "FEASIBLE",
+        "answers": [
+          "feasibility"
+        ],
+        "text": "The council is now assessing the ___ of building a similar crossing further upstream."
+      }
+    ]
+  },
+  {
+    "title": "Rewriting with a key word",
+    "items": [
+      {
+        "why": "Come as a surprise to conserva la idea de que nadie lo esperaba. To conecta la expresión con everyone, que ya está fuera del hueco.",
+        "keyword": "SURPRISE",
+        "answers": [
+          "came as a surprise to",
+          "was a surprise to",
+          "came as a complete surprise to",
+          "came as quite a surprise to",
+          "was a complete surprise to"
+        ],
+        "text": "Nobody had expected the exhibition to attract so many people. / The number of visitors to the exhibition ___ everyone."
+      },
+      {
+        "why": "Not until antepuesto obliga a invertir la oración principal. Did absorbe el pasado y understand queda en forma base.",
+        "keyword": "DID",
+        "answers": [
+          "did I understand",
+          "did I fully understand",
+          "did I really understand",
+          "did I finally understand"
+        ],
+        "text": "I only understood the instructions after reading them twice. / Not until I had read the instructions twice ___ them."
+      },
+      {
+        "why": "La certeza negativa sobre el pasado se combina con la pasiva. Tras have necesitas been written y by introduce a la autora descartada.",
+        "keyword": "HAVE",
+        "answers": [
+          "cannot have been written by",
+          "can't have been written by",
+          "could not have been written by",
+          "couldn't have been written by"
+        ],
+        "text": "I am certain that Pia did not write this review. / This review ___ Pia."
+      },
+      {
+        "why": "Succeed in admite gerundio. Managed rige infinitivo con to y conserva la idea de haberlo conseguido a pesar de las dificultades.",
+        "keyword": "MANAGED",
+        "answers": [
+          "managed to complete",
+          "managed to finish",
+          "managed to carry out"
+        ],
+        "text": "The team succeeded in completing the project despite the delays. / The team ___ the project despite the delays."
+      },
+      {
+        "why": "Cambia el sujeto de I a you. Would rather va seguido de un pasado para expresar la preferencia actual. El auxiliar would ya está impreso.",
+        "keyword": "RATHER",
+        "answers": [
+          "rather you did not discuss",
+          "rather you didn't discuss",
+          "rather you did not talk about",
+          "rather you didn't talk about"
+        ],
+        "text": "Please do not discuss the matter with anyone. / I would ___ the matter with anyone."
+      },
+      {
+        "why": "Have no choice but to más infinitivo presenta una obligación causada por las circunstancias. La palabra clave sigue en singular.",
+        "keyword": "CHOICE",
+        "answers": [
+          "no choice but to abandon",
+          "no choice but to drop",
+          "no choice but to give up",
+          "no choice other than to abandon",
+          "no other choice but to abandon",
+          "no choice but to cancel",
+          "no choice but to scrap"
+        ],
+        "text": "The storm forced us to abandon our plans for the weekend. / We had ___ our plans for the weekend because of the storm."
+      }
+    ]
+  }
+]

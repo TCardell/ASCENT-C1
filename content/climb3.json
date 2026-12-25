@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "peak-45-1",
+    "group": 45,
+    "concept": "Contrast in context",
+    "challenge": false,
+    "text": "Demand is rising in cities, ___ rural demand is falling.",
+    "answers": [
+      "whereas"
+    ],
+    "why": "Las dos tendencias contrapuestas quedan unidas por una conjunción.",
+    "type": "Multiple choice",
+    "options": [
+      "whereas",
+      "otherwise",
+      "despite",
+      "nevertheless"
+    ]
+  },
+  {
+    "id": "peak-45-2",
+    "group": 45,
+    "concept": "Contrast in context",
+    "challenge": false,
+    "text": "For ___ its faults, the system is remarkably reliable.",
+    "answers": [
+      "all"
+    ],
+    "why": "For all + nombre concede una desventaja y equivale a despite.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-45-3",
+    "group": 45,
+    "concept": "Contrast in context",
+    "challenge": false,
+    "text": "The test failed twice. ___, the team chose to press on.",
+    "answers": [
+      "Nevertheless"
+    ],
+    "why": "Nevertheless introduce una decisión que contradice la expectativa de abandonar.",
+    "type": "Multiple choice",
+    "options": [
+      "Nevertheless",
+      "Consequently",
+      "Similarly",
+      "Accordingly"
+    ]
+  },
+  {
+    "id": "peak-45-4",
+    "group": 45,
+    "concept": "Contrast in context",
+    "challenge": false,
+    "text": "Much ___ I admire her work, I disagree with her conclusion.",
+    "answers": [
+      "as",
+      "though"
+    ],
+    "why": "Much as y much though admiten una concesión antes de la idea principal.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-45-5",
+    "group": 45,
+    "concept": "Contrast in context",
+    "challenge": true,
+    "text": "___ the plan has merits, its cost remains prohibitive.",
+    "answers": [
+      "While"
+    ],
+    "why": "While introduce una oración completa con valor concesivo.",
+    "type": "Multiple choice",
+    "options": [
+      "While",
+      "Despite",
+      "However",
+      "Nevertheless"
+    ]
+  },
+  {
+    "id": "peak-45-6",
+    "group": 45,
+    "concept": "Contrast in context",
+    "challenge": true,
+    "text": "The first draft was vague. The final version, ___ contrast, was precise.",
+    "answers": [
+      "by",
+      "in"
+    ],
+    "why": "By contrast e in contrast establecen una comparación entre los borradores.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-45-7",
+    "group": 45,
+    "concept": "Contrast in context",
+    "challenge": true,
+    "text": "The plan went ahead in the ___ of fierce opposition.",
+    "answers": [
+      "face"
+    ],
+    "why": "In the face of expresa que se actúa pese a un obstáculo.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-46-1",
+    "group": 46,
+    "concept": "Cause and effect",
+    "challenge": false,
+    "text": "The flight was grounded on ___ of thick fog.",
+    "answers": [
+      "account"
+    ],
+    "why": "On account of presenta la causa nominal de la cancelación.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-46-2",
+    "group": 46,
+    "concept": "Cause and effect",
+    "challenge": false,
+    "text": "A shortage of staff resulted ___ longer queues.",
+    "answers": [
+      "in"
+    ],
+    "why": "La escasez es el origen y las colas son el efecto. Usa result in antes del efecto. Si inviertes el orden, longer queues resulted from a shortage of staff.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-46-3",
+    "group": 46,
+    "concept": "Cause and effect",
+    "challenge": false,
+    "text": "The damage resulted ___ years of neglect.",
+    "answers": [
+      "from"
+    ],
+    "why": "Después del daño ya conocido, from introduce su origen.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-46-4",
+    "group": 46,
+    "concept": "Cause and effect",
+    "challenge": false,
+    "text": "The path was ___ steep that we needed ropes.",
+    "answers": [
+      "so"
+    ],
+    "why": "So modifica el adjetivo steep. Such necesitaría un grupo nominal.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-46-5",
+    "group": 46,
+    "concept": "Cause and effect",
+    "challenge": true,
+    "text": "It was ___ a convincing argument that nobody objected.",
+    "answers": [
+      "such"
+    ],
+    "why": "Such precede a artículo, adjetivo y sustantivo.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-46-6",
+    "group": 46,
+    "concept": "Cause and effect",
+    "challenge": true,
+    "text": "The delay was due ___ circumstances beyond our control.",
+    "answers": [
+      "to"
+    ],
+    "why": "Circumstances es el nombre que expresa la causa. Due to admite ese grupo nominal, mientras que because sin of necesitaría una oración completa.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-46-7",
+    "group": 46,
+    "concept": "Cause and effect",
+    "challenge": true,
+    "text": "The street was closed as a ___ of the flooding.",
+    "answers": [
+      "result",
+      "consequence"
+    ],
+    "why": "As a result of y as a consequence of introducen la causa como grupo nominal.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-47-1",
+    "group": 47,
+    "concept": "Purpose and precaution",
+    "challenge": false,
+    "text": "I wrote everything down in ___ I forgot the details.",
+    "answers": [
+      "case"
+    ],
+    "why": "La nota sirve de precaución, aunque finalmente recuerdes todo.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-47-2",
+    "group": 47,
+    "concept": "Purpose and precaution",
+    "challenge": false,
+    "text": "The scheme was launched with a view to ___ waste.",
+    "answers": [
+      "reducing"
+    ],
+    "why": "With a view to expresa finalidad. To es preposición dentro de este bloque, así que exige reducing. Con in order to usarías reduce.",
+    "type": "Multiple choice",
+    "options": [
+      "reducing",
+      "reduce",
+      "reduced",
+      "have reduced"
+    ]
+  },
+  {
+    "id": "peak-47-3",
+    "group": 47,
+    "concept": "Purpose and precaution",
+    "challenge": false,
+    "text": "We spoke quietly so ___ not to wake the baby.",
+    "answers": [
+      "as"
+    ],
+    "why": "So as not to expresa la finalidad negativa. Coloca not delante de to. La otra fórmula frecuente es in order not to.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-47-4",
+    "group": 47,
+    "concept": "Purpose and precaution",
+    "challenge": false,
+    "text": "She moved closer so ___ she could hear the speaker.",
+    "answers": [
+      "that"
+    ],
+    "why": "So that introduce una oración con sujeto y modal.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-47-5",
+    "group": 47,
+    "concept": "Purpose and precaution",
+    "challenge": true,
+    "text": "We left early in ___ to avoid rush hour.",
+    "answers": [
+      "order"
+    ],
+    "why": "In order to explicita el propósito de la salida.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-47-6",
+    "group": 47,
+    "concept": "Purpose and precaution",
+    "challenge": true,
+    "text": "Keep a spare key in case ___ emergency.",
+    "answers": [
+      "of"
+    ],
+    "why": "In case of precede a un nombre. Ante una oración se omite of.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-47-7",
+    "group": 47,
+    "concept": "Purpose and precaution",
+    "challenge": true,
+    "text": "We kept our voices down for ___ of waking the children.",
+    "answers": [
+      "fear"
+    ],
+    "why": "For fear of + gerundio expresa un resultado que queremos evitar.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-48-1",
+    "group": 48,
+    "concept": "Ellipsis and substitution",
+    "challenge": false,
+    "text": "I hadn’t read the report and ___ had my manager.",
+    "answers": [
+      "neither",
+      "nor"
+    ],
+    "why": "Neither y nor permiten compartir una negación sin repetir el verbo.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-48-2",
+    "group": 48,
+    "concept": "Ellipsis and substitution",
+    "challenge": false,
+    "text": "Leo speaks Italian and so ___ his sister.",
+    "answers": [
+      "does"
+    ],
+    "why": "Does sustituye a speaks y concuerda con his sister.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-48-3",
+    "group": 48,
+    "concept": "Ellipsis and substitution",
+    "challenge": false,
+    "text": "I expected the repairs to take a week, but they took twice ___ long.",
+    "answers": [
+      "as"
+    ],
+    "why": "Twice as long omite la comparación final porque el antecedente la aclara.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-48-4",
+    "group": 48,
+    "concept": "Ellipsis and substitution",
+    "challenge": false,
+    "text": "Will the strike end today? I certainly hope ___, as I need a train tomorrow.",
+    "answers": [
+      "so"
+    ],
+    "why": "Hope so recupera una proposición afirmativa completa.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-48-5",
+    "group": 48,
+    "concept": "Ellipsis and substitution",
+    "challenge": true,
+    "text": "The conditions here are better than ___ in our old office.",
+    "answers": [
+      "those"
+    ],
+    "why": "Those sustituye al sustantivo plural conditions en una comparación formal.",
+    "type": "Multiple choice",
+    "options": [
+      "those",
+      "them",
+      "one",
+      "that"
+    ]
+  },
+  {
+    "id": "peak-48-6",
+    "group": 48,
+    "concept": "Ellipsis and substitution",
+    "challenge": true,
+    "text": "She asked me to resign. I didn’t want ___, so I refused.",
+    "answers": [
+      "to"
+    ],
+    "why": "To mantiene la referencia al infinitivo resign sin repetirlo.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-48-7",
+    "group": 48,
+    "concept": "Ellipsis and substitution",
+    "challenge": true,
+    "text": "I can play the piano, and so ___ my brother.",
+    "answers": [
+      "can"
+    ],
+    "why": "Repite el modal y colócalo delante del segundo sujeto.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-50-1",
+    "group": 50,
+    "concept": "Cleft sentences",
+    "challenge": false,
+    "text": "It was only after midnight ___ the results became available.",
+    "answers": [
+      "that"
+    ],
+    "why": "It was introduce el elemento destacado, only after midnight. That da paso al resto de la frase sin invertir el sujeto y el auxiliar.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-50-2",
+    "group": 50,
+    "concept": "Cleft sentences",
+    "challenge": false,
+    "text": "The noise kept me awake. / It ___ kept me awake.",
+    "answers": [
+      "was the noise that"
+    ],
+    "why": "It was + elemento enfocado + that destaca el sujeto original.",
+    "type": "Key word transformation",
+    "keyword": "NOISE"
+  },
+  {
+    "id": "peak-50-3",
+    "group": 50,
+    "concept": "Cleft sentences",
+    "challenge": false,
+    "text": "It was Maya ___ persuaded us to appeal.",
+    "answers": [
+      "who",
+      "that"
+    ],
+    "why": "Con una persona destacada son posibles who y that.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-50-4",
+    "group": 50,
+    "concept": "Cleft sentences",
+    "challenge": false,
+    "text": "I didn’t notice the stain until I got home. / It ___ I got home that I noticed the stain.",
+    "answers": [
+      "was not until",
+      "wasn't until"
+    ],
+    "why": "It was not until … that desplaza el foco al momento del descubrimiento.",
+    "type": "Key word transformation",
+    "keyword": "UNTIL"
+  },
+  {
+    "id": "peak-50-5",
+    "group": 50,
+    "concept": "Cleft sentences",
+    "challenge": true,
+    "text": "It ___ the lack of evidence that led to his acquittal yesterday.",
+    "answers": [
+      "was",
+      "is"
+    ],
+    "why": "La estructura empieza por it was y el hecho está en pasado.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-50-6",
+    "group": 50,
+    "concept": "Cleft sentences",
+    "challenge": true,
+    "text": "We met in Leeds, not York. / It ___ we met, not York.",
+    "answers": [
+      "was in Leeds that",
+      "was Leeds where"
+    ],
+    "why": "Conserva in delante de Leeds al destacar el lugar.",
+    "type": "Key word transformation",
+    "keyword": "LEEDS"
+  },
+  {
+    "id": "peak-50-7",
+    "group": 50,
+    "concept": "Cleft sentences",
+    "challenge": true,
+    "text": "The printer broke down on Monday. / It ___ the printer broke down.",
+    "answers": [
+      "was on Monday that"
+    ],
+    "why": "Dentro de la estructura enfática se conserva on al destacar el día.",
+    "type": "Key word transformation",
+    "keyword": "MONDAY"
+  },
+  {
+    "id": "peak-51-1",
+    "group": 51,
+    "concept": "Pseudo-clefts",
+    "challenge": false,
+    "text": "___ I find most frustrating is the lack of feedback.",
+    "answers": [
+      "What"
+    ],
+    "why": "What I find most frustrating equivale a the thing that I find most frustrating.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-51-2",
+    "group": 51,
+    "concept": "Pseudo-clefts",
+    "challenge": false,
+    "text": "We need more time. / What ___ more time.",
+    "answers": [
+      "we need is"
+    ],
+    "why": "La oración nominal conserva el orden we need. Is enlaza con la información nueva.",
+    "type": "Key word transformation",
+    "keyword": "NEED"
+  },
+  {
+    "id": "peak-51-3",
+    "group": 51,
+    "concept": "Pseudo-clefts",
+    "challenge": false,
+    "text": "All I did ___ ask a question.",
+    "answers": [
+      "was"
+    ],
+    "why": "All I did was suele ir seguido de infinitivo sin to.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-51-4",
+    "group": 51,
+    "concept": "Pseudo-clefts",
+    "challenge": false,
+    "text": "What matters ___ of all is how the money is spent.",
+    "answers": [
+      "most"
+    ],
+    "why": "Most of all intensifica la prioridad sobre cualquier otro factor.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-51-5",
+    "group": 51,
+    "concept": "Pseudo-clefts",
+    "challenge": true,
+    "text": "I liked the ending best. / What I ___ the ending.",
+    "answers": [
+      "liked best was",
+      "liked the best was"
+    ],
+    "why": "Liked best conserva el grado de preferencia y was introduce el elemento destacado.",
+    "type": "Key word transformation",
+    "keyword": "BEST"
+  },
+  {
+    "id": "peak-51-6",
+    "group": 51,
+    "concept": "Pseudo-clefts",
+    "challenge": true,
+    "text": "The only thing he wanted was an apology. / All ___ an apology.",
+    "answers": [
+      "he wanted was",
+      "that he wanted was"
+    ],
+    "why": "All equivale aquí a the only thing. Mantén he wanted en orden afirmativo y añade was para identificar el único deseo, an apology.",
+    "type": "Key word transformation",
+    "keyword": "WANTED"
+  },
+  {
+    "id": "peak-51-7",
+    "group": 51,
+    "concept": "Pseudo-clefts",
+    "challenge": true,
+    "text": "I remember the silence most vividly. / What I ___ the silence.",
+    "answers": [
+      "remember most vividly is"
+    ],
+    "why": "El foco va detrás de is. Most vividly permanece junto a remember.",
+    "type": "Key word transformation",
+    "keyword": "MOST"
+  },
+  {
+    "id": "peak-52-1",
+    "group": 52,
+    "concept": "Participle clauses",
+    "challenge": false,
+    "text": "___ the report, the director requested a meeting.",
+    "answers": [
+      "Having read"
+    ],
+    "why": "El director leyó el informe antes de pedir la reunión.",
+    "type": "Multiple choice",
+    "options": [
+      "Having read",
+      "To have read",
+      "Read by",
+      "Having been read"
+    ]
+  },
+  {
+    "id": "peak-52-2",
+    "group": 52,
+    "concept": "Participle clauses",
+    "challenge": false,
+    "text": "___ more time, we could improve the design.",
+    "answers": [
+      "Given"
+    ],
+    "why": "Given more time equivale a if we were given more time.",
+    "type": "Multiple choice",
+    "options": [
+      "Given",
+      "Giving",
+      "Having given",
+      "Gave"
+    ]
+  },
+  {
+    "id": "peak-52-3",
+    "group": 52,
+    "concept": "Participle clauses",
+    "challenge": false,
+    "text": "Having ___ warned about the ice, we drove slowly.",
+    "answers": [
+      "been"
+    ],
+    "why": "Having been warned indica una advertencia recibida antes de conducir.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-52-4",
+    "group": 52,
+    "concept": "Participle clauses",
+    "challenge": false,
+    "text": "___ what to say, I remained silent.",
+    "answers": [
+      "Not knowing"
+    ],
+    "why": "La negación se sitúa delante del participio activo.",
+    "type": "Multiple choice",
+    "options": [
+      "Not knowing",
+      "Not known",
+      "Not to know",
+      "Did not know"
+    ]
+  },
+  {
+    "id": "peak-52-5",
+    "group": 52,
+    "concept": "Participle clauses",
+    "challenge": true,
+    "text": "After she had checked every figure, Jo signed the form. / ___, Jo signed the form.",
+    "answers": [
+      "Having checked every figure"
+    ],
+    "why": "Jo es el sujeto de las dos acciones. Having checked comprime la primera.",
+    "type": "Key word transformation",
+    "keyword": "HAVING"
+  },
+  {
+    "id": "peak-52-6",
+    "group": 52,
+    "concept": "Participle clauses",
+    "challenge": true,
+    "text": "___ in 1890, the theatre still retains its original seats.",
+    "answers": [
+      "Built"
+    ],
+    "why": "El teatro recibió la acción de construir, de ahí built.",
+    "type": "Multiple choice",
+    "options": [
+      "Built",
+      "Building",
+      "Having built",
+      "To build"
+    ]
+  },
+  {
+    "id": "peak-52-7",
+    "group": 52,
+    "concept": "Participle clauses",
+    "challenge": true,
+    "text": "Because he had missed the bus, Liam walked home. / ___, Liam walked home.",
+    "answers": [
+      "Having missed the bus"
+    ],
+    "why": "El participio perfecto indica que perder el autobús fue anterior al paseo.",
+    "type": "Key word transformation",
+    "keyword": "HAVING"
+  },
+  {
+    "id": "peak-53-1",
+    "group": 53,
+    "concept": "Advanced inversion",
+    "challenge": false,
+    "text": "So severe ___ the storm that the port closed for two days.",
+    "answers": [
+      "was"
+    ],
+    "why": "So severe atrae was delante del sujeto singular.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-53-2",
+    "group": 53,
+    "concept": "Advanced inversion",
+    "challenge": false,
+    "text": "Such ___ the demand that tickets sold out in minutes.",
+    "answers": [
+      "was"
+    ],
+    "why": "Such was the demand equivale a the demand was so great.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-53-3",
+    "group": 53,
+    "concept": "Advanced inversion",
+    "challenge": false,
+    "text": "We understood the risks only later. / Only later ___ the risks.",
+    "answers": [
+      "did we understand"
+    ],
+    "why": "Did expresa el pasado y understand queda en forma base.",
+    "type": "Key word transformation",
+    "keyword": "DID"
+  },
+  {
+    "id": "peak-53-4",
+    "group": 53,
+    "concept": "Advanced inversion",
+    "challenge": false,
+    "text": "Not until the lights went out ___ we were alone.",
+    "answers": [
+      "did we realise"
+    ],
+    "why": "Invierte la oración principal, después de went out.",
+    "type": "Multiple choice",
+    "options": [
+      "did we realise",
+      "we did realise",
+      "did we realised",
+      "we have realised"
+    ]
+  },
+  {
+    "id": "peak-53-5",
+    "group": 53,
+    "concept": "Advanced inversion",
+    "challenge": true,
+    "text": "I had never felt so relieved before. / Never before ___ so relieved.",
+    "answers": [
+      "had I felt"
+    ],
+    "why": "El auxiliar had pasa delante de I y se mantiene el participio.",
+    "type": "Key word transformation",
+    "keyword": "HAD"
+  },
+  {
+    "id": "peak-53-6",
+    "group": 53,
+    "concept": "Advanced inversion",
+    "challenge": true,
+    "text": "Only by working together ___ this problem tomorrow.",
+    "answers": [
+      "can we solve"
+    ],
+    "why": "Only by + gerundio encabeza la oración e impone inversión modal.",
+    "type": "Multiple choice",
+    "options": [
+      "can we solve",
+      "we can solve",
+      "could we have solved",
+      "we could solve"
+    ]
+  },
+  {
+    "id": "peak-53-7",
+    "group": 53,
+    "concept": "Advanced inversion",
+    "challenge": true,
+    "text": "He seldom apologises in public. / Seldom ___ in public.",
+    "answers": [
+      "does he apologise",
+      "does he apologize"
+    ],
+    "why": "Con seldom inicial, pasa la marca de tercera persona al auxiliar does.",
+    "type": "Key word transformation",
+    "keyword": "DOES"
+  },
+  {
+    "id": "peak-55-1",
+    "group": 55,
+    "concept": "Time transformations",
+    "challenge": false,
+    "text": "I started working here in 2020 and still do. / I ___ 2020.",
+    "answers": [
+      "have worked here since",
+      "have been working here since",
+      "'ve worked here since",
+      "'ve been working here since"
+    ],
+    "why": "Since introduce el año de inicio. Se aceptan las formas simple y continua.",
+    "type": "Key word transformation",
+    "keyword": "SINCE"
+  },
+  {
+    "id": "peak-55-2",
+    "group": 55,
+    "concept": "Time transformations",
+    "challenge": false,
+    "text": "I have never tasted sushi before. / This is the ___ sushi.",
+    "answers": [
+      "first time I have tasted",
+      "first time I've tasted",
+      "first time I have ever tasted",
+      "first time I've ever tasted"
+    ],
+    "why": "This is the first time exige presente perfecto para la experiencia hasta hoy.",
+    "type": "Key word transformation",
+    "keyword": "FIRST"
+  },
+  {
+    "id": "peak-55-3",
+    "group": 55,
+    "concept": "Time transformations",
+    "challenge": false,
+    "text": "It took us two hours to assemble the desk. / We ___ the desk.",
+    "answers": [
+      "spent two hours assembling",
+      "spent two hours putting together"
+    ],
+    "why": "Spend + periodo + gerundio expresa el tiempo empleado.",
+    "type": "Key word transformation",
+    "keyword": "SPENT"
+  },
+  {
+    "id": "peak-55-4",
+    "group": 55,
+    "concept": "Time transformations",
+    "challenge": false,
+    "text": "I last heard from Jo in April. / I ___ April.",
+    "answers": [
+      "have not heard from Jo since",
+      "haven't heard from Jo since"
+    ],
+    "why": "Mantén from al mencionar a la persona y since antes del mes.",
+    "type": "Key word transformation",
+    "keyword": "HEARD"
+  },
+  {
+    "id": "peak-55-5",
+    "group": 55,
+    "concept": "Time transformations",
+    "challenge": true,
+    "text": "The train left immediately after we boarded. / No sooner ___ the train left.",
+    "answers": [
+      "had we boarded than",
+      "had we boarded it than",
+      "did we board than",
+      "did we board it than"
+    ],
+    "why": "No sooner exige inversión y se empareja con than.",
+    "type": "Key word transformation",
+    "keyword": "THAN"
+  },
+  {
+    "id": "peak-55-6",
+    "group": 55,
+    "concept": "Time transformations",
+    "challenge": true,
+    "text": "This is my first visit to Scotland. / I ___ Scotland before.",
+    "answers": [
+      "have never been to",
+      "have not been to",
+      "haven't been to",
+      "'ve never been to"
+    ],
+    "why": "Have been to alude a la experiencia de visitar un lugar.",
+    "type": "Key word transformation",
+    "keyword": "BEEN"
+  },
+  {
+    "id": "peak-55-7",
+    "group": 55,
+    "concept": "Time transformations",
+    "challenge": true,
+    "text": "I started studying French a year ago and still do. / I ___ a year.",
+    "answers": [
+      "have been studying French for",
+      "have studied French for",
+      "'ve been studying French for",
+      "'ve studied French for"
+    ],
+    "why": "For expresa duración y el presente perfecto conecta la actividad con hoy.",
+    "type": "Key word transformation",
+    "keyword": "FOR"
+  },
+  {
+    "id": "peak-56-1",
+    "group": 56,
+    "concept": "Condition and regret",
+    "challenge": false,
+    "text": "I regret missing the lecture. / I ___ the lecture.",
+    "answers": [
+      "wish I had attended",
+      "wish I'd attended",
+      "wish I had not missed",
+      "wish I hadn't missed",
+      "wish I'd not missed",
+      "wish I had never missed"
+    ],
+    "why": "La alternativa deseada es haber asistido o no haber faltado.",
+    "type": "Key word transformation",
+    "keyword": "WISH"
+  },
+  {
+    "id": "peak-56-2",
+    "group": 56,
+    "concept": "Condition and regret",
+    "challenge": false,
+    "text": "You won’t get in if you don’t show your pass. / You won’t get in ___ your pass.",
+    "answers": [
+      "unless you show",
+      "unless you present",
+      "unless you produce",
+      "unless you display"
+    ],
+    "why": "Unless ya incorpora la condición negativa. Evita duplicar la negación.",
+    "type": "Key word transformation",
+    "keyword": "UNLESS"
+  },
+  {
+    "id": "peak-56-3",
+    "group": 56,
+    "concept": "Condition and regret",
+    "challenge": false,
+    "text": "Without her help, we would be lost now. / Were ___ her help, we would be lost now.",
+    "answers": [
+      "it not for"
+    ],
+    "why": "Were it not for expresa una condición irreal presente.",
+    "type": "Key word transformation",
+    "keyword": "NOT"
+  },
+  {
+    "id": "peak-56-4",
+    "group": 56,
+    "concept": "Condition and regret",
+    "challenge": false,
+    "text": "I should have taken your advice. / If ___ your advice!",
+    "answers": [
+      "only I had taken",
+      "only I'd taken"
+    ],
+    "why": "If only + pasado perfecto intensifica un arrepentimiento.",
+    "type": "Key word transformation",
+    "keyword": "ONLY"
+  },
+  {
+    "id": "peak-56-5",
+    "group": 56,
+    "concept": "Condition and regret",
+    "challenge": true,
+    "text": "He didn’t study, so he failed. / Had he studied, he ___ the exam.",
+    "answers": [
+      "would have passed"
+    ],
+    "why": "La primera parte equivale a if he had studied y la segunda es el resultado pasado.",
+    "type": "Key word transformation",
+    "keyword": "WOULD"
+  },
+  {
+    "id": "peak-56-6",
+    "group": 56,
+    "concept": "Condition and regret",
+    "challenge": true,
+    "text": "Please don’t interrupt me. / I ___ interrupt me.",
+    "answers": [
+      "would rather you did not",
+      "would rather you didn't",
+      "'d rather you did not",
+      "'d rather you didn't"
+    ],
+    "why": "Would rather cambia de sujeto y usa did not para la preferencia actual.",
+    "type": "Key word transformation",
+    "keyword": "RATHER"
+  },
+  {
+    "id": "peak-56-7",
+    "group": 56,
+    "concept": "Condition and regret",
+    "challenge": true,
+    "text": "I regret telling him my secret. / I ___ him my secret.",
+    "answers": [
+      "wish I had not told",
+      "wish I hadn't told",
+      "wish I had never told",
+      "wish I'd never told",
+      "wish I'd not told"
+    ],
+    "why": "La negación se sitúa en el pasado perfecto, después de wish.",
+    "type": "Key word transformation",
+    "keyword": "WISH"
+  },
+  {
+    "id": "peak-57-1",
+    "group": 57,
+    "concept": "Passive transformations",
+    "challenge": false,
+    "text": "They believe the painting was stolen. / The painting ___ stolen.",
+    "answers": [
+      "is believed to have been"
+    ],
+    "why": "La creencia es actual. El robo es anterior y el cuadro lo sufrió.",
+    "type": "Key word transformation",
+    "keyword": "BELIEVED"
+  },
+  {
+    "id": "peak-57-2",
+    "group": 57,
+    "concept": "Passive transformations",
+    "challenge": false,
+    "text": "A professional cleaned our carpets. / We ___ by a professional.",
+    "answers": [
+      "had our carpets cleaned"
+    ],
+    "why": "Had + objeto + participio presenta un servicio realizado por encargo.",
+    "type": "Key word transformation",
+    "keyword": "HAD"
+  },
+  {
+    "id": "peak-57-3",
+    "group": 57,
+    "concept": "Passive transformations",
+    "challenge": false,
+    "text": "Someone made us leave the building. / We ___ the building.",
+    "answers": [
+      "were made to leave"
+    ],
+    "why": "En la activa se dice made us leave. Al convertir us en sujeto, el pasado pasa a were, make se convierte en made y el infinitivo recupera to.",
+    "type": "Key word transformation",
+    "keyword": "MADE"
+  },
+  {
+    "id": "peak-57-4",
+    "group": 57,
+    "concept": "Passive transformations",
+    "challenge": false,
+    "text": "People say she lives abroad. / She ___ abroad.",
+    "answers": [
+      "is said to live"
+    ],
+    "why": "El presente de lives no necesita infinitivo perfecto.",
+    "type": "Key word transformation",
+    "keyword": "SAID"
+  },
+  {
+    "id": "peak-57-5",
+    "group": 57,
+    "concept": "Passive transformations",
+    "challenge": true,
+    "text": "They expect prices to fall next month. / Prices ___ next month.",
+    "answers": [
+      "are expected to fall"
+    ],
+    "why": "El sujeto plural exige are. To fall expresa la previsión.",
+    "type": "Key word transformation",
+    "keyword": "EXPECTED"
+  },
+  {
+    "id": "peak-57-6",
+    "group": 57,
+    "concept": "Passive transformations",
+    "challenge": true,
+    "text": "Someone should have warned us earlier. / We ___ earlier.",
+    "answers": [
+      "should have been warned"
+    ],
+    "why": "Modal + have been + participio conserva el reproche en pasiva.",
+    "type": "Key word transformation",
+    "keyword": "WARNED"
+  },
+  {
+    "id": "peak-57-7",
+    "group": 57,
+    "concept": "Passive transformations",
+    "challenge": true,
+    "text": "People think that he left early. / He ___ early.",
+    "answers": [
+      "is thought to have left",
+      "is thought to have gone"
+    ],
+    "why": "La salida precede a la opinión, así que se usa infinitivo perfecto.",
+    "type": "Key word transformation",
+    "keyword": "THOUGHT"
+  },
+  {
+    "id": "peak-58-1",
+    "group": 58,
+    "concept": "Lexical transformations",
+    "challenge": false,
+    "text": "Leo could not attend the meeting because he was ill. / His illness ___ the meeting.",
+    "answers": [
+      "prevented Leo from attending",
+      "prevented Leo attending",
+      "prevented Leo from going to"
+    ],
+    "why": "Prevent + persona + from + gerundio convierte la causa en sujeto.",
+    "type": "Key word transformation",
+    "keyword": "PREVENTED"
+  },
+  {
+    "id": "peak-58-2",
+    "group": 58,
+    "concept": "Lexical transformations",
+    "challenge": false,
+    "text": "I found it hard to follow the argument. / I ___ the argument.",
+    "answers": [
+      "had difficulty following",
+      "had difficulty in following",
+      "had some difficulty following",
+      "had some difficulty in following"
+    ],
+    "why": "Después de have difficulty se usa un gerundio, con o sin la preposición in. Aquí following significa seguir el razonamiento. Evita difficulty to follow.",
+    "type": "Key word transformation",
+    "keyword": "DIFFICULTY"
+  },
+  {
+    "id": "peak-58-3",
+    "group": 58,
+    "concept": "Lexical transformations",
+    "challenge": false,
+    "text": "We had no milk left. / We ___ milk.",
+    "answers": [
+      "had run out of",
+      "had completely run out of"
+    ],
+    "why": "El agotamiento es anterior al momento en que ya no quedaba leche.",
+    "type": "Key word transformation",
+    "keyword": "RUN"
+  },
+  {
+    "id": "peak-58-4",
+    "group": 58,
+    "concept": "Lexical transformations",
+    "challenge": false,
+    "text": "The cost is irrelevant to our decision. / The cost ___ our decision.",
+    "answers": [
+      "has no bearing on",
+      "does not have any bearing on",
+      "doesn't have any bearing on"
+    ],
+    "why": "Have no bearing on indica ausencia de influencia o relación.",
+    "type": "Key word transformation",
+    "keyword": "BEARING"
+  },
+  {
+    "id": "peak-58-5",
+    "group": 58,
+    "concept": "Lexical transformations",
+    "challenge": true,
+    "text": "It is pointless to complain about it. / There ___ about it.",
+    "answers": [
+      "is no point in complaining",
+      "is no point complaining"
+    ],
+    "why": "No point in + gerundio expresa que una acción carece de utilidad.",
+    "type": "Key word transformation",
+    "keyword": "POINT"
+  },
+  {
+    "id": "peak-58-6",
+    "group": 58,
+    "concept": "Lexical transformations",
+    "challenge": true,
+    "text": "I can’t wait to see you again. / I ___ you again.",
+    "answers": [
+      "am looking forward to seeing",
+      "'m looking forward to seeing",
+      "look forward to seeing"
+    ],
+    "why": "To es preposición en look forward to y va seguido de seeing.",
+    "type": "Key word transformation",
+    "keyword": "FORWARD"
+  },
+  {
+    "id": "peak-58-7",
+    "group": 58,
+    "concept": "Lexical transformations",
+    "challenge": true,
+    "text": "The committee ignored our advice. / The committee ___ our advice.",
+    "answers": [
+      "paid no attention to",
+      "did not pay attention to",
+      "didn't pay attention to",
+      "did not pay any attention to",
+      "didn't pay any attention to"
+    ],
+    "why": "Pay attention to mantiene la preposición delante del objeto.",
+    "type": "Key word transformation",
+    "keyword": "ATTENTION"
+  }
+]

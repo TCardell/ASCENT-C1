@@ -1,0 +1,1185 @@
+[
+  {
+    "id": "peak-15-1",
+    "group": 15,
+    "concept": "Past perfect",
+    "challenge": false,
+    "text": "By the time the editor arrived, we ___ the proofs.",
+    "answers": [
+      "had sent"
+    ],
+    "why": "By the time fija el límite en arrived. El envío ya estaba terminado para entonces, así que hay que retroceder un paso con had + sent. Have sent tomaría como referencia el presente.",
+    "type": "Multiple choice",
+    "options": [
+      "had sent",
+      "have been sending",
+      "have sent",
+      "will have sent"
+    ]
+  },
+  {
+    "id": "peak-15-2",
+    "group": 15,
+    "concept": "Past perfect",
+    "challenge": false,
+    "text": "It was the first time I ___ ever flown alone.",
+    "answers": [
+      "had"
+    ],
+    "why": "It was the first time suele ir con pasado perfecto.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-15-3",
+    "group": 15,
+    "concept": "Past perfect",
+    "challenge": false,
+    "text": "He was out of breath because he had ___ running uphill.",
+    "answers": [
+      "been"
+    ],
+    "why": "Estaba sin aliento cuando lo vimos. El esfuerzo anterior explica ese estado. Had been running destaca el proceso que acaba de terminar, sin afirmar que alcanzó la cima.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-15-4",
+    "group": 15,
+    "concept": "Past perfect",
+    "challenge": false,
+    "text": "She had barely sat down ___ the phone rang.",
+    "answers": [
+      "when",
+      "before"
+    ],
+    "why": "Barely admite when o before para una sucesión inmediata.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-15-5",
+    "group": 15,
+    "concept": "Past perfect",
+    "challenge": true,
+    "text": "Until that evening, I had never ___ a live debate.",
+    "answers": [
+      "seen"
+    ],
+    "why": "Después de had necesitas el participio de see. La serie es see, saw, seen. Saw solo puede expresar el pasado simple por sí mismo.",
+    "type": "Multiple choice",
+    "options": [
+      "seen",
+      "saw",
+      "seeing",
+      "see"
+    ]
+  },
+  {
+    "id": "peak-15-6",
+    "group": 15,
+    "concept": "Past perfect",
+    "challenge": true,
+    "text": "The queue had ___ growing for hours when the doors opened.",
+    "answers": [
+      "been"
+    ],
+    "why": "For hours destaca la duración hasta la apertura.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-15-7",
+    "group": 15,
+    "concept": "Past perfect",
+    "challenge": true,
+    "text": "By the time I checked the mailbox, somebody had already ___ the parcel.",
+    "answers": [
+      "taken"
+    ],
+    "why": "El pasado perfecto sitúa la recogida antes de revisar el buzón. Taken es el participio irregular.",
+    "type": "Multiple choice",
+    "options": [
+      "taken",
+      "took",
+      "taking",
+      "take"
+    ]
+  },
+  {
+    "id": "peak-16-1",
+    "group": 16,
+    "concept": "Present perfect",
+    "challenge": false,
+    "text": "It’s been ages ___ we last spoke.",
+    "answers": [
+      "since"
+    ],
+    "why": "Since introduce el momento de la última conversación.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-16-2",
+    "group": 16,
+    "concept": "Present perfect",
+    "challenge": false,
+    "text": "This is the third time the server ___ today.",
+    "answers": [
+      "has crashed"
+    ],
+    "why": "This is the third time cuenta incidentes hasta el momento de hablar. El día sigue abierto. Si el marco fuese It was the third time, esperaríamos had crashed.",
+    "type": "Multiple choice",
+    "options": [
+      "has crashed",
+      "crashes",
+      "will crash",
+      "is crashing"
+    ]
+  },
+  {
+    "id": "peak-16-3",
+    "group": 16,
+    "concept": "Present perfect",
+    "challenge": false,
+    "text": "I last saw Mia in June. / I ___ June.",
+    "answers": [
+      "have not seen Mia since",
+      "haven't seen Mia since"
+    ],
+    "why": "I last saw fija el último encuentro en junio. Para decir que no ha habido otro desde entonces hace falta la negativa del presente perfecto y since delante del mes.",
+    "type": "Key word transformation",
+    "keyword": "SEEN"
+  },
+  {
+    "id": "peak-16-4",
+    "group": 16,
+    "concept": "Present perfect",
+    "challenge": false,
+    "text": "So ___ this year, sales have doubled.",
+    "answers": [
+      "far"
+    ],
+    "why": "So far equivale a up to now. El año sigue abierto y se evalúa el resultado acumulado, por eso aparece have doubled.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-16-5",
+    "group": 16,
+    "concept": "Present perfect",
+    "challenge": true,
+    "text": "We’ve known each other ___ over a decade.",
+    "answers": [
+      "for"
+    ],
+    "why": "Over a decade sigue siendo una duración aunque sea imprecisa. Usa for para responder a «¿durante cuánto tiempo?» y since para «¿desde cuándo?».",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-16-6",
+    "group": 16,
+    "concept": "Present perfect",
+    "challenge": true,
+    "text": "How long is it ___ the factory shut down?",
+    "answers": [
+      "since"
+    ],
+    "why": "La pregunta mide el tiempo desde un hecho puntual.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-16-7",
+    "group": 16,
+    "concept": "Present perfect",
+    "challenge": true,
+    "text": "I ___ to reach you since dawn, and I’m still trying.",
+    "answers": [
+      "have been trying"
+    ],
+    "why": "Una actividad que comenzó al amanecer y continúa pide presente perfecto continuo.",
+    "type": "Multiple choice",
+    "options": [
+      "have been trying",
+      "try",
+      "had been trying",
+      "would try"
+    ]
+  },
+  {
+    "id": "peak-17-1",
+    "group": 17,
+    "concept": "Future forms",
+    "challenge": false,
+    "text": "By this time tomorrow, you will ___ completed the course.",
+    "answers": [
+      "have"
+    ],
+    "why": "Imagina que ya es mañana a esta hora. Mirando atrás el curso estará acabado. Will exige la forma base have y completed es el participio del futuro perfecto.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-17-2",
+    "group": 17,
+    "concept": "Future forms",
+    "challenge": false,
+    "text": "The train is on the ___ of leaving.",
+    "answers": [
+      "point"
+    ],
+    "why": "On the point of leaving significa «a punto de salir». La alternativa about to necesitaría leave, sin -ing. La palabra que sigue al hueco decide entre las dos.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-17-3",
+    "group": 17,
+    "concept": "Future forms",
+    "challenge": false,
+    "text": "Call me as soon as the parcel ___.",
+    "answers": [
+      "arrives"
+    ],
+    "why": "La subordinada temporal usa presente con referencia futura.",
+    "type": "Multiple choice",
+    "options": [
+      "arrives",
+      "will arrive",
+      "would arrive",
+      "arriving"
+    ]
+  },
+  {
+    "id": "peak-17-4",
+    "group": 17,
+    "concept": "Future forms",
+    "challenge": false,
+    "text": "Our flight is due ___ land at noon.",
+    "answers": [
+      "to"
+    ],
+    "why": "Due indica aquí una llegada programada. Va seguido de to y la forma base land. En due to fog, en cambio, to introduce la causa.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-17-5",
+    "group": 17,
+    "concept": "Future forms",
+    "challenge": true,
+    "text": "By May she will have ___ working here for ten years.",
+    "answers": [
+      "been"
+    ],
+    "why": "By May marca un punto futuro desde el que se cuentan diez años de actividad. Entre have y working falta el participio de be para formar el perfecto continuo.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-17-6",
+    "group": 17,
+    "concept": "Future forms",
+    "challenge": true,
+    "text": "The vote is about ___ begin.",
+    "answers": [
+      "to"
+    ],
+    "why": "About to sitúa el comienzo en un futuro inmediato. Compara con on the point of beginning, que termina en gerundio.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-17-7",
+    "group": 17,
+    "concept": "Future forms",
+    "challenge": true,
+    "text": "This time tomorrow, I’ll ___ sitting my final exam.",
+    "answers": [
+      "be"
+    ],
+    "why": "This time tomorrow señala una acción en curso en un momento futuro.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-18-1",
+    "group": 18,
+    "concept": "Future in the past",
+    "challenge": false,
+    "text": "I was just about ___ leave when you called.",
+    "answers": [
+      "to"
+    ],
+    "why": "Just about to sitúa la interrupción en el último instante.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-18-2",
+    "group": 18,
+    "concept": "Future in the past",
+    "challenge": false,
+    "text": "Little did she know that she ___ mayor a decade later.",
+    "answers": [
+      "would become"
+    ],
+    "why": "La narración parte de did she know. Lo que entonces era futuro se expresa con would y la forma base become. El narrador ya conoce el desenlace.",
+    "type": "Multiple choice",
+    "options": [
+      "would become",
+      "will have become",
+      "has become",
+      "is becoming"
+    ]
+  },
+  {
+    "id": "peak-18-3",
+    "group": 18,
+    "concept": "Future in the past",
+    "challenge": false,
+    "text": "We intended to leave early. / We ___ early.",
+    "answers": [
+      "were going to leave",
+      "were going to set off"
+    ],
+    "why": "La intención previa se expresa con were going to.",
+    "type": "Key word transformation",
+    "keyword": "GOING"
+  },
+  {
+    "id": "peak-18-4",
+    "group": 18,
+    "concept": "Future in the past",
+    "challenge": false,
+    "text": "The concert was to ___ taken place yesterday, but it was cancelled.",
+    "answers": [
+      "have"
+    ],
+    "why": "El infinitivo perfecto presenta el plan frustrado.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-18-5",
+    "group": 18,
+    "concept": "Future in the past",
+    "challenge": true,
+    "text": "He was on the verge ___ resigning when the offer came.",
+    "answers": [
+      "of"
+    ],
+    "why": "La expresión completa es on the verge of. Lo que sigue puede ser un nombre o un gerundio, como resigning. La oferta llegó justo antes de que dimitiera.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-18-6",
+    "group": 18,
+    "concept": "Future in the past",
+    "challenge": true,
+    "text": "The guide promised us in 1998 that we ___ camp before dusk that day.",
+    "answers": [
+      "would reach"
+    ],
+    "why": "Would reach reproduce la promesa desde el pasado.",
+    "type": "Multiple choice",
+    "options": [
+      "would reach",
+      "will have reached",
+      "have reached",
+      "had reached"
+    ]
+  },
+  {
+    "id": "peak-18-7",
+    "group": 18,
+    "concept": "Future in the past",
+    "challenge": true,
+    "text": "The train was ___ to arrive at six according to the timetable.",
+    "answers": [
+      "due"
+    ],
+    "why": "Due to + infinitivo indica una previsión de horario.",
+    "type": "Multiple choice",
+    "options": [
+      "due",
+      "expected by",
+      "on the point",
+      "scheduled for"
+    ]
+  },
+  {
+    "id": "peak-20-1",
+    "group": 20,
+    "concept": "Embedded questions",
+    "challenge": false,
+    "text": "Could you tell me where ___?",
+    "answers": [
+      "the station is"
+    ],
+    "why": "El verbo sigue al sujeto dentro de la pregunta.",
+    "type": "Multiple choice",
+    "options": [
+      "the station is",
+      "is the station",
+      "does the station lie",
+      "has the station been"
+    ]
+  },
+  {
+    "id": "peak-20-2",
+    "group": 20,
+    "concept": "Embedded questions",
+    "challenge": false,
+    "text": "She asked ___ or not I was available.",
+    "answers": [
+      "whether"
+    ],
+    "why": "Antes de or not en esta posición se usa whether.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-20-3",
+    "group": 20,
+    "concept": "Embedded questions",
+    "challenge": false,
+    "text": "What time does the show start? / Do you know ___?",
+    "answers": [
+      "what time the show starts"
+    ],
+    "why": "Desaparece does y starts recupera la terminación.",
+    "type": "Key word transformation",
+    "keyword": "TIME"
+  },
+  {
+    "id": "peak-20-4",
+    "group": 20,
+    "concept": "Embedded questions",
+    "challenge": false,
+    "text": "It depends on ___ the client agrees.",
+    "answers": [
+      "whether"
+    ],
+    "why": "La pregunta depende de la preposición on. En esta posición se usa whether en lugar de if. En una pregunta indirecta sencilla como I wonder if she agrees sí cabe if.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-20-5",
+    "group": 20,
+    "concept": "Embedded questions",
+    "challenge": true,
+    "text": "I wonder how much ___.",
+    "answers": [
+      "it costs"
+    ],
+    "why": "La pregunta directa sería How much does it cost? Al subordinarla a I wonder, elimina does y devuelve la marca de tercera persona al verbo costs.",
+    "type": "Multiple choice",
+    "options": [
+      "it costs",
+      "does it cost",
+      "will it cost",
+      "has it cost"
+    ]
+  },
+  {
+    "id": "peak-20-6",
+    "group": 20,
+    "concept": "Embedded questions",
+    "challenge": true,
+    "text": "We couldn’t decide ___ to appeal.",
+    "answers": [
+      "whether"
+    ],
+    "why": "Para plantear dos alternativas ante un infinitivo usa whether to appeal. Con if necesitarías una oración con sujeto y verbo, como if we should appeal.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-20-7",
+    "group": 20,
+    "concept": "Embedded questions",
+    "challenge": true,
+    "text": "Nobody could explain why ___.",
+    "answers": [
+      "the alarm had failed"
+    ],
+    "why": "El sujeto precede al auxiliar en la pregunta indirecta, incluso después de why.",
+    "type": "Multiple choice",
+    "options": [
+      "the alarm had failed",
+      "had the alarm failed",
+      "did the alarm fail",
+      "would the alarm fail"
+    ]
+  },
+  {
+    "id": "peak-21-1",
+    "group": 21,
+    "concept": "Reporting verbs",
+    "challenge": false,
+    "text": "He denied ___ the missing files.",
+    "answers": [
+      "having seen"
+    ],
+    "why": "Deny admite un gerundio perfecto para una acción anterior.",
+    "type": "Multiple choice",
+    "options": [
+      "having seen",
+      "to have seen",
+      "having been seen",
+      "to see"
+    ]
+  },
+  {
+    "id": "peak-21-2",
+    "group": 21,
+    "concept": "Reporting verbs",
+    "challenge": false,
+    "text": "She accused me ___ exaggerating the figures.",
+    "answers": [
+      "of"
+    ],
+    "why": "En accuse someone of doing something, me identifica a la persona acusada y of introduce el cargo. Compara con blame someone for doing something.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-21-3",
+    "group": 21,
+    "concept": "Reporting verbs",
+    "challenge": false,
+    "text": "He said he was sorry for arriving late. / He ___ late.",
+    "answers": [
+      "apologised for arriving",
+      "apologized for arriving",
+      "apologised for being",
+      "apologized for being",
+      "apologised for having arrived",
+      "apologized for having arrived"
+    ],
+    "why": "Apologise for introduce aquello por lo que se pide perdón. For es preposición, de modo que arriving conserva la forma en -ing. También se acepta apologize.",
+    "type": "Key word transformation",
+    "keyword": "FOR"
+  },
+  {
+    "id": "peak-21-4",
+    "group": 21,
+    "concept": "Reporting verbs",
+    "challenge": false,
+    "text": "Who was responsible ___ checking the figures?",
+    "answers": [
+      "for"
+    ],
+    "why": "Checking es la tarea y por eso se usa responsible for. Responsible to iría seguido de la persona o el órgano ante el que hay que responder.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-21-5",
+    "group": 21,
+    "concept": "Reporting verbs",
+    "challenge": true,
+    "text": "The director blamed the delay ___ poor planning.",
+    "answers": [
+      "on",
+      "upon"
+    ],
+    "why": "Blame something on someone invierte el orden de blame someone for something.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-21-6",
+    "group": 21,
+    "concept": "Reporting verbs",
+    "challenge": true,
+    "text": "She admitted ___ having altered the invoice.",
+    "answers": [
+      "to"
+    ],
+    "why": "Aquí to es preposición y precede al gerundio perfecto.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-21-7",
+    "group": 21,
+    "concept": "Reporting verbs",
+    "challenge": true,
+    "text": "The officials were accused ___ ignoring repeated warnings.",
+    "answers": [
+      "of"
+    ],
+    "why": "En pasiva se mantiene la preposición de accuse someone of.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-22-1",
+    "group": 22,
+    "concept": "Advice and warnings",
+    "challenge": false,
+    "text": "The ranger warned us ___ swimming near the dam.",
+    "answers": [
+      "against"
+    ],
+    "why": "Warn against + gerundio desaconseja una conducta.",
+    "type": "Multiple choice",
+    "options": [
+      "against",
+      "towards",
+      "at",
+      "with"
+    ]
+  },
+  {
+    "id": "peak-22-2",
+    "group": 22,
+    "concept": "Advice and warnings",
+    "challenge": false,
+    "text": "The rain prevented us ___ reaching the pass.",
+    "answers": [
+      "from"
+    ],
+    "why": "Prevent someone from doing something presenta la acción que no pudo realizarse. Tras from va reaching. Compara con enable someone to reach cuando algo lo hace posible.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-22-3",
+    "group": 22,
+    "concept": "Advice and warnings",
+    "challenge": false,
+    "text": "The coach told me I should rest. / The coach ___.",
+    "answers": [
+      "advised me to rest",
+      "advised me to take a rest",
+      "advised that I rest",
+      "advised me that I should rest"
+    ],
+    "why": "El consejo iba dirigido a me, que debe aparecer antes de to rest. Si no nombraras al destinatario, podrías usar advised resting, pero se perdería información.",
+    "type": "Key word transformation",
+    "keyword": "ADVISED"
+  },
+  {
+    "id": "peak-22-4",
+    "group": 22,
+    "concept": "Advice and warnings",
+    "challenge": false,
+    "text": "My tutor suggested ___ the conclusion.",
+    "answers": [
+      "rewriting"
+    ],
+    "why": "Suggest admite gerundio o una oración con that.",
+    "type": "Multiple choice",
+    "options": [
+      "rewriting",
+      "to rewrite",
+      "me to rewrite",
+      "to have rewritten"
+    ]
+  },
+  {
+    "id": "peak-22-5",
+    "group": 22,
+    "concept": "Advice and warnings",
+    "challenge": true,
+    "text": "They discouraged her ___ applying twice.",
+    "answers": [
+      "from"
+    ],
+    "why": "Discourage expresa disuasión. Coloca a la persona tras el verbo y la actividad detrás de from. El patrón opuesto es encourage someone to do something.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-22-6",
+    "group": 22,
+    "concept": "Advice and warnings",
+    "challenge": true,
+    "text": "He insisted ___ paying for everyone.",
+    "answers": [
+      "on",
+      "upon"
+    ],
+    "why": "La misma persona insiste y paga. Por eso encaja insist on paying. También se admite upon en un registro más formal.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-22-7",
+    "group": 22,
+    "concept": "Advice and warnings",
+    "challenge": true,
+    "text": "He advised us against ___ alone.",
+    "answers": [
+      "travelling"
+    ],
+    "why": "Against es una preposición. Lleva nombre o gerundio.",
+    "type": "Multiple choice",
+    "options": [
+      "travelling",
+      "to travel",
+      "travel",
+      "to travelling"
+    ]
+  },
+  {
+    "id": "peak-23-1",
+    "group": 23,
+    "concept": "Mandative subjunctive",
+    "challenge": false,
+    "text": "It is essential that every applicant ___ informed promptly.",
+    "answers": [
+      "be"
+    ],
+    "why": "Essential expresa lo que se exige. La pasiva en subjuntivo usa be informed incluso con el singular every applicant. La variante con should sería should be informed.",
+    "type": "Multiple choice",
+    "options": [
+      "be",
+      "is being",
+      "to be",
+      "being"
+    ]
+  },
+  {
+    "id": "peak-23-2",
+    "group": 23,
+    "concept": "Mandative subjunctive",
+    "challenge": false,
+    "text": "The panel recommended that the rule should ___ revised.",
+    "answers": [
+      "be"
+    ],
+    "why": "La regla recibe la modificación. Construye la pasiva con be revised. Tras el modal should, be permanece en forma base.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-23-3",
+    "group": 23,
+    "concept": "Mandative subjunctive",
+    "challenge": false,
+    "text": "The union demanded that the company ___ its offer.",
+    "answers": [
+      "withdraw"
+    ],
+    "why": "Demanded introduce una exigencia. En subjuntivo, withdraw conserva la forma base aunque company sea singular y demanded esté en pasado.",
+    "type": "Multiple choice",
+    "options": [
+      "withdraw",
+      "will withdraw",
+      "withdrawing",
+      "to withdraw"
+    ]
+  },
+  {
+    "id": "peak-23-4",
+    "group": 23,
+    "concept": "Mandative subjunctive",
+    "challenge": false,
+    "text": "They insisted that he ___ the contract.",
+    "answers": [
+      "not sign"
+    ],
+    "why": "La negación del subjuntivo se forma con not delante del verbo.",
+    "type": "Multiple choice",
+    "options": [
+      "not sign",
+      "not to sign",
+      "not signing",
+      "to avoid signing"
+    ]
+  },
+  {
+    "id": "peak-23-5",
+    "group": 23,
+    "concept": "Mandative subjunctive",
+    "challenge": true,
+    "text": "It was vital that the evidence ___ preserved.",
+    "answers": [
+      "be"
+    ],
+    "why": "El objetivo es que se conserven las pruebas. It was vital that introduce la exigencia y be preserved coloca al objeto protegido en posición de sujeto.",
+    "type": "Multiple choice",
+    "options": [
+      "be",
+      "being",
+      "to be",
+      "been"
+    ]
+  },
+  {
+    "id": "peak-23-6",
+    "group": 23,
+    "concept": "Mandative subjunctive",
+    "challenge": true,
+    "text": "Her proposal was that each member should ___ a say.",
+    "answers": [
+      "have",
+      "get"
+    ],
+    "why": "Have a say significa poder opinar en la decisión.",
+    "type": "Open cloze"
+  },
+  {
+    "id": "peak-23-7",
+    "group": 23,
+    "concept": "Mandative subjunctive",
+    "challenge": true,
+    "text": "The contract requires that payment ___ made in advance.",
+    "answers": [
+      "be"
+    ],
+    "why": "La cláusula formal de exigencia admite be made sin conjugación.",
+    "type": "Multiple choice",
+    "options": [
+      "be",
+      "to be",
+      "been",
+      "being"
+    ]
+  },
+  {
+    "id": "peak-25-1",
+    "group": 25,
+    "concept": "Negative prefixes",
+    "challenge": false,
+    "text": "The two accounts contradict each other and are clearly ___.",
+    "answers": [
+      "inconsistent"
+    ],
+    "why": "Inconsistent describe versiones que no concuerdan.",
+    "type": "Word formation",
+    "root": "CONSISTENT"
+  },
+  {
+    "id": "peak-25-2",
+    "group": 25,
+    "concept": "Negative prefixes",
+    "challenge": false,
+    "text": "Dumping waste here is strictly ___ and carries a fine.",
+    "answers": [
+      "illegal"
+    ],
+    "why": "La multa confirma la idea negativa. Antes de l, el prefijo in- se convierte en il-. Conserva ambas eles al escribir illegal.",
+    "type": "Word formation",
+    "root": "LEGAL"
+  },
+  {
+    "id": "peak-25-3",
+    "group": 25,
+    "concept": "Negative prefixes",
+    "challenge": false,
+    "text": "It would be ___ to ignore such an obvious risk.",
+    "answers": [
+      "irresponsible"
+    ],
+    "why": "Ignorar un riesgo evidente sería una imprudencia. El prefijo negativo se adapta a la r de responsible, de modo que irresponsible lleva dos erres seguidas.",
+    "type": "Word formation",
+    "root": "RESPONSIBLE"
+  },
+  {
+    "id": "peak-25-4",
+    "group": 25,
+    "concept": "Negative prefixes",
+    "challenge": false,
+    "text": "The judge remained ___, favouring neither side.",
+    "answers": [
+      "impartial"
+    ],
+    "why": "Neither side descarta la idea de favoritismo. El prefijo im- convierte partial en impartial, que describe a quien juzga con neutralidad.",
+    "type": "Word formation",
+    "root": "PARTIAL"
+  },
+  {
+    "id": "peak-25-5",
+    "group": 25,
+    "concept": "Negative prefixes",
+    "challenge": true,
+    "text": "The damage is ___. Nothing can undo it.",
+    "answers": [
+      "irreversible"
+    ],
+    "why": "Reversible toma ir- para indicar que no hay vuelta atrás.",
+    "type": "Word formation",
+    "root": "REVERSIBLE"
+  },
+  {
+    "id": "peak-25-6",
+    "group": 25,
+    "concept": "Negative prefixes",
+    "challenge": true,
+    "text": "The witness gave an ___ account containing several factual errors.",
+    "answers": [
+      "inaccurate"
+    ],
+    "why": "Los errores de hecho obligan a invertir el sentido de accurate. El artículo an también confirma que la palabra debe empezar por sonido vocálico.",
+    "type": "Word formation",
+    "root": "ACCURATE"
+  },
+  {
+    "id": "peak-25-7",
+    "group": 25,
+    "concept": "Negative prefixes",
+    "challenge": true,
+    "text": "The noise became ___. We could no longer stand it.",
+    "answers": [
+      "unbearable"
+    ],
+    "why": "Unbearable expresa que algo supera el límite de lo tolerable.",
+    "type": "Word formation",
+    "root": "BEAR"
+  },
+  {
+    "id": "peak-26-1",
+    "group": 26,
+    "concept": "Abstract nouns",
+    "challenge": false,
+    "text": "Her sudden ___ left us short of staff.",
+    "answers": [
+      "departure"
+    ],
+    "why": "Her y sudden anticipan un sustantivo. Departure nombra la salida de la persona. Departing destacaría la acción y no es la colocación habitual con sudden.",
+    "type": "Word formation",
+    "root": "DEPART"
+  },
+  {
+    "id": "peak-26-2",
+    "group": 26,
+    "concept": "Abstract nouns",
+    "challenge": false,
+    "text": "Entry is subject to prior ___.",
+    "answers": [
+      "approval"
+    ],
+    "why": "Prior funciona como adjetivo y necesita un sustantivo. Subject to prior approval significa que primero deben autorizar la entrada. Approve pierde la e antes de -al.",
+    "type": "Word formation",
+    "root": "APPROVE"
+  },
+  {
+    "id": "peak-26-3",
+    "group": 26,
+    "concept": "Abstract nouns",
+    "challenge": false,
+    "text": "There is a growing ___ of the issue.",
+    "answers": [
+      "awareness"
+    ],
+    "why": "El artículo y growing anuncian un sustantivo. Conserva la e de aware al añadir -ness. Awareness of expresa conciencia de un asunto.",
+    "type": "Word formation",
+    "root": "AWARE"
+  },
+  {
+    "id": "peak-26-4",
+    "group": 26,
+    "concept": "Abstract nouns",
+    "challenge": false,
+    "text": "The board reached a unanimous ___.",
+    "answers": [
+      "decision"
+    ],
+    "why": "Unanimous modifica el nombre de lo que se alcanzó. Aprende el bloque reach a decision y recuerda el cambio de decide a decision, con s.",
+    "type": "Word formation",
+    "root": "DECIDE"
+  },
+  {
+    "id": "peak-26-5",
+    "group": 26,
+    "concept": "Abstract nouns",
+    "challenge": true,
+    "text": "The bridge is still under ___.",
+    "answers": [
+      "construction"
+    ],
+    "why": "Under construction es la expresión fija para algo que sigue en obras. Convierte el verbo construct en un nombre de proceso añadiendo -ion.",
+    "type": "Word formation",
+    "root": "CONSTRUCT"
+  },
+  {
+    "id": "peak-26-6",
+    "group": 26,
+    "concept": "Abstract nouns",
+    "challenge": true,
+    "text": "Several ___ were filed about the noise.",
+    "answers": [
+      "complaints"
+    ],
+    "why": "Several exige plural. El verbo complain pasa al nombre complaint y luego añade -s. La combinación file a complaint significa presentar una queja.",
+    "type": "Word formation",
+    "root": "COMPLAIN"
+  },
+  {
+    "id": "peak-26-7",
+    "group": 26,
+    "concept": "Abstract nouns",
+    "challenge": true,
+    "text": "The principal gave us written ___ to leave.",
+    "answers": [
+      "permission"
+    ],
+    "why": "Permission es un nombre incontable y no lleva artículo en esta expresión.",
+    "type": "Word formation",
+    "root": "PERMIT"
+  },
+  {
+    "id": "peak-27-1",
+    "group": 27,
+    "concept": "Adjective endings",
+    "challenge": false,
+    "text": "The report contains highly ___ personal information.",
+    "answers": [
+      "sensitive"
+    ],
+    "why": "Sensitive indica que los datos requieren protección.",
+    "type": "Word formation",
+    "root": "SENSE"
+  },
+  {
+    "id": "peak-27-2",
+    "group": 27,
+    "concept": "Adjective endings",
+    "challenge": false,
+    "text": "A helmet would be a ___ precaution.",
+    "answers": [
+      "sensible"
+    ],
+    "why": "El casco es una precaución prudente, por eso se usa sensible. El falso amigo sensitive describe sensibilidad física o emocional y también información delicada.",
+    "type": "Word formation",
+    "root": "SENSE"
+  },
+  {
+    "id": "peak-27-3",
+    "group": 27,
+    "concept": "Adjective endings",
+    "challenge": false,
+    "text": "The new lamps are more energy-___ than the old ones.",
+    "answers": [
+      "efficient"
+    ],
+    "why": "Energy-efficient describe un consumo reducido.",
+    "type": "Word formation",
+    "root": "EFFICIENCY"
+  },
+  {
+    "id": "peak-27-4",
+    "group": 27,
+    "concept": "Adjective endings",
+    "challenge": false,
+    "text": "He offered a highly ___ argument for reform.",
+    "answers": [
+      "persuasive"
+    ],
+    "why": "El hueco modifica a argument y highly intensifica el adjetivo. Persuade da persuasive, con s en lugar de d. Persuaded describiría a la persona convencida.",
+    "type": "Word formation",
+    "root": "PERSUADE"
+  },
+  {
+    "id": "peak-27-5",
+    "group": 27,
+    "concept": "Adjective endings",
+    "challenge": true,
+    "text": "The museum houses a ___ collection whose value cannot be measured.",
+    "answers": [
+      "priceless"
+    ],
+    "why": "La relativa dice que el valor no se puede medir. Priceless significa de valor incalculable. No lo confundas con worthless, que significa sin valor.",
+    "type": "Word formation",
+    "root": "PRICE"
+  },
+  {
+    "id": "peak-27-6",
+    "group": 27,
+    "concept": "Adjective endings",
+    "challenge": true,
+    "text": "The team needs a more ___ source of funding.",
+    "answers": [
+      "reliable"
+    ],
+    "why": "Reliable describe algo en lo que se puede confiar.",
+    "type": "Word formation",
+    "root": "RELY"
+  },
+  {
+    "id": "peak-27-7",
+    "group": 27,
+    "concept": "Adjective endings",
+    "challenge": true,
+    "text": "The evidence is entirely ___, with no direct link to the suspect.",
+    "answers": [
+      "circumstantial"
+    ],
+    "why": "Circumstantial evidence permite inferir un hecho sin probarlo directamente.",
+    "type": "Word formation",
+    "root": "CIRCUMSTANCE"
+  },
+  {
+    "id": "peak-28-1",
+    "group": 28,
+    "concept": "Multiple affixes",
+    "challenge": false,
+    "text": "The two designs are almost ___ from each other.",
+    "answers": [
+      "indistinguishable"
+    ],
+    "why": "Tras are necesitas un adjetivo. Distinguishable describe lo que se puede distinguir. Añade in- para expresar que las diferencias son casi imposibles de apreciar.",
+    "type": "Word formation",
+    "root": "DISTINGUISH"
+  },
+  {
+    "id": "peak-28-2",
+    "group": 28,
+    "concept": "Multiple affixes",
+    "challenge": false,
+    "text": "The illness spread ___ despite efforts to contain it.",
+    "answers": [
+      "uncontrollably",
+      "uncontrolled"
+    ],
+    "why": "Se necesita un adverbio negativo que modifica spread.",
+    "type": "Word formation",
+    "root": "CONTROL"
+  },
+  {
+    "id": "peak-28-3",
+    "group": 28,
+    "concept": "Multiple affixes",
+    "challenge": false,
+    "text": "She was dismissed for repeated ___.",
+    "answers": [
+      "misconduct"
+    ],
+    "why": "El despido da la pista negativa. Mis- indica que la conducta fue impropia. Misconduct es normalmente incontable incluso después de repeated.",
+    "type": "Word formation",
+    "root": "CONDUCT"
+  },
+  {
+    "id": "peak-28-4",
+    "group": 28,
+    "concept": "Multiple affixes",
+    "challenge": false,
+    "text": "The outcome is entirely ___ even with the best models.",
+    "answers": [
+      "unpredictable"
+    ],
+    "why": "El prefijo un- niega la posibilidad de predecirlo.",
+    "type": "Word formation",
+    "root": "PREDICT"
+  },
+  {
+    "id": "peak-28-5",
+    "group": 28,
+    "concept": "Multiple affixes",
+    "challenge": true,
+    "text": "The notice was ___, giving readers the wrong impression.",
+    "answers": [
+      "misleading"
+    ],
+    "why": "Mislead toma -ing para describir lo que induce a error.",
+    "type": "Word formation",
+    "root": "LEAD"
+  },
+  {
+    "id": "peak-28-6",
+    "group": 28,
+    "concept": "Multiple affixes",
+    "challenge": true,
+    "text": "He answered ___, pausing before every word.",
+    "answers": [
+      "hesitantly",
+      "hesitatingly"
+    ],
+    "why": "El hueco modifica answered. Hesitantly y hesitatingly indican vacilación. Pausing before every word describe precisamente esa manera de contestar.",
+    "type": "Word formation",
+    "root": "HESITATE"
+  },
+  {
+    "id": "peak-28-7",
+    "group": 28,
+    "concept": "Multiple affixes",
+    "challenge": true,
+    "text": "The instructions were ___ complicated. A single sentence would have been enough.",
+    "answers": [
+      "unnecessarily"
+    ],
+    "why": "Unnecessarily añade negación y función adverbial. Mantén una c y dos eses.",
+    "type": "Word formation",
+    "root": "NECESSARY"
+  }
+]
